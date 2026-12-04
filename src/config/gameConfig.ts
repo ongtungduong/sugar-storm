@@ -24,6 +24,9 @@ export const gameConfig = {
     adult: [12, 14, 16],
   } as PerLevel<[number, number, number]>,
 
+  /** Minimum words per topic, about 1.5x the largest wave; waves may repeat words (plan Decisions, approved 2026-12-04). */
+  minWordsPerTopic: { starters: 15, movers: 18, flyers: 21, adult: 24 } as PerLevel<number>,
+
   maxOnScreen: { starters: 4, movers: 5, flyers: 6, adult: 8 } as PerLevel<number>,
 
   /** Base fall speed in px/s before the difficulty multiplier (my call, tune after playtest). */

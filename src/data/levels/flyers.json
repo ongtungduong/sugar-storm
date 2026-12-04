@@ -1,0 +1,304 @@
+{
+  "topics": [
+    {
+      "id": "flyers-weather",
+      "level": "flyers",
+      "nameVi": "Thời tiết",
+      "phrases": [
+        "a stormy night",
+        "it is very windy",
+        "take your umbrella"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "flyers-weather-cloud",
+      "word": "cloud",
+      "vi": "đám mây",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-cloudy",
+      "word": "cloudy",
+      "vi": "nhiều mây",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-rain",
+      "word": "rain",
+      "vi": "mưa",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-rainy",
+      "word": "rainy",
+      "vi": "có mưa",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-rainbow",
+      "word": "rainbow",
+      "vi": "cầu vồng",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-snow",
+      "word": "snow",
+      "vi": "tuyết",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-snowy",
+      "word": "snowy",
+      "vi": "có tuyết",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-wind",
+      "word": "wind",
+      "vi": "gió",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-windy",
+      "word": "windy",
+      "vi": "nhiều gió",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-sunny",
+      "word": "sunny",
+      "vi": "nắng",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-weather",
+      "word": "weather",
+      "vi": "thời tiết",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-foggy",
+      "word": "foggy",
+      "vi": "có sương mù",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-storm",
+      "word": "storm",
+      "vi": "cơn bão",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-stormy",
+      "word": "stormy",
+      "vi": "có bão",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-autumn",
+      "word": "autumn",
+      "vi": "mùa thu",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-spring",
+      "word": "spring",
+      "vi": "mùa xuân",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-summer",
+      "word": "summer",
+      "vi": "mùa hè",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-winter",
+      "word": "winter",
+      "vi": "mùa đông",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-season",
+      "word": "season",
+      "vi": "mùa",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-thunder",
+      "word": "thunder",
+      "vi": "sấm",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-lightning",
+      "word": "lightning",
+      "vi": "tia chớp",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-forecast",
+      "word": "forecast",
+      "vi": "dự báo",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-umbrella",
+      "word": "umbrella",
+      "vi": "cái ô",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-scarf",
+      "word": "scarf",
+      "vi": "khăn quàng cổ",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-gloves",
+      "word": "gloves",
+      "vi": "găng tay",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-jacket",
+      "word": "jacket",
+      "vi": "áo khoác",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-boots",
+      "word": "boots",
+      "vi": "đôi ủng",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-warm",
+      "word": "warm",
+      "vi": "ấm áp",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-cold",
+      "word": "cold",
+      "vi": "lạnh",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-cool",
+      "word": "cool",
+      "vi": "mát mẻ",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-freezing",
+      "word": "freezing",
+      "vi": "lạnh cóng",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-sunshine",
+      "word": "sunshine",
+      "vi": "ánh nắng",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-shower",
+      "word": "shower",
+      "vi": "cơn mưa rào",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-degrees",
+      "word": "degrees",
+      "vi": "độ (nhiệt độ)",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-puddle",
+      "word": "puddle",
+      "vi": "vũng nước",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-snowman",
+      "word": "snowman",
+      "vi": "người tuyết",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    }
+  ]
+}

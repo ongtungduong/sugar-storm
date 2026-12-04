@@ -1,0 +1,37 @@
+﻿id,word,vi,pos,topic
+flyers-weather-cloud,cloud,đám mây,n,flyers-weather
+flyers-weather-cloudy,cloudy,nhiều mây,adj,flyers-weather
+flyers-weather-rain,rain,mưa,n,flyers-weather
+flyers-weather-rainy,rainy,có mưa,adj,flyers-weather
+flyers-weather-rainbow,rainbow,cầu vồng,n,flyers-weather
+flyers-weather-snow,snow,tuyết,n,flyers-weather
+flyers-weather-snowy,snowy,có tuyết,adj,flyers-weather
+flyers-weather-wind,wind,gió,n,flyers-weather
+flyers-weather-windy,windy,nhiều gió,adj,flyers-weather
+flyers-weather-sunny,sunny,nắng,adj,flyers-weather
+flyers-weather-weather,weather,thời tiết,n,flyers-weather
+flyers-weather-foggy,foggy,có sương mù,adj,flyers-weather
+flyers-weather-storm,storm,cơn bão,n,flyers-weather
+flyers-weather-stormy,stormy,có bão,adj,flyers-weather
+flyers-weather-autumn,autumn,mùa thu,n,flyers-weather
+flyers-weather-spring,spring,mùa xuân,n,flyers-weather
+flyers-weather-summer,summer,mùa hè,n,flyers-weather
+flyers-weather-winter,winter,mùa đông,n,flyers-weather
+flyers-weather-season,season,mùa,n,flyers-weather
+flyers-weather-thunder,thunder,sấm,n,flyers-weather
+flyers-weather-lightning,lightning,tia chớp,n,flyers-weather
+flyers-weather-forecast,forecast,dự báo,n,flyers-weather
+flyers-weather-umbrella,umbrella,cái ô,n,flyers-weather
+flyers-weather-scarf,scarf,khăn quàng cổ,n,flyers-weather
+flyers-weather-gloves,gloves,găng tay,n,flyers-weather
+flyers-weather-jacket,jacket,áo khoác,n,flyers-weather
+flyers-weather-boots,boots,đôi ủng,n,flyers-weather
+flyers-weather-warm,warm,ấm áp,adj,flyers-weather
+flyers-weather-cold,cold,lạnh,adj,flyers-weather
+flyers-weather-cool,cool,mát mẻ,adj,flyers-weather
+flyers-weather-freezing,freezing,lạnh cóng,adj,flyers-weather
+flyers-weather-sunshine,sunshine,ánh nắng,n,flyers-weather
+flyers-weather-shower,shower,cơn mưa rào,n,flyers-weather
+flyers-weather-degrees,degrees,độ (nhiệt độ),n,flyers-weather
+flyers-weather-puddle,puddle,vũng nước,n,flyers-weather
+flyers-weather-snowman,snowman,người tuyết,n,flyers-weather

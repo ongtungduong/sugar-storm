@@ -1,0 +1,256 @@
+{
+  "topics": [
+    {
+      "id": "movers-food",
+      "level": "movers",
+      "nameVi": "Đồ ăn và thức uống",
+      "phrases": [
+        "a bowl of soup",
+        "a glass of milk",
+        "chicken and rice"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "movers-food-bottle",
+      "word": "bottle",
+      "vi": "cái chai",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-bowl",
+      "word": "bowl",
+      "vi": "cái bát",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-cheese",
+      "word": "cheese",
+      "vi": "phô mai",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-coffee",
+      "word": "coffee",
+      "vi": "cà phê",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-cup",
+      "word": "cup",
+      "vi": "cái cốc",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-glass",
+      "word": "glass",
+      "vi": "cái ly",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-noodles",
+      "word": "noodles",
+      "vi": "mì sợi",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-pancake",
+      "word": "pancake",
+      "vi": "bánh kếp",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-pasta",
+      "word": "pasta",
+      "vi": "mì Ý",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-picnic",
+      "word": "picnic",
+      "vi": "buổi dã ngoại",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-salad",
+      "word": "salad",
+      "vi": "món rau trộn",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-sauce",
+      "word": "sauce",
+      "vi": "nước sốt",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-soup",
+      "word": "soup",
+      "vi": "món súp",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-tea",
+      "word": "tea",
+      "vi": "trà",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-apple",
+      "word": "apple",
+      "vi": "quả táo",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-banana",
+      "word": "banana",
+      "vi": "quả chuối",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-bread",
+      "word": "bread",
+      "vi": "bánh mì",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-burger",
+      "word": "burger",
+      "vi": "bánh mì kẹp thịt",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-carrot",
+      "word": "carrot",
+      "vi": "củ cà rốt",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-chicken",
+      "word": "chicken",
+      "vi": "thịt gà",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-juice",
+      "word": "juice",
+      "vi": "nước ép",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-lemon",
+      "word": "lemon",
+      "vi": "quả chanh",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-mango",
+      "word": "mango",
+      "vi": "quả xoài",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-meat",
+      "word": "meat",
+      "vi": "thịt",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-milk",
+      "word": "milk",
+      "vi": "sữa",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-onion",
+      "word": "onion",
+      "vi": "củ hành",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-potato",
+      "word": "potato",
+      "vi": "củ khoai tây",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-rice",
+      "word": "rice",
+      "vi": "cơm, gạo",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-tomato",
+      "word": "tomato",
+      "vi": "quả cà chua",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-water",
+      "word": "water",
+      "vi": "nước",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    }
+  ]
+}

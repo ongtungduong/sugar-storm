@@ -1,0 +1,114 @@
+﻿id,word,vi,pos,topic
+starters-animals-bear,bear,con gấu,n,starters-animals
+starters-animals-bird,bird,con chim,n,starters-animals
+starters-animals-cat,cat,con mèo,n,starters-animals
+starters-animals-cow,cow,con bò,n,starters-animals
+starters-animals-dog,dog,con chó,n,starters-animals
+starters-animals-duck,duck,con vịt,n,starters-animals
+starters-animals-fish,fish,con cá,n,starters-animals
+starters-animals-frog,frog,con ếch,n,starters-animals
+starters-animals-goat,goat,con dê,n,starters-animals
+starters-animals-hippo,hippo,con hà mã,n,starters-animals
+starters-animals-horse,horse,con ngựa,n,starters-animals
+starters-animals-mouse,mouse,con chuột,n,starters-animals
+starters-animals-sheep,sheep,con cừu,n,starters-animals
+starters-animals-snake,snake,con rắn,n,starters-animals
+starters-animals-tail,tail,cái đuôi,n,starters-animals
+starters-animals-tiger,tiger,con hổ,n,starters-animals
+starters-animals-zebra,zebra,con ngựa vằn,n,starters-animals
+starters-animals-zoo,zoo,sở thú,n,starters-animals
+starters-colours-red,red,màu đỏ,adj,starters-colours
+starters-colours-blue,blue,màu xanh dương,adj,starters-colours
+starters-colours-green,green,màu xanh lá,adj,starters-colours
+starters-colours-black,black,màu đen,adj,starters-colours
+starters-colours-white,white,màu trắng,adj,starters-colours
+starters-colours-pink,pink,màu hồng,adj,starters-colours
+starters-colours-brown,brown,màu nâu,adj,starters-colours
+starters-colours-grey,grey,màu xám,adj,starters-colours
+starters-colours-hat,hat,cái mũ,n,starters-colours
+starters-colours-dress,dress,váy liền,n,starters-colours
+starters-colours-shirt,shirt,áo sơ mi,n,starters-colours
+starters-colours-shoe,shoe,chiếc giày,n,starters-colours
+starters-colours-sock,sock,chiếc tất,n,starters-colours
+starters-colours-skirt,skirt,chân váy,n,starters-colours
+starters-colours-ball,ball,quả bóng,n,starters-colours
+starters-colours-doll,doll,búp bê,n,starters-colours
+starters-colours-kite,kite,cái diều,n,starters-colours
+starters-colours-robot,robot,người máy,n,starters-colours
+starters-colours-toy,toy,đồ chơi,n,starters-colours
+starters-colours-train,train,tàu hỏa,n,starters-colours
+starters-food-apple,apple,quả táo,n,starters-food
+starters-food-bread,bread,bánh mì,n,starters-food
+starters-food-cake,cake,bánh ngọt,n,starters-food
+starters-food-candy,candy,kẹo,n,starters-food
+starters-food-egg,egg,quả trứng,n,starters-food
+starters-food-food,food,đồ ăn,n,starters-food
+starters-food-fries,fries,khoai tây chiên,n,starters-food
+starters-food-fruit,fruit,trái cây,n,starters-food
+starters-food-grape,grape,quả nho,n,starters-food
+starters-food-juice,juice,nước ép,n,starters-food
+starters-food-kiwi,kiwi,quả kiwi,n,starters-food
+starters-food-lemon,lemon,quả chanh vàng,n,starters-food
+starters-food-lime,lime,quả chanh xanh,n,starters-food
+starters-food-mango,mango,quả xoài,n,starters-food
+starters-food-meat,meat,thịt,n,starters-food
+starters-food-milk,milk,sữa,n,starters-food
+starters-food-onion,onion,củ hành,n,starters-food
+starters-food-pear,pear,quả lê,n,starters-food
+starters-food-rice,rice,cơm,n,starters-food
+starters-food-water,water,nước,n,starters-food
+starters-family-baby,baby,em bé,n,starters-family
+starters-family-boy,boy,cậu bé,n,starters-family
+starters-family-child,child,đứa trẻ,n,starters-family
+starters-family-dad,dad,bố,n,starters-family
+starters-family-girl,girl,cô bé,n,starters-family
+starters-family-kid,kid,trẻ con,n,starters-family
+starters-family-man,man,người đàn ông,n,starters-family
+starters-family-mum,mum,mẹ,n,starters-family
+starters-family-woman,woman,người phụ nữ,n,starters-family
+starters-family-happy,happy,vui vẻ,adj,starters-family
+starters-family-sad,sad,buồn,adj,starters-family
+starters-family-old,old,già,adj,starters-family
+starters-family-young,young,trẻ,adj,starters-family
+starters-family-name,name,tên,n,starters-family
+starters-family-laugh,laugh,cười lớn,v,starters-family
+starters-family-love,love,yêu,v,starters-family
+starters-body-arm,arm,cánh tay,n,starters-body
+starters-body-body,body,cơ thể,n,starters-body
+starters-body-ear,ear,cái tai,n,starters-body
+starters-body-eye,eye,con mắt,n,starters-body
+starters-body-face,face,khuôn mặt,n,starters-body
+starters-body-foot,foot,bàn chân,n,starters-body
+starters-body-hair,hair,tóc,n,starters-body
+starters-body-hand,hand,bàn tay,n,starters-body
+starters-body-head,head,cái đầu,n,starters-body
+starters-body-leg,leg,cái chân,n,starters-body
+starters-body-mouth,mouth,cái miệng,n,starters-body
+starters-body-nose,nose,cái mũi,n,starters-body
+starters-body-smile,smile,mỉm cười,v,starters-body
+starters-body-clap,clap,vỗ tay,v,starters-body
+starters-body-jump,jump,nhảy,v,starters-body
+starters-body-kick,kick,đá,v,starters-body
+starters-body-run,run,chạy,v,starters-body
+starters-body-walk,walk,đi bộ,v,starters-body
+starters-body-wave,wave,vẫy tay,v,starters-body
+starters-body-swim,swim,bơi,v,starters-body
+starters-school-bag,bag,cặp sách,n,starters-school
+starters-school-board,board,cái bảng,n,starters-school
+starters-school-book,book,quyển sách,n,starters-school
+starters-school-box,box,cái hộp,n,starters-school
+starters-school-chair,chair,cái ghế,n,starters-school
+starters-school-desk,desk,bàn học,n,starters-school
+starters-school-table,table,cái bàn,n,starters-school
+starters-school-page,page,trang sách,n,starters-school
+starters-school-pen,pen,cái bút,n,starters-school
+starters-school-ruler,ruler,thước kẻ,n,starters-school
+starters-school-word,word,từ,n,starters-school
+starters-school-class,class,lớp học,n,starters-school
+starters-school-read,read,đọc,v,starters-school
+starters-school-write,write,viết,v,starters-school
+starters-school-draw,draw,vẽ,v,starters-school
+starters-school-paint,paint,tô màu,v,starters-school
+starters-school-spell,spell,đánh vần,v,starters-school
+starters-school-count,count,đếm,v,starters-school
+starters-school-ask,ask,hỏi,v,starters-school

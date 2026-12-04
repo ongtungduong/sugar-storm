@@ -1,14 +1,13 @@
 import { gameConfig } from '../src/config/gameConfig';
 import type { Topic, WordEntry } from '../src/core/types';
-import wordsJson from '../src/data/words.json';
-import topicsJson from '../src/data/topics.json';
+import { topics as allTopics, words as allWords } from '../src/data';
 
 const ALLOWED = /^[a-z ]+$/;
 
 /** Pure check of word/topic data; returns one message per problem (empty = valid). */
 export function validateWordData(words: WordEntry[], topics: Topic[]): string[] {
   const errors: string[] = [];
-  const topicIds = new Set(topics.map((t) => t.id));
+  const topicById = new Map(topics.map((t) => [t.id, t]));
   const seenIds = new Set<string>();
   const seenWords = new Set<string>();
   const countByTopic = new Map<string, number>();
@@ -33,17 +32,26 @@ export function validateWordData(words: WordEntry[], topics: Topic[]): string[] 
 
     if (!w.vi || w.vi.trim() === '') errors.push(`${where}: empty vi`);
 
-    if (!topicIds.has(w.topic)) errors.push(`${where}: unknown topic ${w.topic}`);
+    const topic = topicById.get(w.topic);
+    if (!topic) errors.push(`${where}: unknown topic ${w.topic}`);
+    else if (topic.level !== w.level) {
+      errors.push(`${where}: level ${w.level} differs from topic ${topic.id} level ${topic.level}`);
+    }
     countByTopic.set(w.topic, (countByTopic.get(w.topic) ?? 0) + 1);
   }
 
+  const seenTopicIds = new Set<string>();
+  const topicsPerLevel = new Map<string, number>();
   for (const t of topics) {
-    const sizes = gameConfig.waveSizes[t.level];
-    if (!sizes) {
+    if (seenTopicIds.has(t.id)) errors.push(`duplicate topic id: ${t.id}`);
+    seenTopicIds.add(t.id);
+    topicsPerLevel.set(t.level, (topicsPerLevel.get(t.level) ?? 0) + 1);
+
+    const needed = gameConfig.minWordsPerTopic[t.level];
+    if (needed === undefined) {
       errors.push(`topic ${t.id}: unknown level ${t.level}`);
       continue;
     }
-    const needed = sizes.reduce((a, b) => a + b, 0);
     const have = countByTopic.get(t.id) ?? 0;
     if (have < needed) errors.push(`topic ${t.id}: needs at least ${needed} words, has ${have}`);
 
@@ -56,6 +64,12 @@ export function validateWordData(words: WordEntry[], topics: Topic[]): string[] 
     }
   }
 
+  for (const [level, count] of topicsPerLevel) {
+    if (count > gameConfig.planetsPerGalaxy) {
+      errors.push(`level ${level} has ${count} topics, max ${gameConfig.planetsPerGalaxy}`);
+    }
+  }
+
   return errors;
 }
 
@@ -65,7 +79,7 @@ const proc = (globalThis as unknown as {
 }).process;
 
 function main(): void {
-  const errors = validateWordData(wordsJson as WordEntry[], topicsJson as Topic[]);
+  const errors = validateWordData(allWords, allTopics);
   if (errors.length > 0) {
     for (const e of errors) console.error(`ERROR ${e}`);
     console.error(`validate:words: ${errors.length} error(s)`);

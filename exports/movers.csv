@@ -1,0 +1,31 @@
+﻿id,word,vi,pos,topic
+movers-food-bottle,bottle,cái chai,n,movers-food
+movers-food-bowl,bowl,cái bát,n,movers-food
+movers-food-cheese,cheese,phô mai,n,movers-food
+movers-food-coffee,coffee,cà phê,n,movers-food
+movers-food-cup,cup,cái cốc,n,movers-food
+movers-food-glass,glass,cái ly,n,movers-food
+movers-food-noodles,noodles,mì sợi,n,movers-food
+movers-food-pancake,pancake,bánh kếp,n,movers-food
+movers-food-pasta,pasta,mì Ý,n,movers-food
+movers-food-picnic,picnic,buổi dã ngoại,n,movers-food
+movers-food-salad,salad,món rau trộn,n,movers-food
+movers-food-sauce,sauce,nước sốt,n,movers-food
+movers-food-soup,soup,món súp,n,movers-food
+movers-food-tea,tea,trà,n,movers-food
+movers-food-apple,apple,quả táo,n,movers-food
+movers-food-banana,banana,quả chuối,n,movers-food
+movers-food-bread,bread,bánh mì,n,movers-food
+movers-food-burger,burger,bánh mì kẹp thịt,n,movers-food
+movers-food-carrot,carrot,củ cà rốt,n,movers-food
+movers-food-chicken,chicken,thịt gà,n,movers-food
+movers-food-juice,juice,nước ép,n,movers-food
+movers-food-lemon,lemon,quả chanh,n,movers-food
+movers-food-mango,mango,quả xoài,n,movers-food
+movers-food-meat,meat,thịt,n,movers-food
+movers-food-milk,milk,sữa,n,movers-food
+movers-food-onion,onion,củ hành,n,movers-food
+movers-food-potato,potato,củ khoai tây,n,movers-food
+movers-food-rice,rice,"cơm, gạo",n,movers-food
+movers-food-tomato,tomato,quả cà chua,n,movers-food
+movers-food-water,water,nước,n,movers-food

@@ -1,13 +1,12 @@
 import { describe, expect, it } from 'vitest';
 import { validateWordData } from './validate-words';
 import type { Topic, WordEntry } from '../src/core/types';
-import realWords from '../src/data/words.json';
-import realTopics from '../src/data/topics.json';
+import { topics as realTopics, words as realWords } from '../src/data';
 
-// starters: length 2..5, needs 6+8+10 = 24 words and 3 phrases.
+// starters: length 2..5, needs gameConfig.minWordsPerTopic.starters = 15 words and 3 phrases.
 const STARTER_WORDS = [
   'ant', 'bat', 'bee', 'cat', 'cow', 'dog', 'duck', 'egg', 'fish', 'frog', 'goat', 'hen',
-  'horse', 'lion', 'mouse', 'owl', 'pig', 'rat', 'sheep', 'tiger', 'zebra', 'bird', 'bear', 'fox',
+  'horse', 'lion', 'mouse',
 ];
 
 function fixture(): { words: WordEntry[]; topics: Topic[] } {
@@ -31,7 +30,7 @@ describe('validateWordData', () => {
   });
 
   it('accepts the real data files', () => {
-    expect(validateWordData(realWords as WordEntry[], realTopics as Topic[])).toEqual([]);
+    expect(validateWordData(realWords, realTopics)).toEqual([]);
   });
 
   const cases: [string, (d: ReturnType<typeof fixture>) => void, RegExp][] = [
@@ -43,7 +42,16 @@ describe('validateWordData', () => {
     ['word too short', (d) => (d.words[0].word = 'a'), /length/i],
     ['empty vi', (d) => (d.words[0].vi = '  '), /empty vi/i],
     ['missing topic', (d) => (d.words[0].topic = 'ghost'), /unknown topic/i],
-    ['too few words', (d) => d.words.pop(), /needs at least 24 words/i],
+    ['too few words', (d) => d.words.pop(), /needs at least 15 words, has 14/i],
+    ['duplicate topic id', (d) => d.topics.push({ ...d.topics[0] }), /duplicate topic id: t/i],
+    [
+      'too many topics in a level',
+      (d) => {
+        for (let i = 1; i <= 6; i++) d.topics.push({ ...d.topics[0], id: `t${i}` });
+      },
+      /level starters has 7 topics, max 6/i,
+    ],
+    ['word level differs from topic level', (d) => (d.words[0].level = 'movers'), /level movers differs from topic t level starters/i],
     ['too few phrases', (d) => d.topics[0].phrases.pop(), /needs at least 3 phrases/i],
     ['bad phrase chars', (d) => (d.topics[0].phrases[0] = "it's a cat"), /phrase.*invalid characters/i],
   ];

@@ -1,0 +1,352 @@
+{
+  "topics": [
+    {
+      "id": "adult-work",
+      "level": "adult",
+      "nameVi": "Công việc",
+      "phrases": [
+        "meet the deadline",
+        "sign the contract",
+        "a job interview"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "adult-work-office",
+      "word": "office",
+      "vi": "văn phòng",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-manager",
+      "word": "manager",
+      "vi": "người quản lý",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-meeting",
+      "word": "meeting",
+      "vi": "cuộc họp",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-salary",
+      "word": "salary",
+      "vi": "tiền lương",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-colleague",
+      "word": "colleague",
+      "vi": "đồng nghiệp",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-employee",
+      "word": "employee",
+      "vi": "nhân viên",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-employer",
+      "word": "employer",
+      "vi": "người sử dụng lao động",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-interview",
+      "word": "interview",
+      "vi": "cuộc phỏng vấn",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-contract",
+      "word": "contract",
+      "vi": "hợp đồng",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-deadline",
+      "word": "deadline",
+      "vi": "hạn chót",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-schedule",
+      "word": "schedule",
+      "vi": "lịch trình",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-project",
+      "word": "project",
+      "vi": "dự án",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-customer",
+      "word": "customer",
+      "vi": "khách hàng",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-client",
+      "word": "client",
+      "vi": "khách hàng (dịch vụ)",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-company",
+      "word": "company",
+      "vi": "công ty",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-career",
+      "word": "career",
+      "vi": "sự nghiệp",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-promotion",
+      "word": "promotion",
+      "vi": "sự thăng chức",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-department",
+      "word": "department",
+      "vi": "phòng ban",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-experience",
+      "word": "experience",
+      "vi": "kinh nghiệm",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-qualification",
+      "word": "qualification",
+      "vi": "bằng cấp, trình độ",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-application",
+      "word": "application",
+      "vi": "đơn ứng tuyển",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-candidate",
+      "word": "candidate",
+      "vi": "ứng viên",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-report",
+      "word": "report",
+      "vi": "bản báo cáo",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-budget",
+      "word": "budget",
+      "vi": "ngân sách",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-invoice",
+      "word": "invoice",
+      "vi": "hóa đơn",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-presentation",
+      "word": "presentation",
+      "vi": "bài thuyết trình",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-negotiate",
+      "word": "negotiate",
+      "vi": "đàm phán",
+      "pos": "v",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-overtime",
+      "word": "overtime",
+      "vi": "giờ làm thêm",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-retire",
+      "word": "retire",
+      "vi": "nghỉ hưu",
+      "pos": "v",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-resign",
+      "word": "resign",
+      "vi": "từ chức",
+      "pos": "v",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-recruit",
+      "word": "recruit",
+      "vi": "tuyển dụng",
+      "pos": "v",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-training",
+      "word": "training",
+      "vi": "sự đào tạo",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-workplace",
+      "word": "workplace",
+      "vi": "nơi làm việc",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-teamwork",
+      "word": "teamwork",
+      "vi": "làm việc nhóm",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-skills",
+      "word": "skills",
+      "vi": "kỹ năng",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-profession",
+      "word": "profession",
+      "vi": "nghề nghiệp",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-business",
+      "word": "business",
+      "vi": "kinh doanh",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-industry",
+      "word": "industry",
+      "vi": "ngành công nghiệp",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-assistant",
+      "word": "assistant",
+      "vi": "trợ lý",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-supervisor",
+      "word": "supervisor",
+      "vi": "người giám sát",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-commute",
+      "word": "commute",
+      "vi": "đi làm hằng ngày",
+      "pos": "v",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-agenda",
+      "word": "agenda",
+      "vi": "chương trình họp",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    }
+  ]
+}

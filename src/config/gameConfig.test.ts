@@ -18,6 +18,10 @@ describe('gameConfig matches the approved design', () => {
     expect(gameConfig.waveSizes.adult).toEqual([12, 14, 16]);
   });
 
+  it('min words per topic: 15/18/21/24', () => {
+    expect(gameConfig.minWordsPerTopic).toEqual({ starters: 15, movers: 18, flyers: 21, adult: 24 });
+  });
+
   it('max on-screen enemies: starters 4 .. adult 8, non-decreasing', () => {
     expect(gameConfig.maxOnScreen.starters).toBe(4);
     expect(gameConfig.maxOnScreen.adult).toBe(8);

@@ -9,6 +9,7 @@
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "validate:words": "tsx scripts/validate-words.ts",
+    "export:csv": "node scripts/export-csv.mjs",
     "test": "vitest run && npm run validate:words",
     "check": "npm run typecheck && npm test && npm run build"
   },

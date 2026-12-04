@@ -1,0 +1,43 @@
+﻿id,word,vi,pos,topic
+adult-work-office,office,văn phòng,n,adult-work
+adult-work-manager,manager,người quản lý,n,adult-work
+adult-work-meeting,meeting,cuộc họp,n,adult-work
+adult-work-salary,salary,tiền lương,n,adult-work
+adult-work-colleague,colleague,đồng nghiệp,n,adult-work
+adult-work-employee,employee,nhân viên,n,adult-work
+adult-work-employer,employer,người sử dụng lao động,n,adult-work
+adult-work-interview,interview,cuộc phỏng vấn,n,adult-work
+adult-work-contract,contract,hợp đồng,n,adult-work
+adult-work-deadline,deadline,hạn chót,n,adult-work
+adult-work-schedule,schedule,lịch trình,n,adult-work
+adult-work-project,project,dự án,n,adult-work
+adult-work-customer,customer,khách hàng,n,adult-work
+adult-work-client,client,khách hàng (dịch vụ),n,adult-work
+adult-work-company,company,công ty,n,adult-work
+adult-work-career,career,sự nghiệp,n,adult-work
+adult-work-promotion,promotion,sự thăng chức,n,adult-work
+adult-work-department,department,phòng ban,n,adult-work
+adult-work-experience,experience,kinh nghiệm,n,adult-work
+adult-work-qualification,qualification,"bằng cấp, trình độ",n,adult-work
+adult-work-application,application,đơn ứng tuyển,n,adult-work
+adult-work-candidate,candidate,ứng viên,n,adult-work
+adult-work-report,report,bản báo cáo,n,adult-work
+adult-work-budget,budget,ngân sách,n,adult-work
+adult-work-invoice,invoice,hóa đơn,n,adult-work
+adult-work-presentation,presentation,bài thuyết trình,n,adult-work
+adult-work-negotiate,negotiate,đàm phán,v,adult-work
+adult-work-overtime,overtime,giờ làm thêm,n,adult-work
+adult-work-retire,retire,nghỉ hưu,v,adult-work
+adult-work-resign,resign,từ chức,v,adult-work
+adult-work-recruit,recruit,tuyển dụng,v,adult-work
+adult-work-training,training,sự đào tạo,n,adult-work
+adult-work-workplace,workplace,nơi làm việc,n,adult-work
+adult-work-teamwork,teamwork,làm việc nhóm,n,adult-work
+adult-work-skills,skills,kỹ năng,n,adult-work
+adult-work-profession,profession,nghề nghiệp,n,adult-work
+adult-work-business,business,kinh doanh,n,adult-work
+adult-work-industry,industry,ngành công nghiệp,n,adult-work
+adult-work-assistant,assistant,trợ lý,n,adult-work
+adult-work-supervisor,supervisor,người giám sát,n,adult-work
+adult-work-commute,commute,đi làm hằng ngày,v,adult-work
+adult-work-agenda,agenda,chương trình họp,n,adult-work
