@@ -3,15 +3,79 @@
     {
       "id": "flyers-weather",
       "level": "flyers",
-      "nameVi": "Thời tiết",
+      "nameVi": "Thời tiết và các mùa",
       "phrases": [
-        "a stormy night",
-        "it is very windy",
-        "take your umbrella"
+        "a cold winter",
+        "it is very foggy",
+        "build a snowman",
+        "a warm spring day"
+      ]
+    },
+    {
+      "id": "flyers-time",
+      "level": "flyers",
+      "nameVi": "Thời gian và ngày tháng",
+      "phrases": [
+        "see you tomorrow",
+        "half past nine",
+        "a quarter to ten",
+        "late at midnight"
+      ]
+    },
+    {
+      "id": "flyers-nature",
+      "level": "flyers",
+      "nameVi": "Thiên nhiên và vũ trụ",
+      "phrases": [
+        "a rocket in space",
+        "the eagle can fly",
+        "a deep dark cave",
+        "fish in the stream"
+      ]
+    },
+    {
+      "id": "flyers-travel",
+      "level": "flyers",
+      "nameVi": "Du lịch và giao thông",
+      "phrases": [
+        "at the airport",
+        "take a taxi",
+        "cross the bridge",
+        "pack your suitcase"
+      ]
+    },
+    {
+      "id": "flyers-jobs",
+      "level": "flyers",
+      "nameVi": "Công việc và nghề nghiệp",
+      "phrases": [
+        "she is a pilot",
+        "work in an office",
+        "the waiter brings soup",
+        "a famous singer"
+      ]
+    },
+    {
+      "id": "flyers-describing",
+      "level": "flyers",
+      "nameVi": "Cảm xúc và tính chất",
+      "phrases": [
+        "i am so excited",
+        "a lovely surprise",
+        "the soup is delicious",
+        "an enormous castle"
       ]
     }
   ],
   "words": [
+    {
+      "id": "flyers-weather-autumn",
+      "word": "autumn",
+      "vi": "mùa thu",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
     {
       "id": "flyers-weather-cloud",
       "word": "cloud",
@@ -29,6 +93,30 @@
       "topic": "flyers-weather"
     },
     {
+      "id": "flyers-weather-cold",
+      "word": "cold",
+      "vi": "lạnh",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-foggy",
+      "word": "foggy",
+      "vi": "có sương mù",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-glove",
+      "word": "glove",
+      "vi": "găng tay",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
       "id": "flyers-weather-rain",
       "word": "rain",
       "vi": "mưa",
@@ -37,17 +125,17 @@
       "topic": "flyers-weather"
     },
     {
-      "id": "flyers-weather-rainy",
-      "word": "rainy",
-      "vi": "có mưa",
-      "pos": "adj",
+      "id": "flyers-weather-rainbow",
+      "word": "rainbow",
+      "vi": "cầu vồng",
+      "pos": "n",
       "level": "flyers",
       "topic": "flyers-weather"
     },
     {
-      "id": "flyers-weather-rainbow",
-      "word": "rainbow",
-      "vi": "cầu vồng",
+      "id": "flyers-weather-sledge",
+      "word": "sledge",
+      "vi": "xe trượt tuyết",
       "pos": "n",
       "level": "flyers",
       "topic": "flyers-weather"
@@ -61,10 +149,82 @@
       "topic": "flyers-weather"
     },
     {
-      "id": "flyers-weather-snowy",
-      "word": "snowy",
-      "vi": "có tuyết",
+      "id": "flyers-weather-snowball",
+      "word": "snowball",
+      "vi": "quả cầu tuyết",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-snowboard",
+      "word": "snowboard",
+      "vi": "ván trượt tuyết",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-snowman",
+      "word": "snowman",
+      "vi": "người tuyết",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-spring",
+      "word": "spring",
+      "vi": "mùa xuân",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-storm",
+      "word": "storm",
+      "vi": "cơn bão",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-summer",
+      "word": "summer",
+      "vi": "mùa hè",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-sunny",
+      "word": "sunny",
+      "vi": "nắng",
       "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-umbrella",
+      "word": "umbrella",
+      "vi": "cái ô",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-warm",
+      "word": "warm",
+      "vi": "ấm áp",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-weather"
+    },
+    {
+      "id": "flyers-weather-weather",
+      "word": "weather",
+      "vi": "thời tiết",
+      "pos": "n",
       "level": "flyers",
       "topic": "flyers-weather"
     },
@@ -79,72 +239,8 @@
     {
       "id": "flyers-weather-windy",
       "word": "windy",
-      "vi": "nhiều gió",
+      "vi": "có gió",
       "pos": "adj",
-      "level": "flyers",
-      "topic": "flyers-weather"
-    },
-    {
-      "id": "flyers-weather-sunny",
-      "word": "sunny",
-      "vi": "nắng",
-      "pos": "adj",
-      "level": "flyers",
-      "topic": "flyers-weather"
-    },
-    {
-      "id": "flyers-weather-weather",
-      "word": "weather",
-      "vi": "thời tiết",
-      "pos": "n",
-      "level": "flyers",
-      "topic": "flyers-weather"
-    },
-    {
-      "id": "flyers-weather-foggy",
-      "word": "foggy",
-      "vi": "có sương mù",
-      "pos": "adj",
-      "level": "flyers",
-      "topic": "flyers-weather"
-    },
-    {
-      "id": "flyers-weather-storm",
-      "word": "storm",
-      "vi": "cơn bão",
-      "pos": "n",
-      "level": "flyers",
-      "topic": "flyers-weather"
-    },
-    {
-      "id": "flyers-weather-stormy",
-      "word": "stormy",
-      "vi": "có bão",
-      "pos": "adj",
-      "level": "flyers",
-      "topic": "flyers-weather"
-    },
-    {
-      "id": "flyers-weather-autumn",
-      "word": "autumn",
-      "vi": "mùa thu",
-      "pos": "n",
-      "level": "flyers",
-      "topic": "flyers-weather"
-    },
-    {
-      "id": "flyers-weather-spring",
-      "word": "spring",
-      "vi": "mùa xuân",
-      "pos": "n",
-      "level": "flyers",
-      "topic": "flyers-weather"
-    },
-    {
-      "id": "flyers-weather-summer",
-      "word": "summer",
-      "vi": "mùa hè",
-      "pos": "n",
       "level": "flyers",
       "topic": "flyers-weather"
     },
@@ -157,148 +253,1012 @@
       "topic": "flyers-weather"
     },
     {
-      "id": "flyers-weather-season",
-      "word": "season",
-      "vi": "mùa",
+      "id": "flyers-time-april",
+      "word": "april",
+      "vi": "tháng Tư",
       "pos": "n",
       "level": "flyers",
-      "topic": "flyers-weather"
+      "topic": "flyers-time"
     },
     {
-      "id": "flyers-weather-thunder",
-      "word": "thunder",
-      "vi": "sấm",
+      "id": "flyers-time-august",
+      "word": "august",
+      "vi": "tháng Tám",
       "pos": "n",
       "level": "flyers",
-      "topic": "flyers-weather"
+      "topic": "flyers-time"
     },
     {
-      "id": "flyers-weather-lightning",
-      "word": "lightning",
-      "vi": "tia chớp",
+      "id": "flyers-time-calendar",
+      "word": "calendar",
+      "vi": "lịch",
       "pos": "n",
       "level": "flyers",
-      "topic": "flyers-weather"
+      "topic": "flyers-time"
     },
     {
-      "id": "flyers-weather-forecast",
-      "word": "forecast",
-      "vi": "dự báo",
+      "id": "flyers-time-date",
+      "word": "date",
+      "vi": "ngày tháng",
       "pos": "n",
       "level": "flyers",
-      "topic": "flyers-weather"
+      "topic": "flyers-time"
     },
     {
-      "id": "flyers-weather-umbrella",
-      "word": "umbrella",
-      "vi": "cái ô",
+      "id": "flyers-time-december",
+      "word": "december",
+      "vi": "tháng Mười Hai",
       "pos": "n",
       "level": "flyers",
-      "topic": "flyers-weather"
+      "topic": "flyers-time"
     },
     {
-      "id": "flyers-weather-scarf",
-      "word": "scarf",
-      "vi": "khăn quàng cổ",
+      "id": "flyers-time-diary",
+      "word": "diary",
+      "vi": "nhật ký",
       "pos": "n",
       "level": "flyers",
-      "topic": "flyers-weather"
+      "topic": "flyers-time"
     },
     {
-      "id": "flyers-weather-gloves",
-      "word": "gloves",
-      "vi": "găng tay",
-      "pos": "n",
-      "level": "flyers",
-      "topic": "flyers-weather"
-    },
-    {
-      "id": "flyers-weather-jacket",
-      "word": "jacket",
-      "vi": "áo khoác",
-      "pos": "n",
-      "level": "flyers",
-      "topic": "flyers-weather"
-    },
-    {
-      "id": "flyers-weather-boots",
-      "word": "boots",
-      "vi": "đôi ủng",
-      "pos": "n",
-      "level": "flyers",
-      "topic": "flyers-weather"
-    },
-    {
-      "id": "flyers-weather-warm",
-      "word": "warm",
-      "vi": "ấm áp",
+      "id": "flyers-time-early",
+      "word": "early",
+      "vi": "sớm",
       "pos": "adj",
       "level": "flyers",
-      "topic": "flyers-weather"
+      "topic": "flyers-time"
     },
     {
-      "id": "flyers-weather-cold",
-      "word": "cold",
-      "vi": "lạnh",
+      "id": "flyers-time-february",
+      "word": "february",
+      "vi": "tháng Hai",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-time"
+    },
+    {
+      "id": "flyers-time-hour",
+      "word": "hour",
+      "vi": "giờ, tiếng đồng hồ",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-time"
+    },
+    {
+      "id": "flyers-time-january",
+      "word": "january",
+      "vi": "tháng Một",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-time"
+    },
+    {
+      "id": "flyers-time-july",
+      "word": "july",
+      "vi": "tháng Bảy",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-time"
+    },
+    {
+      "id": "flyers-time-june",
+      "word": "june",
+      "vi": "tháng Sáu",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-time"
+    },
+    {
+      "id": "flyers-time-late",
+      "word": "late",
+      "vi": "muộn",
       "pos": "adj",
       "level": "flyers",
-      "topic": "flyers-weather"
+      "topic": "flyers-time"
     },
     {
-      "id": "flyers-weather-cool",
-      "word": "cool",
-      "vi": "mát mẻ",
+      "id": "flyers-time-march",
+      "word": "march",
+      "vi": "tháng Ba",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-time"
+    },
+    {
+      "id": "flyers-time-midday",
+      "word": "midday",
+      "vi": "giữa trưa",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-time"
+    },
+    {
+      "id": "flyers-time-midnight",
+      "word": "midnight",
+      "vi": "nửa đêm",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-time"
+    },
+    {
+      "id": "flyers-time-minute",
+      "word": "minute",
+      "vi": "phút",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-time"
+    },
+    {
+      "id": "flyers-time-month",
+      "word": "month",
+      "vi": "tháng",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-time"
+    },
+    {
+      "id": "flyers-time-november",
+      "word": "november",
+      "vi": "tháng Mười Một",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-time"
+    },
+    {
+      "id": "flyers-time-october",
+      "word": "october",
+      "vi": "tháng Mười",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-time"
+    },
+    {
+      "id": "flyers-time-quarter",
+      "word": "quarter",
+      "vi": "một phần tư, mười lăm phút",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-time"
+    },
+    {
+      "id": "flyers-time-september",
+      "word": "september",
+      "vi": "tháng Chín",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-time"
+    },
+    {
+      "id": "flyers-time-soon",
+      "word": "soon",
+      "vi": "sớm, chẳng bao lâu nữa",
+      "pos": "adv",
+      "level": "flyers",
+      "topic": "flyers-time"
+    },
+    {
+      "id": "flyers-time-tomorrow",
+      "word": "tomorrow",
+      "vi": "ngày mai",
+      "pos": "adv",
+      "level": "flyers",
+      "topic": "flyers-time"
+    },
+    {
+      "id": "flyers-time-tonight",
+      "word": "tonight",
+      "vi": "tối nay",
+      "pos": "adv",
+      "level": "flyers",
+      "topic": "flyers-time"
+    },
+    {
+      "id": "flyers-nature-beetle",
+      "word": "beetle",
+      "vi": "con bọ cánh cứng",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-nature"
+    },
+    {
+      "id": "flyers-nature-butterfly",
+      "word": "butterfly",
+      "vi": "con bướm",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-nature"
+    },
+    {
+      "id": "flyers-nature-camel",
+      "word": "camel",
+      "vi": "lạc đà",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-nature"
+    },
+    {
+      "id": "flyers-nature-cave",
+      "word": "cave",
+      "vi": "hang động",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-nature"
+    },
+    {
+      "id": "flyers-nature-desert",
+      "word": "desert",
+      "vi": "sa mạc",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-nature"
+    },
+    {
+      "id": "flyers-nature-dinosaur",
+      "word": "dinosaur",
+      "vi": "khủng long",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-nature"
+    },
+    {
+      "id": "flyers-nature-eagle",
+      "word": "eagle",
+      "vi": "đại bàng",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-nature"
+    },
+    {
+      "id": "flyers-nature-earth",
+      "word": "earth",
+      "vi": "Trái Đất",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-nature"
+    },
+    {
+      "id": "flyers-nature-extinct",
+      "word": "extinct",
+      "vi": "tuyệt chủng",
       "pos": "adj",
       "level": "flyers",
-      "topic": "flyers-weather"
+      "topic": "flyers-nature"
     },
     {
-      "id": "flyers-weather-freezing",
-      "word": "freezing",
-      "vi": "lạnh cóng",
+      "id": "flyers-nature-hill",
+      "word": "hill",
+      "vi": "ngọn đồi",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-nature"
+    },
+    {
+      "id": "flyers-nature-insect",
+      "word": "insect",
+      "vi": "côn trùng",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-nature"
+    },
+    {
+      "id": "flyers-nature-nest",
+      "word": "nest",
+      "vi": "tổ chim",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-nature"
+    },
+    {
+      "id": "flyers-nature-ocean",
+      "word": "ocean",
+      "vi": "đại dương",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-nature"
+    },
+    {
+      "id": "flyers-nature-octopus",
+      "word": "octopus",
+      "vi": "bạch tuộc",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-nature"
+    },
+    {
+      "id": "flyers-nature-planet",
+      "word": "planet",
+      "vi": "hành tinh",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-nature"
+    },
+    {
+      "id": "flyers-nature-pond",
+      "word": "pond",
+      "vi": "cái ao",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-nature"
+    },
+    {
+      "id": "flyers-nature-rocket",
+      "word": "rocket",
+      "vi": "tên lửa",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-nature"
+    },
+    {
+      "id": "flyers-nature-space",
+      "word": "space",
+      "vi": "vũ trụ",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-nature"
+    },
+    {
+      "id": "flyers-nature-spaceship",
+      "word": "spaceship",
+      "vi": "tàu vũ trụ",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-nature"
+    },
+    {
+      "id": "flyers-nature-stone",
+      "word": "stone",
+      "vi": "hòn đá",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-nature"
+    },
+    {
+      "id": "flyers-nature-stream",
+      "word": "stream",
+      "vi": "dòng suối",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-nature"
+    },
+    {
+      "id": "flyers-nature-swan",
+      "word": "swan",
+      "vi": "thiên nga",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-nature"
+    },
+    {
+      "id": "flyers-nature-tortoise",
+      "word": "tortoise",
+      "vi": "con rùa cạn",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-nature"
+    },
+    {
+      "id": "flyers-nature-wing",
+      "word": "wing",
+      "vi": "cánh",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-nature"
+    },
+    {
+      "id": "flyers-nature-wood",
+      "word": "wood",
+      "vi": "gỗ, khu rừng nhỏ",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-nature"
+    },
+    {
+      "id": "flyers-travel-airport",
+      "word": "airport",
+      "vi": "sân bay",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-travel"
+    },
+    {
+      "id": "flyers-travel-ambulance",
+      "word": "ambulance",
+      "vi": "xe cứu thương",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-travel"
+    },
+    {
+      "id": "flyers-travel-backpack",
+      "word": "backpack",
+      "vi": "ba lô",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-travel"
+    },
+    {
+      "id": "flyers-travel-bicycle",
+      "word": "bicycle",
+      "vi": "xe đạp",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-travel"
+    },
+    {
+      "id": "flyers-travel-bridge",
+      "word": "bridge",
+      "vi": "cây cầu",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-travel"
+    },
+    {
+      "id": "flyers-travel-castle",
+      "word": "castle",
+      "vi": "lâu đài",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-travel"
+    },
+    {
+      "id": "flyers-travel-engine",
+      "word": "engine",
+      "vi": "động cơ",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-travel"
+    },
+    {
+      "id": "flyers-travel-entrance",
+      "word": "entrance",
+      "vi": "lối vào",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-travel"
+    },
+    {
+      "id": "flyers-travel-exit",
+      "word": "exit",
+      "vi": "lối ra",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-travel"
+    },
+    {
+      "id": "flyers-travel-explore",
+      "word": "explore",
+      "vi": "khám phá",
+      "pos": "v",
+      "level": "flyers",
+      "topic": "flyers-travel"
+    },
+    {
+      "id": "flyers-travel-gate",
+      "word": "gate",
+      "vi": "cổng",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-travel"
+    },
+    {
+      "id": "flyers-travel-hotel",
+      "word": "hotel",
+      "vi": "khách sạn",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-travel"
+    },
+    {
+      "id": "flyers-travel-journey",
+      "word": "journey",
+      "vi": "chuyến đi",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-travel"
+    },
+    {
+      "id": "flyers-travel-motorway",
+      "word": "motorway",
+      "vi": "đường cao tốc",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-travel"
+    },
+    {
+      "id": "flyers-travel-museum",
+      "word": "museum",
+      "vi": "bảo tàng",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-travel"
+    },
+    {
+      "id": "flyers-travel-passenger",
+      "word": "passenger",
+      "vi": "hành khách",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-travel"
+    },
+    {
+      "id": "flyers-travel-path",
+      "word": "path",
+      "vi": "con đường mòn",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-travel"
+    },
+    {
+      "id": "flyers-travel-platform",
+      "word": "platform",
+      "vi": "sân ga",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-travel"
+    },
+    {
+      "id": "flyers-travel-railway",
+      "word": "railway",
+      "vi": "đường sắt",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-travel"
+    },
+    {
+      "id": "flyers-travel-suitcase",
+      "word": "suitcase",
+      "vi": "va li",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-travel"
+    },
+    {
+      "id": "flyers-travel-taxi",
+      "word": "taxi",
+      "vi": "xe taxi",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-travel"
+    },
+    {
+      "id": "flyers-travel-timetable",
+      "word": "timetable",
+      "vi": "lịch trình, thời gian biểu",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-travel"
+    },
+    {
+      "id": "flyers-travel-traffic",
+      "word": "traffic",
+      "vi": "giao thông, xe cộ",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-travel"
+    },
+    {
+      "id": "flyers-travel-tyre",
+      "word": "tyre",
+      "vi": "lốp xe",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-travel"
+    },
+    {
+      "id": "flyers-travel-wheel",
+      "word": "wheel",
+      "vi": "bánh xe",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-travel"
+    },
+    {
+      "id": "flyers-jobs-actor",
+      "word": "actor",
+      "vi": "diễn viên",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-jobs"
+    },
+    {
+      "id": "flyers-jobs-artist",
+      "word": "artist",
+      "vi": "họa sĩ",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-jobs"
+    },
+    {
+      "id": "flyers-jobs-astronaut",
+      "word": "astronaut",
+      "vi": "phi hành gia",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-jobs"
+    },
+    {
+      "id": "flyers-jobs-bank",
+      "word": "bank",
+      "vi": "ngân hàng",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-jobs"
+    },
+    {
+      "id": "flyers-jobs-business",
+      "word": "business",
+      "vi": "việc kinh doanh",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-jobs"
+    },
+    {
+      "id": "flyers-jobs-college",
+      "word": "college",
+      "vi": "trường cao đẳng",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-jobs"
+    },
+    {
+      "id": "flyers-jobs-designer",
+      "word": "designer",
+      "vi": "nhà thiết kế",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-jobs"
+    },
+    {
+      "id": "flyers-jobs-engineer",
+      "word": "engineer",
+      "vi": "kỹ sư",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-jobs"
+    },
+    {
+      "id": "flyers-jobs-factory",
+      "word": "factory",
+      "vi": "nhà máy",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-jobs"
+    },
+    {
+      "id": "flyers-jobs-invent",
+      "word": "invent",
+      "vi": "phát minh",
+      "pos": "v",
+      "level": "flyers",
+      "topic": "flyers-jobs"
+    },
+    {
+      "id": "flyers-jobs-king",
+      "word": "king",
+      "vi": "nhà vua",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-jobs"
+    },
+    {
+      "id": "flyers-jobs-manager",
+      "word": "manager",
+      "vi": "người quản lý",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-jobs"
+    },
+    {
+      "id": "flyers-jobs-mechanic",
+      "word": "mechanic",
+      "vi": "thợ máy",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-jobs"
+    },
+    {
+      "id": "flyers-jobs-meeting",
+      "word": "meeting",
+      "vi": "cuộc họp",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-jobs"
+    },
+    {
+      "id": "flyers-jobs-member",
+      "word": "member",
+      "vi": "thành viên",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-jobs"
+    },
+    {
+      "id": "flyers-jobs-office",
+      "word": "office",
+      "vi": "văn phòng",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-jobs"
+    },
+    {
+      "id": "flyers-jobs-pilot",
+      "word": "pilot",
+      "vi": "phi công",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-jobs"
+    },
+    {
+      "id": "flyers-jobs-queen",
+      "word": "queen",
+      "vi": "nữ hoàng",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-jobs"
+    },
+    {
+      "id": "flyers-jobs-repair",
+      "word": "repair",
+      "vi": "sửa chữa",
+      "pos": "v",
+      "level": "flyers",
+      "topic": "flyers-jobs"
+    },
+    {
+      "id": "flyers-jobs-singer",
+      "word": "singer",
+      "vi": "ca sĩ",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-jobs"
+    },
+    {
+      "id": "flyers-jobs-student",
+      "word": "student",
+      "vi": "sinh viên, học sinh",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-jobs"
+    },
+    {
+      "id": "flyers-jobs-team",
+      "word": "team",
+      "vi": "đội, nhóm",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-jobs"
+    },
+    {
+      "id": "flyers-jobs-uniform",
+      "word": "uniform",
+      "vi": "đồng phục",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-jobs"
+    },
+    {
+      "id": "flyers-jobs-waiter",
+      "word": "waiter",
+      "vi": "người bồi bàn",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-jobs"
+    },
+    {
+      "id": "flyers-jobs-winner",
+      "word": "winner",
+      "vi": "người chiến thắng",
+      "pos": "n",
+      "level": "flyers",
+      "topic": "flyers-jobs"
+    },
+    {
+      "id": "flyers-describing-amazing",
+      "word": "amazing",
+      "vi": "tuyệt vời, kinh ngạc",
       "pos": "adj",
       "level": "flyers",
-      "topic": "flyers-weather"
+      "topic": "flyers-describing"
     },
     {
-      "id": "flyers-weather-sunshine",
-      "word": "sunshine",
-      "vi": "ánh nắng",
-      "pos": "n",
+      "id": "flyers-describing-bored",
+      "word": "bored",
+      "vi": "chán",
+      "pos": "adj",
       "level": "flyers",
-      "topic": "flyers-weather"
+      "topic": "flyers-describing"
     },
     {
-      "id": "flyers-weather-shower",
-      "word": "shower",
-      "vi": "cơn mưa rào",
-      "pos": "n",
+      "id": "flyers-describing-cheap",
+      "word": "cheap",
+      "vi": "rẻ",
+      "pos": "adj",
       "level": "flyers",
-      "topic": "flyers-weather"
+      "topic": "flyers-describing"
     },
     {
-      "id": "flyers-weather-degrees",
-      "word": "degrees",
-      "vi": "độ (nhiệt độ)",
-      "pos": "n",
+      "id": "flyers-describing-delicious",
+      "word": "delicious",
+      "vi": "ngon",
+      "pos": "adj",
       "level": "flyers",
-      "topic": "flyers-weather"
+      "topic": "flyers-describing"
     },
     {
-      "id": "flyers-weather-puddle",
-      "word": "puddle",
-      "vi": "vũng nước",
-      "pos": "n",
+      "id": "flyers-describing-enormous",
+      "word": "enormous",
+      "vi": "khổng lồ",
+      "pos": "adj",
       "level": "flyers",
-      "topic": "flyers-weather"
+      "topic": "flyers-describing"
     },
     {
-      "id": "flyers-weather-snowman",
-      "word": "snowman",
-      "vi": "người tuyết",
-      "pos": "n",
+      "id": "flyers-describing-excellent",
+      "word": "excellent",
+      "vi": "xuất sắc",
+      "pos": "adj",
       "level": "flyers",
-      "topic": "flyers-weather"
+      "topic": "flyers-describing"
+    },
+    {
+      "id": "flyers-describing-excited",
+      "word": "excited",
+      "vi": "hào hứng",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-describing"
+    },
+    {
+      "id": "flyers-describing-expensive",
+      "word": "expensive",
+      "vi": "đắt",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-describing"
+    },
+    {
+      "id": "flyers-describing-friendly",
+      "word": "friendly",
+      "vi": "thân thiện",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-describing"
+    },
+    {
+      "id": "flyers-describing-horrible",
+      "word": "horrible",
+      "vi": "kinh khủng",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-describing"
+    },
+    {
+      "id": "flyers-describing-kind",
+      "word": "kind",
+      "vi": "tốt bụng",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-describing"
+    },
+    {
+      "id": "flyers-describing-lazy",
+      "word": "lazy",
+      "vi": "lười biếng",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-describing"
+    },
+    {
+      "id": "flyers-describing-lovely",
+      "word": "lovely",
+      "vi": "đáng yêu",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-describing"
+    },
+    {
+      "id": "flyers-describing-lucky",
+      "word": "lucky",
+      "vi": "may mắn",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-describing"
+    },
+    {
+      "id": "flyers-describing-noisy",
+      "word": "noisy",
+      "vi": "ồn ào",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-describing"
+    },
+    {
+      "id": "flyers-describing-pleased",
+      "word": "pleased",
+      "vi": "hài lòng",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-describing"
+    },
+    {
+      "id": "flyers-describing-popular",
+      "word": "popular",
+      "vi": "được ưa chuộng",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-describing"
+    },
+    {
+      "id": "flyers-describing-soft",
+      "word": "soft",
+      "vi": "mềm",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-describing"
+    },
+    {
+      "id": "flyers-describing-special",
+      "word": "special",
+      "vi": "đặc biệt",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-describing"
+    },
+    {
+      "id": "flyers-describing-strange",
+      "word": "strange",
+      "vi": "kỳ lạ",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-describing"
+    },
+    {
+      "id": "flyers-describing-unhappy",
+      "word": "unhappy",
+      "vi": "không vui",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-describing"
+    },
+    {
+      "id": "flyers-describing-unkind",
+      "word": "unkind",
+      "vi": "không tử tế",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-describing"
+    },
+    {
+      "id": "flyers-describing-untidy",
+      "word": "untidy",
+      "vi": "bừa bộn",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-describing"
+    },
+    {
+      "id": "flyers-describing-unusual",
+      "word": "unusual",
+      "vi": "khác thường",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-describing"
+    },
+    {
+      "id": "flyers-describing-wonderful",
+      "word": "wonderful",
+      "vi": "tuyệt vời",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-describing"
+    },
+    {
+      "id": "flyers-describing-worried",
+      "word": "worried",
+      "vi": "lo lắng",
+      "pos": "adj",
+      "level": "flyers",
+      "topic": "flyers-describing"
     }
   ]
 }
