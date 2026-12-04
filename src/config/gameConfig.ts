@@ -54,7 +54,13 @@ export const gameConfig = {
 
   powerUps: { streakForPowerUp: 10, maxSlots: 3, freezeMs: 5000, freezeFactor: 0.5 },
 
-  boss: { tiers: 3, bulletWordLength: [2, 4] as [number, number] },
+  boss: {
+    tiers: 3,
+    bulletWordLength: [2, 4] as [number, number],
+    /** Time between letter bullets, ms (my call, tune after playtest). */
+    fireIntervalMs: { starters: 4500, movers: 4000, flyers: 3500, adult: 3000 } as PerLevel<number>,
+    maxBullets: 3,
+  },
 
   meaningPopupMs: 1500,
 } as const;

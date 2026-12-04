@@ -1,5 +1,6 @@
 import Phaser from 'phaser';
 import { gameConfig } from '../config/gameConfig';
+import { bossPhrases, bulletWordPool } from '../core/bossPlan';
 import { DifficultyDirector } from '../core/DifficultyDirector';
 import { Scoring } from '../core/Scoring';
 import { TypingEngine, type TypingEvent } from '../core/TypingEngine';
@@ -7,6 +8,7 @@ import type { Level, Topic, WordEntry } from '../core/types';
 import { WordBank } from '../core/WordBank';
 import wordsJson from '../data/words.json';
 import topicsJson from '../data/topics.json';
+import { Boss } from '../game/Boss';
 import { fireBullet } from '../game/Bullet';
 import { Enemy } from '../game/Enemy';
 import { Hud } from '../game/Hud';
@@ -27,6 +29,7 @@ export class GameScene extends Phaser.Scene {
   private scoring!: Scoring;
   private director!: DifficultyDirector;
   private waves!: WaveController;
+  private boss?: Boss;
   private hud!: Hud;
   private ship!: Ship;
   private sparks!: Phaser.GameObjects.Particles.ParticleEmitter;
@@ -79,8 +82,8 @@ export class GameScene extends Phaser.Scene {
       onEnemyBottom: (e) => this.enemyReachedBottom(e),
       onWavesComplete: () => this.events.emit('waves-complete'),
     });
-    // Until the boss exists (Task 9), clearing the waves wins the level.
-    this.events.once('waves-complete', () => this.finish('won'));
+    this.boss = undefined;
+    this.events.once('waves-complete', () => this.startBoss());
     this.waves.start();
 
     this.input.keyboard?.on('keydown', this.onKey, this);
@@ -96,6 +99,29 @@ export class GameScene extends Phaser.Scene {
   update(_time: number, delta: number): void {
     if (this.state !== 'playing') return;
     this.waves.update(delta);
+    this.boss?.update(delta);
+  }
+
+  /** Everything lockable: wave enemies, the boss phrase, and letter bullets. */
+  private targets(): Enemy[] {
+    return this.boss ? [...this.waves.enemies, ...this.boss.targets] : this.waves.enemies;
+  }
+
+  private startBoss(): void {
+    const phrases = bossPhrases(bank.phrases(this.topicId), gameConfig.boss.tiers);
+    if (phrases.length === 0) {
+      this.finish('won'); // no phrases for this topic: the validator should prevent this
+      return;
+    }
+    this.hud.banner('BOSS!');
+    this.boss = new Boss(this, this.level, phrases, bulletWordPool(bank.forTopic(this.topicId), gameConfig.boss.bulletWordLength), this.director, {
+      onBulletBottom: (b) => this.enemyReachedBottom(b),
+      onTierLost: () => this.cameras.main.shake(200, 0.01),
+      onDefeated: (x, y) => {
+        this.sparks.explode(120, x, y);
+        this.finish('won');
+      },
+    });
   }
 
   private onKey(e: KeyboardEvent): void {
@@ -108,14 +134,14 @@ export class GameScene extends Phaser.Scene {
     if (this.state !== 'playing') return;
     if (e.key === 'Escape') {
       this.engine.cancel();
-      this.waves.enemies.forEach((en) => en.setTyped(0));
+      this.targets().forEach((en) => en.setTyped(0));
       return;
     }
-    this.handle(this.engine.input(e.key, this.waves.enemies.map((en) => en.toTarget())));
+    this.handle(this.engine.input(e.key, this.targets().map((en) => en.toTarget())));
   }
 
   private handle(ev: TypingEvent): void {
-    const enemies = this.waves.enemies;
+    const enemies = this.targets();
     const target = enemies.find((en) => en.enemyId === ev.targetId);
     switch (ev.kind) {
       case 'lock':
@@ -133,8 +159,13 @@ export class GameScene extends Phaser.Scene {
         this.scoring.onWordComplete(target.word.length);
         this.director.onKill();
         target.setTyped(target.word.length);
-        this.waves.remove(target);
-        this.shoot(target, () => this.explode(target));
+        if (this.boss?.isBody(target)) {
+          this.shoot(target, () => this.boss?.phraseCompleted());
+        } else {
+          this.waves.remove(target);
+          this.boss?.removeBullet(target);
+          this.shoot(target, () => this.explode(target));
+        }
         break;
       case 'miss':
         this.scoring.onKey(false);
@@ -182,9 +213,11 @@ export class GameScene extends Phaser.Scene {
   }
 
   private finish(result: 'over' | 'won'): void {
+    if (this.state === 'over' || this.state === 'won') return;
     this.state = result;
     const s = this.scoring.summary(this.time.now - this.startedAt, result === 'won');
-    const head = result === 'over' ? 'Thua rồi!' : 'Hoàn thành 3 đợt!';
+    this.events.emit(result === 'won' ? 'level-complete' : 'level-failed', s);
+    const head = result === 'over' ? 'Thua rồi!' : 'Thắng rồi! Đã hạ boss!';
     this.showOverlay(`${head}\nĐiểm ${s.score} · ${s.wpm} WPM · ${Math.round(s.accuracy * 100)}%\nNhấn Enter để chơi lại`);
   }
 

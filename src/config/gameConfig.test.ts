@@ -42,6 +42,7 @@ describe('gameConfig matches the approved design', () => {
   it('boss: 3 health tiers, letter-bullet words 2-4 chars', () => {
     expect(gameConfig.boss.tiers).toBe(3);
     expect(gameConfig.boss.bulletWordLength).toEqual([2, 4]);
+    expect(gameConfig.boss.maxBullets).toBe(3);
   });
 
   it('save key and topics per galaxy', () => {
