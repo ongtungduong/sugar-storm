@@ -25,6 +25,8 @@ export class Boss {
   private readonly hpBar: Phaser.GameObjects.Rectangle;
   private readonly hpBack: Phaser.GameObjects.Rectangle;
   private tier = 0;
+  /** Bomb hits on the current tier; three of them cost the tier (spec: boss loses 1/3 tier per bomb). */
+  private chips = 0;
   private entered = false;
   private sinceFire = 0;
   private elapsed = 0;
@@ -68,14 +70,19 @@ export class Boss {
     return e === this.body;
   }
 
-  /** The current phrase was typed in full: lose one tier, then next phrase or defeat. */
-  phraseCompleted(): void {
+  /**
+   * The phrase on `body` was finished (typed or bombed): lose one tier, then next phrase or defeat.
+   * Ignored if `body` is no longer the current phrase, so a late bullet cannot cost a second tier.
+   */
+  phraseCompleted(body: Enemy | undefined = this.body): void {
+    if (!body || body !== this.body) return;
     const old = this.body;
     this.body = undefined;
     old?.destroy();
     this.tier += 1;
+    this.chips = 0;
     const left = this.phrases.length - this.tier;
-    this.hpBar.width = (BAR_WIDTH * left) / this.phrases.length;
+    this.renderHp();
     this.cb.onTierLost(left);
     if (left <= 0) {
       this.bullets.forEach((b) => b.destroy());
@@ -87,6 +94,24 @@ export class Boss {
     }
     this.spawnBody(BOSS_Y);
     this.scene.tweens.add({ targets: this.body, scale: { from: 1.25, to: 1 }, duration: 300 });
+  }
+
+  /** Bomb: take a third of a tier; the third bomb on one tier finishes that tier. */
+  chip(): void {
+    if (!this.entered || !this.body) return;
+    this.chips += 1;
+    if (this.chips >= 3) {
+      this.phraseCompleted();
+      return;
+    }
+    this.renderHp();
+  }
+
+  /** Bomb: removes every letter bullet and returns them for the explosion. */
+  clearBullets(): Enemy[] {
+    const all = [...this.bullets];
+    this.bullets.clear();
+    return all;
   }
 
   removeBullet(b: Enemy): void {
@@ -116,6 +141,11 @@ export class Boss {
         this.cb.onBulletBottom(b);
       }
     }
+  }
+
+  private renderHp(): void {
+    const left = this.phrases.length - this.tier - this.chips / 3;
+    this.hpBar.width = Math.max(0, (BAR_WIDTH * left) / this.phrases.length);
   }
 
   private spawnBody(y: number): void {

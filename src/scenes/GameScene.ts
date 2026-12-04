@@ -2,9 +2,10 @@ import Phaser from 'phaser';
 import { gameConfig } from '../config/gameConfig';
 import { bossPhrases, bulletWordPool } from '../core/bossPlan';
 import { DifficultyDirector } from '../core/DifficultyDirector';
+import { POWER_UP_KEYS, PowerUpInventory, randomPowerUp } from '../core/PowerUpInventory';
 import { Scoring } from '../core/Scoring';
 import { TypingEngine, type TypingEvent } from '../core/TypingEngine';
-import type { Level, Topic, WordEntry } from '../core/types';
+import type { Level, PowerUp, Topic, WordEntry } from '../core/types';
 import { WordBank } from '../core/WordBank';
 import wordsJson from '../data/words.json';
 import topicsJson from '../data/topics.json';
@@ -12,6 +13,7 @@ import { Boss } from '../game/Boss';
 import { fireBullet } from '../game/Bullet';
 import { Enemy } from '../game/Enemy';
 import { Hud } from '../game/Hud';
+import { PowerUpSlots } from '../game/PowerUpSlots';
 import { Ship } from '../game/Ship';
 import { WaveController } from '../game/WaveController';
 
@@ -30,6 +32,10 @@ export class GameScene extends Phaser.Scene {
   private director!: DifficultyDirector;
   private waves!: WaveController;
   private boss?: Boss;
+  private inventory!: PowerUpInventory;
+  private slots!: PowerUpSlots;
+  private freezeUntil = 0;
+  private freezeTint!: Phaser.GameObjects.Rectangle;
   private hud!: Hud;
   private ship!: Ship;
   private sparks!: Phaser.GameObjects.Particles.ParticleEmitter;
@@ -75,6 +81,11 @@ export class GameScene extends Phaser.Scene {
 
     this.ship = new Ship(this, width / 2, height - 40);
     this.hud = new Hud(this);
+    this.inventory = new PowerUpInventory();
+    this.slots = new PowerUpSlots(this);
+    this.slots.update(this.inventory);
+    this.freezeUntil = 0;
+    this.freezeTint = this.add.rectangle(0, 0, width, height, 0x7ee8fa, 0.12).setOrigin(0).setDepth(3).setVisible(false);
     this.refreshHud();
 
     this.waves = new WaveController(this, this.level, this.topicId, bank, this.director, {
@@ -98,8 +109,11 @@ export class GameScene extends Phaser.Scene {
 
   update(_time: number, delta: number): void {
     if (this.state !== 'playing') return;
-    this.waves.update(delta);
-    this.boss?.update(delta);
+    const frozen = this.time.now < this.freezeUntil;
+    this.freezeTint.setVisible(frozen);
+    const slow = frozen ? gameConfig.powerUps.freezeFactor : 1;
+    this.waves.update(delta, slow);
+    this.boss?.update(delta, slow);
   }
 
   /** Everything lockable: wave enemies, the boss phrase, and letter bullets. */
@@ -132,6 +146,11 @@ export class GameScene extends Phaser.Scene {
       return;
     }
     if (this.state !== 'playing') return;
+    const powerUp = POWER_UP_KEYS[e.key];
+    if (powerUp) {
+      this.usePowerUp(powerUp);
+      return;
+    }
     if (e.key === 'Escape') {
       this.engine.cancel();
       this.targets().forEach((en) => en.setTyped(0));
@@ -156,11 +175,11 @@ export class GameScene extends Phaser.Scene {
       case 'complete':
         if (!target) return;
         this.scoring.onKey(true);
-        this.scoring.onWordComplete(target.word.length);
+        if (this.scoring.onWordComplete(target.word.length).earnedPowerUp) this.earnPowerUp();
         this.director.onKill();
         target.setTyped(target.word.length);
         if (this.boss?.isBody(target)) {
-          this.shoot(target, () => this.boss?.phraseCompleted());
+          this.shoot(target, () => this.boss?.phraseCompleted(target));
         } else {
           this.waves.remove(target);
           this.boss?.removeBullet(target);
@@ -174,6 +193,39 @@ export class GameScene extends Phaser.Scene {
         break;
       case 'ignored':
         return;
+    }
+    this.refreshHud();
+  }
+
+  private earnPowerUp(): void {
+    if (this.inventory.add(randomPowerUp())) {
+      this.slots.update(this.inventory);
+      this.hud.banner('+1 vật phẩm!', 600);
+    }
+  }
+
+  private usePowerUp(type: PowerUp): void {
+    if (type === 'shield' && this.lives >= gameConfig.lives) {
+      this.hud.banner('Mạng đã đầy', 600); // keep the shield for later
+      return;
+    }
+    if (!this.inventory.use(type)) return;
+    this.slots.update(this.inventory);
+    switch (type) {
+      case 'bomb': {
+        this.engine.cancel(); // the locked enemy may be among those destroyed
+        const hit = [...this.waves.clearAll(), ...(this.boss?.clearBullets() ?? [])];
+        hit.forEach((en) => this.explode(en));
+        this.boss?.chip();
+        this.cameras.main.flash(200, 255, 220, 240);
+        break;
+      }
+      case 'freeze':
+        this.freezeUntil = this.time.now + gameConfig.powerUps.freezeMs;
+        break;
+      case 'shield':
+        this.lives += 1;
+        break;
     }
     this.refreshHud();
   }

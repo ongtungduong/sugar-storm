@@ -60,6 +60,13 @@ export class WaveController {
     this.slots.delete(enemy);
   }
 
+  /** Bomb: removes every enemy of the current wave and returns them for the explosion. */
+  clearAll(): Enemy[] {
+    const all = [...this.slots.keys()];
+    this.slots.clear();
+    return all;
+  }
+
   update(delta: number, slowFactor = 1): void {
     if (this.done) return;
     this.elapsed += delta;
