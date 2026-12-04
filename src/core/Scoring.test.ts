@@ -89,4 +89,10 @@ describe('Scoring', () => {
     s.onWordComplete(1);
     expect(s.streak).toBe(1);
   });
+
+  it('a dirty word (streak stays 0) never earns a power-up', () => {
+    const s = new Scoring();
+    s.onKey(false);
+    expect(s.onWordComplete(3).earnedPowerUp).toBe(false);
+  });
 });

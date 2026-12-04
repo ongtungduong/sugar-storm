@@ -33,7 +33,7 @@ export class Scoring {
     this.maxStreak = Math.max(this.maxStreak, this._streak);
     const points = len * 10 * this.multiplier;
     this.score += points;
-    const earnedPowerUp = this._streak % gameConfig.powerUps.streakForPowerUp === 0;
+    const earnedPowerUp = this._streak > 0 && this._streak % gameConfig.powerUps.streakForPowerUp === 0;
     return { points, earnedPowerUp };
   }
 
