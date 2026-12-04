@@ -3,6 +3,7 @@ import { gameConfig } from '../config/gameConfig';
 import type { DifficultyDirector } from '../core/DifficultyDirector';
 import type { Level } from '../core/types';
 import type { WordBank } from '../core/WordBank';
+import { ENEMY_TEXTURES } from '../assets/sprites';
 import { Enemy } from './Enemy';
 import { FORMATION_ORDER, formationPositions } from './formations';
 
@@ -113,7 +114,8 @@ export class WaveController {
 
     words.forEach((w, i) => {
       const p = slots[i];
-      const enemy = new Enemy(this.scene, p.x, -40, `e${this.nextId++}`, w.word, this.scene.time.now + i);
+      const texture = Phaser.Utils.Array.GetRandom(ENEMY_TEXTURES) as string;
+      const enemy = new Enemy(this.scene, p.x, -40, `e${this.nextId++}`, w.word, this.scene.time.now + i, { texture });
       const slot: Slot = { mode: 'entering', slotX: p.x, diveStartX: p.x, diveT: 0 };
       this.slots.set(enemy, slot);
       this.scene.tweens.add({

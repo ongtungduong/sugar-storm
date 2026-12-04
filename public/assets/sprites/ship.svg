@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 80" width="64" height="80">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.6" stop-color="#f4eefe"/>
+      <stop offset="1" stop-color="#cfc2f0"/>
+    </linearGradient>
+    <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff3a8"/>
+      <stop offset="0.5" stop-color="#ffd166"/>
+      <stop offset="1" stop-color="#ff8f5a"/>
+    </linearGradient>
+    <radialGradient id="glass" cx="0.35" cy="0.35" r="0.8">
+      <stop offset="0" stop-color="#e6fbff"/>
+      <stop offset="1" stop-color="#6fd3f5"/>
+    </radialGradient>
+    <clipPath id="hull">
+      <path d="M32 5 C43 13 47 28 47 44 L47 59 Q47 63 43 63 L21 63 Q17 63 17 59 L17 44 C17 28 21 13 32 5 Z"/>
+    </clipPath>
+    <g id="sil">
+      <path d="M32 5 C43 13 47 28 47 44 L47 59 Q47 63 43 63 L21 63 Q17 63 17 59 L17 44 C17 28 21 13 32 5 Z"/>
+      <path d="M18 40 L6 56 Q4 62 9 63 L18 60 Z"/>
+      <path d="M46 40 L58 56 Q60 62 55 63 L46 60 Z"/>
+      <path d="M23 62 Q24 72 32 77 Q40 72 41 62 Z"/>
+    </g>
+  </defs>
+  <g transform="translate(32 41) scale(0.86) translate(-32 -41)">
+  <!-- light outer rim -->
+  <use href="#sil" fill="#fff3fb" stroke="#fff3fb" stroke-width="9" stroke-linejoin="round"/>
+
+  <!-- flame -->
+  <path d="M23 62 Q24 72 32 77 Q40 72 41 62 Z" fill="url(#flame)" stroke="#2a1640" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M28 63 Q29 69 32 72 Q35 69 36 63 Z" fill="#fffbe0"/>
+
+  <!-- fins -->
+  <path d="M18 40 L6 56 Q4 62 9 63 L18 60 Z" fill="#b69cff" stroke="#2a1640" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M46 40 L58 56 Q60 62 55 63 L46 60 Z" fill="#b69cff" stroke="#2a1640" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- hull with candy-cane stripes -->
+  <path d="M32 5 C43 13 47 28 47 44 L47 59 Q47 63 43 63 L21 63 Q17 63 17 59 L17 44 C17 28 21 13 32 5 Z" fill="url(#body)"/>
+  <g clip-path="url(#hull)">
+    <path d="M10 50 L54 36 M10 60 L54 46 M10 70 L54 56" stroke="#ff8fcf" stroke-width="4.5"/>
+    <!-- mint nose cone -->
+    <path d="M10 20 Q32 26 54 20 L54 0 L10 0 Z" fill="#7ee8c8"/>
+    <path d="M10 20 Q32 26 54 20" fill="none" stroke="#2a1640" stroke-width="2.5"/>
+    <!-- soft side shading -->
+    <rect x="41" y="0" width="8" height="64" fill="#9a84d6" opacity="0.25"/>
+  </g>
+  <path d="M32 5 C43 13 47 28 47 44 L47 59 Q47 63 43 63 L21 63 Q17 63 17 59 L17 44 C17 28 21 13 32 5 Z" fill="none" stroke="#2a1640" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- window -->
+  <circle cx="32" cy="34" r="7.5" fill="url(#glass)" stroke="#2a1640" stroke-width="3"/>
+  <path d="M28 31 Q30 28.5 33 28.5" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- gloss -->
+  <path d="M22 46 L22 56" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity="0.9"/>
+  </g>
+</svg>

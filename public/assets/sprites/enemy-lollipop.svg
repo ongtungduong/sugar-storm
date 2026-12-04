@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <radialGradient id="candy" cx="0.38" cy="0.32" r="0.75">
+      <stop offset="0" stop-color="#ffd1ec"/>
+      <stop offset="0.6" stop-color="#ff8fcf"/>
+      <stop offset="1" stop-color="#e865b4"/>
+    </radialGradient>
+    <linearGradient id="stick" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dcd3f2"/>
+    </linearGradient>
+    <clipPath id="headClip">
+      <circle cx="64" cy="48" r="36"/>
+    </clipPath>
+    <g id="sil">
+      <circle cx="64" cy="48" r="36"/>
+      <rect x="58" y="78" width="12" height="36" rx="6"/>
+      <ellipse cx="55" cy="116" rx="8" ry="5"/>
+      <ellipse cx="73" cy="116" rx="8" ry="5"/>
+      <circle cx="41" cy="82" r="5"/>
+      <circle cx="87" cy="82" r="5"/>
+      <path d="M60 94 Q48 92 42 84 M68 94 Q80 92 86 84"/>
+    </g>
+  </defs>
+  <g transform="translate(64 66) scale(0.9) translate(-64 -66)">
+  <!-- light outer rim -->
+  <use href="#sil" fill="#fff3fb" stroke="#fff3fb" stroke-width="15" stroke-linejoin="round" stroke-linecap="round"/>
+
+  <!-- arms (behind stick) -->
+  <path d="M60 94 Q48 92 42 84" fill="none" stroke="#2a1640" stroke-width="7" stroke-linecap="round"/>
+  <path d="M60 94 Q48 92 42 84" fill="none" stroke="#fff6fb" stroke-width="3" stroke-linecap="round"/>
+  <path d="M68 94 Q80 92 86 84" fill="none" stroke="#2a1640" stroke-width="7" stroke-linecap="round"/>
+  <path d="M68 94 Q80 92 86 84" fill="none" stroke="#fff6fb" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="41" cy="82" r="5" fill="#8ff0d0" stroke="#2a1640" stroke-width="3"/>
+  <circle cx="87" cy="82" r="5" fill="#8ff0d0" stroke="#2a1640" stroke-width="3"/>
+
+  <!-- feet -->
+  <ellipse cx="55" cy="116" rx="8" ry="5" fill="#8ff0d0" stroke="#2a1640" stroke-width="3"/>
+  <ellipse cx="73" cy="116" rx="8" ry="5" fill="#8ff0d0" stroke="#2a1640" stroke-width="3"/>
+
+  <!-- stick body with candy stripes -->
+  <rect x="58" y="78" width="12" height="36" rx="6" fill="url(#stick)" stroke="#2a1640" stroke-width="3.5"/>
+  <path d="M60 92 L68 88 M60 101 L68 97 M60 110 L68 106" stroke="#ff8fcf" stroke-width="3" stroke-linecap="round"/>
+
+
+  <!-- swirl candy head -->
+  <circle cx="64" cy="48" r="36" fill="url(#candy)"/>
+  <g clip-path="url(#headClip)">
+    <path d="M64 48 a4 4 0 0 1 8 0 a8 8 0 0 1 -16 0 a12 12 0 0 1 24 0 a16 16 0 0 1 -32 0 a20 20 0 0 1 40 0 a24 24 0 0 1 -48 0 a28 28 0 0 1 56 0 a32 32 0 0 1 -64 0"
+          fill="none" stroke="#fff4fa" stroke-width="5" stroke-linecap="round" opacity="0.85"/>
+    <!-- soft bottom shading -->
+    <ellipse cx="64" cy="86" rx="44" ry="18" fill="#b8459a" opacity="0.25"/>
+  </g>
+  <circle cx="64" cy="48" r="36" fill="none" stroke="#2a1640" stroke-width="4"/>
+  <!-- glossy highlight -->
+  <path d="M40 30 Q48 18 62 16" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" opacity="0.9"/>
+
+  <!-- face plate for readability -->
+  <ellipse cx="64" cy="52" rx="24" ry="17" fill="#fff4fa" opacity="0.55"/>
+
+  <!-- eyes -->
+  <circle cx="53" cy="47" r="9" fill="#ffffff" stroke="#2a1640" stroke-width="3"/>
+  <circle cx="75" cy="47" r="9" fill="#ffffff" stroke="#2a1640" stroke-width="3"/>
+  <circle cx="55" cy="49" r="5" fill="#2a1640"/>
+  <circle cx="77" cy="49" r="5" fill="#2a1640"/>
+  <circle cx="57" cy="47" r="1.8" fill="#ffffff"/>
+  <circle cx="79" cy="47" r="1.8" fill="#ffffff"/>
+  <!-- mischievous brows -->
+  <path d="M46 36 Q52 33 58 37" fill="none" stroke="#2a1640" stroke-width="3" stroke-linecap="round"/>
+  <path d="M70 37 Q76 33 82 36" fill="none" stroke="#2a1640" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- cheeks -->
+  <ellipse cx="46" cy="58" rx="4" ry="2.5" fill="#ff5fa8" opacity="0.6"/>
+  <ellipse cx="82" cy="58" rx="4" ry="2.5" fill="#ff5fa8" opacity="0.6"/>
+
+  <!-- grin with tongue -->
+  <path d="M56 58 Q64 68 72 58 Z" fill="#7a1f52" stroke="#2a1640" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M60 62.5 Q64 60 68 62.5 Q64 66 60 62.5 Z" fill="#ff7fb8"/>
+  <path d="M60 58.6 L61.5 61 L63 58.9 Z" fill="#ffffff"/>
+  </g>
+</svg>
