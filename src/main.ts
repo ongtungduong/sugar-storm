@@ -1,6 +1,7 @@
 import Phaser from 'phaser';
 import { gameConfig } from './config/gameConfig';
 import { BootScene } from './scenes/BootScene';
+import { GameScene } from './scenes/GameScene';
 
 new Phaser.Game({
   type: Phaser.AUTO,
@@ -12,5 +13,5 @@ new Phaser.Game({
     width: gameConfig.width,
     height: gameConfig.height,
   },
-  scene: [BootScene],
+  scene: [BootScene, GameScene],
 });
