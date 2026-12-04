@@ -2,6 +2,9 @@ import Phaser from 'phaser';
 import { gameConfig } from '../config/gameConfig';
 import { bossPhrases, bulletWordPool } from '../core/bossPlan';
 import { DifficultyDirector } from '../core/DifficultyDirector';
+import { planetOrder } from '../core/planets';
+import { ProgressStore } from '../core/ProgressStore';
+import { SpeechService } from '../core/SpeechService';
 import { POWER_UP_KEYS, PowerUpInventory, randomPowerUp } from '../core/PowerUpInventory';
 import { Scoring } from '../core/Scoring';
 import { TypingEngine, type TypingEvent } from '../core/TypingEngine';
@@ -19,6 +22,8 @@ import { WaveController } from '../game/WaveController';
 
 const DEFAULT_TOPIC = 'starters-animals';
 const bank = new WordBank(wordsJson as WordEntry[], topicsJson as Topic[]);
+const store = new ProgressStore(planetOrder(topicsJson as Topic[]));
+const speech = new SpeechService();
 
 export interface GameSceneData {
   topicId?: string;
@@ -36,6 +41,7 @@ export class GameScene extends Phaser.Scene {
   private slots!: PowerUpSlots;
   private freezeUntil = 0;
   private freezeTint!: Phaser.GameObjects.Rectangle;
+  private meaningOf = new Map<string, string>();
   private hud!: Hud;
   private ship!: Ship;
   private sparks!: Phaser.GameObjects.Particles.ParticleEmitter;
@@ -65,6 +71,10 @@ export class GameScene extends Phaser.Scene {
     this.overlay = undefined;
     this.startedAt = this.time.now;
     this.lastMultiplier = this.director.speedMultiplier;
+    this.meaningOf = new Map(bank.forTopic(this.topicId).map((w) => [w.word, w.vi]));
+    const { settings } = store.load();
+    speech.setEnabled(settings.voice);
+    speech.setAccent(settings.accent);
 
     if (!this.textures.exists('spark')) {
       const g = this.make.graphics({ x: 0, y: 0 }, false);
@@ -97,11 +107,14 @@ export class GameScene extends Phaser.Scene {
     this.events.once('waves-complete', () => this.startBoss());
     this.waves.start();
 
-    this.input.keyboard?.on('keydown', this.onKey, this);
+    // Raw DOM listener, not Phaser's keyboard plugin: the plugin replays earlier keys when
+    // several arrive in one frame (fast typing), which turned correct letters into misses.
+    const keyListener = (e: KeyboardEvent) => this.onKey(e);
+    window.addEventListener('keydown', keyListener);
     this.game.events.on(Phaser.Core.Events.BLUR, this.onBlur, this);
     this.game.events.on(Phaser.Core.Events.FOCUS, this.onFocus, this);
     this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => {
-      this.input.keyboard?.off('keydown', this.onKey, this);
+      window.removeEventListener('keydown', keyListener);
       this.game.events.off(Phaser.Core.Events.BLUR, this.onBlur, this);
       this.game.events.off(Phaser.Core.Events.FOCUS, this.onFocus, this);
     });
@@ -178,6 +191,7 @@ export class GameScene extends Phaser.Scene {
         if (this.scoring.onWordComplete(target.word.length).earnedPowerUp) this.earnPowerUp();
         this.director.onKill();
         target.setTyped(target.word.length);
+        this.revealWord(target);
         if (this.boss?.isBody(target)) {
           this.shoot(target, () => this.boss?.phraseCompleted(target));
         } else {
@@ -195,6 +209,21 @@ export class GameScene extends Phaser.Scene {
         return;
     }
     this.refreshHud();
+  }
+
+  /** Learning moment: show the Vietnamese meaning where the word died and say the word. */
+  private revealWord(target: Enemy): void {
+    speech.speak(target.word);
+    const vi = this.meaningOf.get(target.word);
+    if (!vi) return; // boss phrases have no stored meaning
+    const t = this.add
+      .text(target.x, target.y - 20, vi, {
+        fontFamily: 'sans-serif', fontSize: '24px', fontStyle: 'bold', color: '#b8ff9f',
+        backgroundColor: '#00000088', padding: { x: 8, y: 4 },
+      })
+      .setOrigin(0.5)
+      .setDepth(7);
+    this.tweens.add({ targets: t, y: t.y - 50, alpha: 0, delay: gameConfig.meaningPopupMs * 0.6, duration: gameConfig.meaningPopupMs * 0.4, onComplete: () => t.destroy() });
   }
 
   private earnPowerUp(): void {
@@ -260,6 +289,10 @@ export class GameScene extends Phaser.Scene {
     this.hud.update({ lives: this.lives, score: this.scoring.summary(1, true).score, streak: this.scoring.streak, multiplier: this.scoring.multiplier });
     if (import.meta.env.DEV && this.director.speedMultiplier !== this.lastMultiplier) {
       this.lastMultiplier = this.director.speedMultiplier;
+    this.meaningOf = new Map(bank.forTopic(this.topicId).map((w) => [w.word, w.vi]));
+    const { settings } = store.load();
+    speech.setEnabled(settings.voice);
+    speech.setAccent(settings.accent);
       console.debug(`[difficulty] speedMultiplier=${this.lastMultiplier}`);
     }
   }
