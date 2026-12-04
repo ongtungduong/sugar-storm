@@ -1,31 +1,131 @@
 ﻿id,word,vi,pos,topic
-movers-food-bottle,bottle,cái chai,n,movers-food
-movers-food-bowl,bowl,cái bát,n,movers-food
 movers-food-cheese,cheese,phô mai,n,movers-food
 movers-food-coffee,coffee,cà phê,n,movers-food
-movers-food-cup,cup,cái cốc,n,movers-food
-movers-food-glass,glass,cái ly,n,movers-food
+movers-food-tea,tea,trà,n,movers-food
+movers-food-soup,soup,món súp,n,movers-food
+movers-food-salad,salad,món sa lát,n,movers-food
+movers-food-sauce,sauce,nước sốt,n,movers-food
+movers-food-pasta,pasta,mì Ý,n,movers-food
 movers-food-noodles,noodles,mì sợi,n,movers-food
 movers-food-pancake,pancake,bánh kếp,n,movers-food
-movers-food-pasta,pasta,mì Ý,n,movers-food
+movers-food-bowl,bowl,cái bát,n,movers-food
+movers-food-cup,cup,cái cốc,n,movers-food
+movers-food-glass,glass,cái ly,n,movers-food
+movers-food-plate,plate,cái đĩa,n,movers-food
+movers-food-bottle,bottle,cái chai,n,movers-food
+movers-food-cook,cook,nấu ăn,v,movers-food
+movers-food-hungry,hungry,đói bụng,adj,movers-food
+movers-food-thirsty,thirsty,khát nước,adj,movers-food
+movers-food-sweet,sweet,ngọt,adj,movers-food
 movers-food-picnic,picnic,buổi dã ngoại,n,movers-food
-movers-food-salad,salad,món rau trộn,n,movers-food
-movers-food-sauce,sauce,nước sốt,n,movers-food
-movers-food-soup,soup,món súp,n,movers-food
-movers-food-tea,tea,trà,n,movers-food
-movers-food-apple,apple,quả táo,n,movers-food
-movers-food-banana,banana,quả chuối,n,movers-food
-movers-food-bread,bread,bánh mì,n,movers-food
-movers-food-burger,burger,bánh mì kẹp thịt,n,movers-food
-movers-food-carrot,carrot,củ cà rốt,n,movers-food
-movers-food-chicken,chicken,thịt gà,n,movers-food
-movers-food-juice,juice,nước ép,n,movers-food
-movers-food-lemon,lemon,quả chanh,n,movers-food
-movers-food-mango,mango,quả xoài,n,movers-food
-movers-food-meat,meat,thịt,n,movers-food
-movers-food-milk,milk,sữa,n,movers-food
-movers-food-onion,onion,củ hành,n,movers-food
-movers-food-potato,potato,củ khoai tây,n,movers-food
-movers-food-rice,rice,"cơm, gạo",n,movers-food
-movers-food-tomato,tomato,quả cà chua,n,movers-food
-movers-food-water,water,nước,n,movers-food
+movers-animals-bat,bat,con dơi,n,movers-animals
+movers-animals-cage,cage,cái lồng,n,movers-animals
+movers-animals-dolphin,dolphin,cá heo,n,movers-animals
+movers-animals-fly,fly,con ruồi,n,movers-animals
+movers-animals-kitten,kitten,mèo con,n,movers-animals
+movers-animals-lion,lion,sư tử,n,movers-animals
+movers-animals-panda,panda,gấu trúc,n,movers-animals
+movers-animals-parrot,parrot,con vẹt,n,movers-animals
+movers-animals-penguin,penguin,chim cánh cụt,n,movers-animals
+movers-animals-puppy,puppy,chó con,n,movers-animals
+movers-animals-rabbit,rabbit,con thỏ,n,movers-animals
+movers-animals-shark,shark,cá mập,n,movers-animals
+movers-animals-snail,snail,con ốc sên,n,movers-animals
+movers-animals-whale,whale,cá voi,n,movers-animals
+movers-animals-farm,farm,nông trại,n,movers-animals
+movers-animals-farmer,farmer,nông dân,n,movers-animals
+movers-animals-field,field,cánh đồng,n,movers-animals
+movers-animals-feed,feed,cho ăn,v,movers-animals
+movers-animals-tractor,tractor,máy cày,n,movers-animals
+movers-animals-jungle,jungle,rừng rậm,n,movers-animals
+movers-weather-weather,weather,thời tiết,n,movers-weather
+movers-weather-rain,rain,mưa,n,movers-weather
+movers-weather-rainbow,rainbow,cầu vồng,n,movers-weather
+movers-weather-cloud,cloud,đám mây,n,movers-weather
+movers-weather-cloudy,cloudy,nhiều mây,adj,movers-weather
+movers-weather-sunny,sunny,nắng,adj,movers-weather
+movers-weather-windy,windy,nhiều gió,adj,movers-weather
+movers-weather-wind,wind,gió,n,movers-weather
+movers-weather-snow,snow,tuyết,n,movers-weather
+movers-weather-ice,ice,băng đá,n,movers-weather
+movers-weather-hot,hot,nóng,adj,movers-weather
+movers-weather-cold,cold,lạnh,adj,movers-weather
+movers-weather-wet,wet,ướt,adj,movers-weather
+movers-weather-dry,dry,khô,adj,movers-weather
+movers-weather-sky,sky,bầu trời,n,movers-weather
+movers-weather-moon,moon,mặt trăng,n,movers-weather
+movers-weather-star,star,ngôi sao,n,movers-weather
+movers-weather-lake,lake,cái hồ,n,movers-weather
+movers-weather-river,river,dòng sông,n,movers-weather
+movers-weather-forest,forest,khu rừng,n,movers-weather
+movers-weather-island,island,hòn đảo,n,movers-weather
+movers-weather-leaf,leaf,chiếc lá,n,movers-weather
+movers-weather-grass,grass,cỏ,n,movers-weather
+movers-weather-rock,rock,hòn đá,n,movers-weather
+movers-town-cinema,cinema,rạp chiếu phim,n,movers-town
+movers-town-city,city,thành phố,n,movers-town
+movers-town-town,town,thị trấn,n,movers-town
+movers-town-village,village,ngôi làng,n,movers-town
+movers-town-market,market,chợ,n,movers-town
+movers-town-library,library,thư viện,n,movers-town
+movers-town-station,station,nhà ga,n,movers-town
+movers-town-road,road,con đường,n,movers-town
+movers-town-map,map,bản đồ,n,movers-town
+movers-town-shop,shop,mua sắm,v,movers-town
+movers-town-ticket,ticket,vé,n,movers-town
+movers-town-circus,circus,rạp xiếc,n,movers-town
+movers-town-funfair,funfair,hội chợ vui chơi,n,movers-town
+movers-town-pool,pool,bể bơi,n,movers-town
+movers-town-square,square,quảng trường,n,movers-town
+movers-town-place,place,nơi chốn,n,movers-town
+movers-town-driver,driver,tài xế,n,movers-town
+movers-town-travel,travel,đi du lịch,v,movers-town
+movers-town-trip,trip,chuyến đi,n,movers-town
+movers-town-buy,buy,mua,v,movers-town
+movers-town-address,address,địa chỉ,n,movers-town
+movers-town-country,country,đất nước,n,movers-town
+movers-sports-band,band,ban nhạc,n,movers-sports
+movers-sports-comic,comic,truyện tranh,n,movers-sports
+movers-sports-dance,dance,nhảy múa,v,movers-sports
+movers-sports-climb,climb,leo trèo,v,movers-sports
+movers-sports-skate,skate,trượt patin,v,movers-sports
+movers-sports-skip,skip,nhảy dây,v,movers-sports
+movers-sports-sail,sail,đi thuyền buồm,v,movers-sports
+movers-sports-score,score,ghi bàn,v,movers-sports
+movers-sports-goal,goal,bàn thắng,n,movers-sports
+movers-sports-net,net,cái lưới,n,movers-sports
+movers-sports-player,player,cầu thủ,n,movers-sports
+movers-sports-helmet,helmet,mũ bảo hiểm,n,movers-sports
+movers-sports-ride,ride,chuyến đi chơi,n,movers-sports
+movers-sports-hop,hop,nhảy lò cò,v,movers-sports
+movers-sports-catch,catch,bắt,v,movers-sports
+movers-sports-film,film,bộ phim,n,movers-sports
+movers-sports-video,video,đoạn phim,n,movers-sports
+movers-sports-laptop,laptop,máy tính xách tay,n,movers-sports
+movers-sports-app,app,ứng dụng,n,movers-sports
+movers-sports-model,model,mô hình,n,movers-sports
+movers-sports-holiday,holiday,kỳ nghỉ,n,movers-sports
+movers-sports-party,party,bữa tiệc,n,movers-sports
+movers-health-neck,neck,cái cổ,n,movers-health
+movers-health-stomach,stomach,cái bụng,n,movers-health
+movers-health-tooth,tooth,cái răng,n,movers-health
+movers-health-teeth,teeth,những cái răng,n,movers-health
+movers-health-back,back,cái lưng,n,movers-health
+movers-health-beard,beard,râu,n,movers-health
+movers-health-curly,curly,xoăn,adj,movers-health
+movers-health-blond,blond,tóc vàng,adj,movers-health
+movers-health-tall,tall,cao,adj,movers-health
+movers-health-thin,thin,gầy,adj,movers-health
+movers-health-strong,strong,khỏe mạnh,adj,movers-health
+movers-health-weak,weak,yếu,adj,movers-health
+movers-health-ill,ill,bị ốm,adj,movers-health
+movers-health-sick,sick,bị bệnh,adj,movers-health
+movers-health-hurt,hurt,làm đau,v,movers-health
+movers-health-cough,cough,cơn ho,n,movers-health
+movers-health-earache,earache,đau tai,n,movers-health
+movers-health-tired,tired,mệt mỏi,adj,movers-health
+movers-health-cry,cry,khóc,v,movers-health
+movers-health-doctor,doctor,bác sĩ,n,movers-health
+movers-health-nurse,nurse,y tá,n,movers-health
+movers-health-dentist,dentist,nha sĩ,n,movers-health
+movers-health-shower,shower,vòi hoa sen,n,movers-health

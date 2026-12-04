@@ -7,7 +7,7 @@
       "phrases": [
         "a big cat",
         "the dog can swim",
-        "ten little ducks",
+        "ten small ducks",
         "a long green snake"
       ]
     },
@@ -645,9 +645,9 @@
       "topic": "starters-family"
     },
     {
-      "id": "starters-family-laugh",
-      "word": "laugh",
-      "vi": "cười lớn",
+      "id": "starters-family-sing",
+      "word": "sing",
+      "vi": "hát",
       "pos": "v",
       "level": "starters",
       "topic": "starters-family"

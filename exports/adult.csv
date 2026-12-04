@@ -5,39 +5,153 @@ adult-work-meeting,meeting,cuộc họp,n,adult-work
 adult-work-salary,salary,tiền lương,n,adult-work
 adult-work-colleague,colleague,đồng nghiệp,n,adult-work
 adult-work-employee,employee,nhân viên,n,adult-work
-adult-work-employer,employer,người sử dụng lao động,n,adult-work
-adult-work-interview,interview,cuộc phỏng vấn,n,adult-work
-adult-work-contract,contract,hợp đồng,n,adult-work
+adult-work-employer,employer,chủ lao động,n,adult-work
 adult-work-deadline,deadline,hạn chót,n,adult-work
-adult-work-schedule,schedule,lịch trình,n,adult-work
 adult-work-project,project,dự án,n,adult-work
-adult-work-customer,customer,khách hàng,n,adult-work
-adult-work-client,client,khách hàng (dịch vụ),n,adult-work
+adult-work-contract,contract,hợp đồng,n,adult-work
+adult-work-interview,interview,buổi phỏng vấn,n,adult-work
+adult-work-schedule,schedule,lịch trình,n,adult-work
 adult-work-company,company,công ty,n,adult-work
+adult-work-customer,customer,khách hàng,n,adult-work
+adult-work-report,report,báo cáo,n,adult-work
 adult-work-career,career,sự nghiệp,n,adult-work
-adult-work-promotion,promotion,sự thăng chức,n,adult-work
-adult-work-department,department,phòng ban,n,adult-work
 adult-work-experience,experience,kinh nghiệm,n,adult-work
-adult-work-qualification,qualification,"bằng cấp, trình độ",n,adult-work
-adult-work-application,application,đơn ứng tuyển,n,adult-work
-adult-work-candidate,candidate,ứng viên,n,adult-work
-adult-work-report,report,bản báo cáo,n,adult-work
-adult-work-budget,budget,ngân sách,n,adult-work
-adult-work-invoice,invoice,hóa đơn,n,adult-work
-adult-work-presentation,presentation,bài thuyết trình,n,adult-work
-adult-work-negotiate,negotiate,đàm phán,v,adult-work
-adult-work-overtime,overtime,giờ làm thêm,n,adult-work
-adult-work-retire,retire,nghỉ hưu,v,adult-work
-adult-work-resign,resign,từ chức,v,adult-work
+adult-work-promotion,promotion,sự thăng chức,n,adult-work
+adult-work-overtime,overtime,làm thêm giờ,n,adult-work
+adult-work-resign,resign,"từ chức, nghỉ việc",v,adult-work
 adult-work-recruit,recruit,tuyển dụng,v,adult-work
+adult-work-department,department,phòng ban,n,adult-work
 adult-work-training,training,sự đào tạo,n,adult-work
-adult-work-workplace,workplace,nơi làm việc,n,adult-work
-adult-work-teamwork,teamwork,làm việc nhóm,n,adult-work
-adult-work-skills,skills,kỹ năng,n,adult-work
-adult-work-profession,profession,nghề nghiệp,n,adult-work
-adult-work-business,business,kinh doanh,n,adult-work
-adult-work-industry,industry,ngành công nghiệp,n,adult-work
+adult-work-responsible,responsible,có trách nhiệm,adj,adult-work
+adult-work-presentation,presentation,bài thuyết trình,n,adult-work
 adult-work-assistant,assistant,trợ lý,n,adult-work
-adult-work-supervisor,supervisor,người giám sát,n,adult-work
-adult-work-commute,commute,đi làm hằng ngày,v,adult-work
-adult-work-agenda,agenda,chương trình họp,n,adult-work
+adult-travel-airport,airport,sân bay,n,adult-travel
+adult-travel-passport,passport,hộ chiếu,n,adult-travel
+adult-travel-luggage,luggage,hành lý,n,adult-travel
+adult-travel-journey,journey,"chuyến đi, hành trình",n,adult-travel
+adult-travel-flight,flight,chuyến bay,n,adult-travel
+adult-travel-ticket,ticket,vé,n,adult-travel
+adult-travel-booking,booking,sự đặt chỗ,n,adult-travel
+adult-travel-reservation,reservation,sự đặt trước,n,adult-travel
+adult-travel-tourist,tourist,khách du lịch,n,adult-travel
+adult-travel-destination,destination,điểm đến,n,adult-travel
+adult-travel-departure,departure,sự khởi hành,n,adult-travel
+adult-travel-arrival,arrival,sự đến nơi,n,adult-travel
+adult-travel-abroad,abroad,ở nước ngoài,adv,adult-travel
+adult-travel-souvenir,souvenir,quà lưu niệm,n,adult-travel
+adult-travel-backpack,backpack,ba lô,n,adult-travel
+adult-travel-suitcase,suitcase,va li,n,adult-travel
+adult-travel-passenger,passenger,hành khách,n,adult-travel
+adult-travel-sightseeing,sightseeing,việc tham quan,n,adult-travel
+adult-travel-accommodation,accommodation,chỗ ở,n,adult-travel
+adult-travel-delayed,delayed,bị trì hoãn,adj,adult-travel
+adult-travel-cancel,cancel,hủy bỏ,v,adult-travel
+adult-travel-explore,explore,khám phá,v,adult-travel
+adult-travel-customs,customs,hải quan,n,adult-travel
+adult-travel-boarding,boarding,việc lên máy bay,n,adult-travel
+adult-travel-visitor,visitor,du khách,n,adult-travel
+adult-travel-foreign,foreign,nước ngoài,adj,adult-travel
+adult-health-exercise,exercise,bài tập thể dục,n,adult-health
+adult-health-healthy,healthy,khỏe mạnh,adj,adult-health
+adult-health-fitness,fitness,thể lực,n,adult-health
+adult-health-muscle,muscle,cơ bắp,n,adult-health
+adult-health-injury,injury,chấn thương,n,adult-health
+adult-health-medicine,medicine,thuốc,n,adult-health
+adult-health-symptom,symptom,triệu chứng,n,adult-health
+adult-health-patient,patient,bệnh nhân,n,adult-health
+adult-health-hospital,hospital,bệnh viện,n,adult-health
+adult-health-appointment,appointment,cuộc hẹn,n,adult-health
+adult-health-headache,headache,chứng đau đầu,n,adult-health
+adult-health-illness,illness,sự ốm đau,n,adult-health
+adult-health-disease,disease,bệnh tật,n,adult-health
+adult-health-recover,recover,hồi phục,v,adult-health
+adult-health-stress,stress,căng thẳng,n,adult-health
+adult-health-nutrition,nutrition,dinh dưỡng,n,adult-health
+adult-health-workout,workout,buổi tập luyện,n,adult-health
+adult-health-stretch,stretch,giãn cơ,v,adult-health
+adult-health-breathe,breathe,thở,v,adult-health
+adult-health-weight,weight,cân nặng,n,adult-health
+adult-health-treatment,treatment,sự điều trị,n,adult-health
+adult-health-pharmacy,pharmacy,hiệu thuốc,n,adult-health
+adult-health-allergy,allergy,dị ứng,n,adult-health
+adult-health-prescription,prescription,đơn thuốc,n,adult-health
+adult-health-physical,physical,thuộc về thể chất,adj,adult-health
+adult-health-mental,mental,thuộc về tinh thần,adj,adult-health
+adult-tech-computer,computer,máy tính,n,adult-tech
+adult-tech-laptop,laptop,máy tính xách tay,n,adult-tech
+adult-tech-keyboard,keyboard,bàn phím,n,adult-tech
+adult-tech-screen,screen,màn hình,n,adult-tech
+adult-tech-password,password,mật khẩu,n,adult-tech
+adult-tech-internet,internet,mạng internet,n,adult-tech
+adult-tech-website,website,trang web,n,adult-tech
+adult-tech-software,software,phần mềm,n,adult-tech
+adult-tech-download,download,tải xuống,v,adult-tech
+adult-tech-upload,upload,tải lên,v,adult-tech
+adult-tech-device,device,thiết bị,n,adult-tech
+adult-tech-network,network,mạng lưới,n,adult-tech
+adult-tech-online,online,trực tuyến,adj,adult-tech
+adult-tech-digital,digital,kỹ thuật số,adj,adult-tech
+adult-tech-battery,battery,pin,n,adult-tech
+adult-tech-charger,charger,bộ sạc,n,adult-tech
+adult-tech-account,account,tài khoản,n,adult-tech
+adult-tech-browser,browser,trình duyệt,n,adult-tech
+adult-tech-update,update,cập nhật,v,adult-tech
+adult-tech-install,install,cài đặt,v,adult-tech
+adult-tech-delete,delete,xóa,v,adult-tech
+adult-tech-wireless,wireless,không dây,adj,adult-tech
+adult-tech-message,message,tin nhắn,n,adult-tech
+adult-tech-printer,printer,máy in,n,adult-tech
+adult-tech-application,application,ứng dụng,n,adult-tech
+adult-tech-security,security,sự bảo mật,n,adult-tech
+adult-money-discount,discount,sự giảm giá,n,adult-money
+adult-money-receipt,receipt,biên lai,n,adult-money
+adult-money-budget,budget,ngân sách,n,adult-money
+adult-money-expensive,expensive,đắt,adj,adult-money
+adult-money-afford,afford,có đủ tiền mua,v,adult-money
+adult-money-refund,refund,tiền hoàn lại,n,adult-money
+adult-money-payment,payment,sự thanh toán,n,adult-money
+adult-money-cashier,cashier,thu ngân,n,adult-money
+adult-money-purchase,purchase,mua,v,adult-money
+adult-money-currency,currency,tiền tệ,n,adult-money
+adult-money-credit,credit,tín dụng,n,adult-money
+adult-money-borrow,borrow,"vay, mượn",v,adult-money
+adult-money-invest,invest,đầu tư,v,adult-money
+adult-money-savings,savings,tiền tiết kiệm,n,adult-money
+adult-money-income,income,thu nhập,n,adult-money
+adult-money-wallet,wallet,ví tiền,n,adult-money
+adult-money-market,market,"chợ, thị trường",n,adult-money
+adult-money-bargain,bargain,món hời,n,adult-money
+adult-money-product,product,sản phẩm,n,adult-money
+adult-money-quality,quality,chất lượng,n,adult-money
+adult-money-delivery,delivery,sự giao hàng,n,adult-money
+adult-money-checkout,checkout,quầy thanh toán,n,adult-money
+adult-money-expense,expense,chi phí,n,adult-money
+adult-money-deposit,deposit,tiền đặt cọc,n,adult-money
+adult-money-shopping,shopping,việc mua sắm,n,adult-money
+adult-money-exchange,exchange,"đổi, trao đổi",v,adult-money
+adult-environment-pollution,pollution,sự ô nhiễm,n,adult-environment
+adult-environment-climate,climate,khí hậu,n,adult-environment
+adult-environment-recycle,recycle,tái chế,v,adult-environment
+adult-environment-plastic,plastic,nhựa,n,adult-environment
+adult-environment-energy,energy,năng lượng,n,adult-environment
+adult-environment-global,global,toàn cầu,adj,adult-environment
+adult-environment-nature,nature,thiên nhiên,n,adult-environment
+adult-environment-forest,forest,rừng,n,adult-environment
+adult-environment-wildlife,wildlife,động vật hoang dã,n,adult-environment
+adult-environment-species,species,loài,n,adult-environment
+adult-environment-protect,protect,bảo vệ,v,adult-environment
+adult-environment-litter,litter,rác vứt bừa bãi,n,adult-environment
+adult-environment-environment,environment,môi trường,n,adult-environment
+adult-environment-natural,natural,tự nhiên,adj,adult-environment
+adult-environment-carbon,carbon,các-bon,n,adult-environment
+adult-environment-disaster,disaster,thảm họa,n,adult-environment
+adult-environment-drought,drought,hạn hán,n,adult-environment
+adult-environment-earthquake,earthquake,động đất,n,adult-environment
+adult-environment-temperature,temperature,nhiệt độ,n,adult-environment
+adult-environment-renewable,renewable,có thể tái tạo,adj,adult-environment
+adult-environment-resource,resource,tài nguyên,n,adult-environment
+adult-environment-damage,damage,thiệt hại,n,adult-environment
+adult-environment-reduce,reduce,giảm bớt,v,adult-environment
+adult-environment-extinct,extinct,tuyệt chủng,adj,adult-environment
+adult-environment-planet,planet,hành tinh,n,adult-environment
+adult-environment-sustainable,sustainable,bền vững,adj,adult-environment

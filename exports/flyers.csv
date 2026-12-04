@@ -1,37 +1,150 @@
 ﻿id,word,vi,pos,topic
+flyers-weather-autumn,autumn,mùa thu,n,flyers-weather
 flyers-weather-cloud,cloud,đám mây,n,flyers-weather
 flyers-weather-cloudy,cloudy,nhiều mây,adj,flyers-weather
-flyers-weather-rain,rain,mưa,n,flyers-weather
-flyers-weather-rainy,rainy,có mưa,adj,flyers-weather
-flyers-weather-rainbow,rainbow,cầu vồng,n,flyers-weather
-flyers-weather-snow,snow,tuyết,n,flyers-weather
-flyers-weather-snowy,snowy,có tuyết,adj,flyers-weather
-flyers-weather-wind,wind,gió,n,flyers-weather
-flyers-weather-windy,windy,nhiều gió,adj,flyers-weather
-flyers-weather-sunny,sunny,nắng,adj,flyers-weather
-flyers-weather-weather,weather,thời tiết,n,flyers-weather
-flyers-weather-foggy,foggy,có sương mù,adj,flyers-weather
-flyers-weather-storm,storm,cơn bão,n,flyers-weather
-flyers-weather-stormy,stormy,có bão,adj,flyers-weather
-flyers-weather-autumn,autumn,mùa thu,n,flyers-weather
-flyers-weather-spring,spring,mùa xuân,n,flyers-weather
-flyers-weather-summer,summer,mùa hè,n,flyers-weather
-flyers-weather-winter,winter,mùa đông,n,flyers-weather
-flyers-weather-season,season,mùa,n,flyers-weather
-flyers-weather-thunder,thunder,sấm,n,flyers-weather
-flyers-weather-lightning,lightning,tia chớp,n,flyers-weather
-flyers-weather-forecast,forecast,dự báo,n,flyers-weather
-flyers-weather-umbrella,umbrella,cái ô,n,flyers-weather
-flyers-weather-scarf,scarf,khăn quàng cổ,n,flyers-weather
-flyers-weather-gloves,gloves,găng tay,n,flyers-weather
-flyers-weather-jacket,jacket,áo khoác,n,flyers-weather
-flyers-weather-boots,boots,đôi ủng,n,flyers-weather
-flyers-weather-warm,warm,ấm áp,adj,flyers-weather
 flyers-weather-cold,cold,lạnh,adj,flyers-weather
-flyers-weather-cool,cool,mát mẻ,adj,flyers-weather
-flyers-weather-freezing,freezing,lạnh cóng,adj,flyers-weather
-flyers-weather-sunshine,sunshine,ánh nắng,n,flyers-weather
-flyers-weather-shower,shower,cơn mưa rào,n,flyers-weather
-flyers-weather-degrees,degrees,độ (nhiệt độ),n,flyers-weather
-flyers-weather-puddle,puddle,vũng nước,n,flyers-weather
+flyers-weather-foggy,foggy,có sương mù,adj,flyers-weather
+flyers-weather-glove,glove,găng tay,n,flyers-weather
+flyers-weather-rain,rain,mưa,n,flyers-weather
+flyers-weather-rainbow,rainbow,cầu vồng,n,flyers-weather
+flyers-weather-sledge,sledge,xe trượt tuyết,n,flyers-weather
+flyers-weather-snow,snow,tuyết,n,flyers-weather
+flyers-weather-snowball,snowball,quả cầu tuyết,n,flyers-weather
+flyers-weather-snowboard,snowboard,ván trượt tuyết,n,flyers-weather
 flyers-weather-snowman,snowman,người tuyết,n,flyers-weather
+flyers-weather-spring,spring,mùa xuân,n,flyers-weather
+flyers-weather-storm,storm,cơn bão,n,flyers-weather
+flyers-weather-summer,summer,mùa hè,n,flyers-weather
+flyers-weather-sunny,sunny,nắng,adj,flyers-weather
+flyers-weather-umbrella,umbrella,cái ô,n,flyers-weather
+flyers-weather-warm,warm,ấm áp,adj,flyers-weather
+flyers-weather-weather,weather,thời tiết,n,flyers-weather
+flyers-weather-wind,wind,gió,n,flyers-weather
+flyers-weather-windy,windy,có gió,adj,flyers-weather
+flyers-weather-winter,winter,mùa đông,n,flyers-weather
+flyers-time-april,april,tháng Tư,n,flyers-time
+flyers-time-august,august,tháng Tám,n,flyers-time
+flyers-time-calendar,calendar,lịch,n,flyers-time
+flyers-time-date,date,ngày tháng,n,flyers-time
+flyers-time-december,december,tháng Mười Hai,n,flyers-time
+flyers-time-diary,diary,nhật ký,n,flyers-time
+flyers-time-early,early,sớm,adj,flyers-time
+flyers-time-february,february,tháng Hai,n,flyers-time
+flyers-time-hour,hour,"giờ, tiếng đồng hồ",n,flyers-time
+flyers-time-january,january,tháng Một,n,flyers-time
+flyers-time-july,july,tháng Bảy,n,flyers-time
+flyers-time-june,june,tháng Sáu,n,flyers-time
+flyers-time-late,late,muộn,adj,flyers-time
+flyers-time-march,march,tháng Ba,n,flyers-time
+flyers-time-midday,midday,giữa trưa,n,flyers-time
+flyers-time-midnight,midnight,nửa đêm,n,flyers-time
+flyers-time-minute,minute,phút,n,flyers-time
+flyers-time-month,month,tháng,n,flyers-time
+flyers-time-november,november,tháng Mười Một,n,flyers-time
+flyers-time-october,october,tháng Mười,n,flyers-time
+flyers-time-quarter,quarter,"một phần tư, mười lăm phút",n,flyers-time
+flyers-time-september,september,tháng Chín,n,flyers-time
+flyers-time-soon,soon,"sớm, chẳng bao lâu nữa",adv,flyers-time
+flyers-time-tomorrow,tomorrow,ngày mai,adv,flyers-time
+flyers-time-tonight,tonight,tối nay,adv,flyers-time
+flyers-nature-beetle,beetle,con bọ cánh cứng,n,flyers-nature
+flyers-nature-butterfly,butterfly,con bướm,n,flyers-nature
+flyers-nature-camel,camel,lạc đà,n,flyers-nature
+flyers-nature-cave,cave,hang động,n,flyers-nature
+flyers-nature-desert,desert,sa mạc,n,flyers-nature
+flyers-nature-dinosaur,dinosaur,khủng long,n,flyers-nature
+flyers-nature-eagle,eagle,đại bàng,n,flyers-nature
+flyers-nature-earth,earth,Trái Đất,n,flyers-nature
+flyers-nature-extinct,extinct,tuyệt chủng,adj,flyers-nature
+flyers-nature-hill,hill,ngọn đồi,n,flyers-nature
+flyers-nature-insect,insect,côn trùng,n,flyers-nature
+flyers-nature-nest,nest,tổ chim,n,flyers-nature
+flyers-nature-ocean,ocean,đại dương,n,flyers-nature
+flyers-nature-octopus,octopus,bạch tuộc,n,flyers-nature
+flyers-nature-planet,planet,hành tinh,n,flyers-nature
+flyers-nature-pond,pond,cái ao,n,flyers-nature
+flyers-nature-rocket,rocket,tên lửa,n,flyers-nature
+flyers-nature-space,space,vũ trụ,n,flyers-nature
+flyers-nature-spaceship,spaceship,tàu vũ trụ,n,flyers-nature
+flyers-nature-stone,stone,hòn đá,n,flyers-nature
+flyers-nature-stream,stream,dòng suối,n,flyers-nature
+flyers-nature-swan,swan,thiên nga,n,flyers-nature
+flyers-nature-tortoise,tortoise,con rùa cạn,n,flyers-nature
+flyers-nature-wing,wing,cánh,n,flyers-nature
+flyers-nature-wood,wood,"gỗ, khu rừng nhỏ",n,flyers-nature
+flyers-travel-airport,airport,sân bay,n,flyers-travel
+flyers-travel-ambulance,ambulance,xe cứu thương,n,flyers-travel
+flyers-travel-backpack,backpack,ba lô,n,flyers-travel
+flyers-travel-bicycle,bicycle,xe đạp,n,flyers-travel
+flyers-travel-bridge,bridge,cây cầu,n,flyers-travel
+flyers-travel-castle,castle,lâu đài,n,flyers-travel
+flyers-travel-engine,engine,động cơ,n,flyers-travel
+flyers-travel-entrance,entrance,lối vào,n,flyers-travel
+flyers-travel-exit,exit,lối ra,n,flyers-travel
+flyers-travel-explore,explore,khám phá,v,flyers-travel
+flyers-travel-gate,gate,cổng,n,flyers-travel
+flyers-travel-hotel,hotel,khách sạn,n,flyers-travel
+flyers-travel-journey,journey,chuyến đi,n,flyers-travel
+flyers-travel-motorway,motorway,đường cao tốc,n,flyers-travel
+flyers-travel-museum,museum,bảo tàng,n,flyers-travel
+flyers-travel-passenger,passenger,hành khách,n,flyers-travel
+flyers-travel-path,path,con đường mòn,n,flyers-travel
+flyers-travel-platform,platform,sân ga,n,flyers-travel
+flyers-travel-railway,railway,đường sắt,n,flyers-travel
+flyers-travel-suitcase,suitcase,va li,n,flyers-travel
+flyers-travel-taxi,taxi,xe taxi,n,flyers-travel
+flyers-travel-timetable,timetable,"lịch trình, thời gian biểu",n,flyers-travel
+flyers-travel-traffic,traffic,"giao thông, xe cộ",n,flyers-travel
+flyers-travel-tyre,tyre,lốp xe,n,flyers-travel
+flyers-travel-wheel,wheel,bánh xe,n,flyers-travel
+flyers-jobs-actor,actor,diễn viên,n,flyers-jobs
+flyers-jobs-artist,artist,họa sĩ,n,flyers-jobs
+flyers-jobs-astronaut,astronaut,phi hành gia,n,flyers-jobs
+flyers-jobs-bank,bank,ngân hàng,n,flyers-jobs
+flyers-jobs-business,business,việc kinh doanh,n,flyers-jobs
+flyers-jobs-college,college,trường cao đẳng,n,flyers-jobs
+flyers-jobs-designer,designer,nhà thiết kế,n,flyers-jobs
+flyers-jobs-engineer,engineer,kỹ sư,n,flyers-jobs
+flyers-jobs-factory,factory,nhà máy,n,flyers-jobs
+flyers-jobs-invent,invent,phát minh,v,flyers-jobs
+flyers-jobs-king,king,nhà vua,n,flyers-jobs
+flyers-jobs-manager,manager,người quản lý,n,flyers-jobs
+flyers-jobs-mechanic,mechanic,thợ máy,n,flyers-jobs
+flyers-jobs-meeting,meeting,cuộc họp,n,flyers-jobs
+flyers-jobs-member,member,thành viên,n,flyers-jobs
+flyers-jobs-office,office,văn phòng,n,flyers-jobs
+flyers-jobs-pilot,pilot,phi công,n,flyers-jobs
+flyers-jobs-queen,queen,nữ hoàng,n,flyers-jobs
+flyers-jobs-repair,repair,sửa chữa,v,flyers-jobs
+flyers-jobs-singer,singer,ca sĩ,n,flyers-jobs
+flyers-jobs-student,student,"sinh viên, học sinh",n,flyers-jobs
+flyers-jobs-team,team,"đội, nhóm",n,flyers-jobs
+flyers-jobs-uniform,uniform,đồng phục,n,flyers-jobs
+flyers-jobs-waiter,waiter,người bồi bàn,n,flyers-jobs
+flyers-jobs-winner,winner,người chiến thắng,n,flyers-jobs
+flyers-describing-amazing,amazing,"tuyệt vời, kinh ngạc",adj,flyers-describing
+flyers-describing-bored,bored,chán,adj,flyers-describing
+flyers-describing-cheap,cheap,rẻ,adj,flyers-describing
+flyers-describing-delicious,delicious,ngon,adj,flyers-describing
+flyers-describing-enormous,enormous,khổng lồ,adj,flyers-describing
+flyers-describing-excellent,excellent,xuất sắc,adj,flyers-describing
+flyers-describing-excited,excited,hào hứng,adj,flyers-describing
+flyers-describing-expensive,expensive,đắt,adj,flyers-describing
+flyers-describing-friendly,friendly,thân thiện,adj,flyers-describing
+flyers-describing-horrible,horrible,kinh khủng,adj,flyers-describing
+flyers-describing-kind,kind,tốt bụng,adj,flyers-describing
+flyers-describing-lazy,lazy,lười biếng,adj,flyers-describing
+flyers-describing-lovely,lovely,đáng yêu,adj,flyers-describing
+flyers-describing-lucky,lucky,may mắn,adj,flyers-describing
+flyers-describing-noisy,noisy,ồn ào,adj,flyers-describing
+flyers-describing-pleased,pleased,hài lòng,adj,flyers-describing
+flyers-describing-popular,popular,được ưa chuộng,adj,flyers-describing
+flyers-describing-soft,soft,mềm,adj,flyers-describing
+flyers-describing-special,special,đặc biệt,adj,flyers-describing
+flyers-describing-strange,strange,kỳ lạ,adj,flyers-describing
+flyers-describing-unhappy,unhappy,không vui,adj,flyers-describing
+flyers-describing-unkind,unkind,không tử tế,adj,flyers-describing
+flyers-describing-untidy,untidy,bừa bộn,adj,flyers-describing
+flyers-describing-unusual,unusual,khác thường,adj,flyers-describing
+flyers-describing-wonderful,wonderful,tuyệt vời,adj,flyers-describing
+flyers-describing-worried,worried,lo lắng,adj,flyers-describing
