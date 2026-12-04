@@ -3,11 +3,67 @@
     {
       "id": "adult-work",
       "level": "adult",
-      "nameVi": "Công việc",
+      "nameVi": "Công việc và văn phòng",
       "phrases": [
         "meet the deadline",
         "sign the contract",
-        "a job interview"
+        "a job interview",
+        "work overtime"
+      ]
+    },
+    {
+      "id": "adult-travel",
+      "level": "adult",
+      "nameVi": "Du lịch",
+      "phrases": [
+        "book a flight",
+        "check in online",
+        "miss the train",
+        "a window seat"
+      ]
+    },
+    {
+      "id": "adult-health",
+      "level": "adult",
+      "nameVi": "Sức khỏe và thể hình",
+      "phrases": [
+        "keep fit",
+        "see a doctor",
+        "a balanced diet",
+        "take a deep breath"
+      ]
+    },
+    {
+      "id": "adult-tech",
+      "level": "adult",
+      "nameVi": "Công nghệ",
+      "phrases": [
+        "reset your password",
+        "send an email",
+        "turn off the computer",
+        "charge your phone"
+      ]
+    },
+    {
+      "id": "adult-money",
+      "level": "adult",
+      "nameVi": "Tiền bạc và mua sắm",
+      "phrases": [
+        "pay by card",
+        "save money",
+        "ask for a refund",
+        "on a tight budget"
+      ]
+    },
+    {
+      "id": "adult-environment",
+      "level": "adult",
+      "nameVi": "Môi trường",
+      "phrases": [
+        "save energy",
+        "global warming",
+        "reduce plastic waste",
+        "protect the planet"
       ]
     }
   ],
@@ -63,23 +119,7 @@
     {
       "id": "adult-work-employer",
       "word": "employer",
-      "vi": "người sử dụng lao động",
-      "pos": "n",
-      "level": "adult",
-      "topic": "adult-work"
-    },
-    {
-      "id": "adult-work-interview",
-      "word": "interview",
-      "vi": "cuộc phỏng vấn",
-      "pos": "n",
-      "level": "adult",
-      "topic": "adult-work"
-    },
-    {
-      "id": "adult-work-contract",
-      "word": "contract",
-      "vi": "hợp đồng",
+      "vi": "chủ lao động",
       "pos": "n",
       "level": "adult",
       "topic": "adult-work"
@@ -93,14 +133,6 @@
       "topic": "adult-work"
     },
     {
-      "id": "adult-work-schedule",
-      "word": "schedule",
-      "vi": "lịch trình",
-      "pos": "n",
-      "level": "adult",
-      "topic": "adult-work"
-    },
-    {
       "id": "adult-work-project",
       "word": "project",
       "vi": "dự án",
@@ -109,17 +141,25 @@
       "topic": "adult-work"
     },
     {
-      "id": "adult-work-customer",
-      "word": "customer",
-      "vi": "khách hàng",
+      "id": "adult-work-contract",
+      "word": "contract",
+      "vi": "hợp đồng",
       "pos": "n",
       "level": "adult",
       "topic": "adult-work"
     },
     {
-      "id": "adult-work-client",
-      "word": "client",
-      "vi": "khách hàng (dịch vụ)",
+      "id": "adult-work-interview",
+      "word": "interview",
+      "vi": "buổi phỏng vấn",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-schedule",
+      "word": "schedule",
+      "vi": "lịch trình",
       "pos": "n",
       "level": "adult",
       "topic": "adult-work"
@@ -133,25 +173,25 @@
       "topic": "adult-work"
     },
     {
+      "id": "adult-work-customer",
+      "word": "customer",
+      "vi": "khách hàng",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
+      "id": "adult-work-report",
+      "word": "report",
+      "vi": "báo cáo",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
       "id": "adult-work-career",
       "word": "career",
       "vi": "sự nghiệp",
-      "pos": "n",
-      "level": "adult",
-      "topic": "adult-work"
-    },
-    {
-      "id": "adult-work-promotion",
-      "word": "promotion",
-      "vi": "sự thăng chức",
-      "pos": "n",
-      "level": "adult",
-      "topic": "adult-work"
-    },
-    {
-      "id": "adult-work-department",
-      "word": "department",
-      "vi": "phòng ban",
       "pos": "n",
       "level": "adult",
       "topic": "adult-work"
@@ -165,89 +205,25 @@
       "topic": "adult-work"
     },
     {
-      "id": "adult-work-qualification",
-      "word": "qualification",
-      "vi": "bằng cấp, trình độ",
+      "id": "adult-work-promotion",
+      "word": "promotion",
+      "vi": "sự thăng chức",
       "pos": "n",
-      "level": "adult",
-      "topic": "adult-work"
-    },
-    {
-      "id": "adult-work-application",
-      "word": "application",
-      "vi": "đơn ứng tuyển",
-      "pos": "n",
-      "level": "adult",
-      "topic": "adult-work"
-    },
-    {
-      "id": "adult-work-candidate",
-      "word": "candidate",
-      "vi": "ứng viên",
-      "pos": "n",
-      "level": "adult",
-      "topic": "adult-work"
-    },
-    {
-      "id": "adult-work-report",
-      "word": "report",
-      "vi": "bản báo cáo",
-      "pos": "n",
-      "level": "adult",
-      "topic": "adult-work"
-    },
-    {
-      "id": "adult-work-budget",
-      "word": "budget",
-      "vi": "ngân sách",
-      "pos": "n",
-      "level": "adult",
-      "topic": "adult-work"
-    },
-    {
-      "id": "adult-work-invoice",
-      "word": "invoice",
-      "vi": "hóa đơn",
-      "pos": "n",
-      "level": "adult",
-      "topic": "adult-work"
-    },
-    {
-      "id": "adult-work-presentation",
-      "word": "presentation",
-      "vi": "bài thuyết trình",
-      "pos": "n",
-      "level": "adult",
-      "topic": "adult-work"
-    },
-    {
-      "id": "adult-work-negotiate",
-      "word": "negotiate",
-      "vi": "đàm phán",
-      "pos": "v",
       "level": "adult",
       "topic": "adult-work"
     },
     {
       "id": "adult-work-overtime",
       "word": "overtime",
-      "vi": "giờ làm thêm",
+      "vi": "làm thêm giờ",
       "pos": "n",
-      "level": "adult",
-      "topic": "adult-work"
-    },
-    {
-      "id": "adult-work-retire",
-      "word": "retire",
-      "vi": "nghỉ hưu",
-      "pos": "v",
       "level": "adult",
       "topic": "adult-work"
     },
     {
       "id": "adult-work-resign",
       "word": "resign",
-      "vi": "từ chức",
+      "vi": "từ chức, nghỉ việc",
       "pos": "v",
       "level": "adult",
       "topic": "adult-work"
@@ -261,6 +237,14 @@
       "topic": "adult-work"
     },
     {
+      "id": "adult-work-department",
+      "word": "department",
+      "vi": "phòng ban",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-work"
+    },
+    {
       "id": "adult-work-training",
       "word": "training",
       "vi": "sự đào tạo",
@@ -269,49 +253,17 @@
       "topic": "adult-work"
     },
     {
-      "id": "adult-work-workplace",
-      "word": "workplace",
-      "vi": "nơi làm việc",
-      "pos": "n",
+      "id": "adult-work-responsible",
+      "word": "responsible",
+      "vi": "có trách nhiệm",
+      "pos": "adj",
       "level": "adult",
       "topic": "adult-work"
     },
     {
-      "id": "adult-work-teamwork",
-      "word": "teamwork",
-      "vi": "làm việc nhóm",
-      "pos": "n",
-      "level": "adult",
-      "topic": "adult-work"
-    },
-    {
-      "id": "adult-work-skills",
-      "word": "skills",
-      "vi": "kỹ năng",
-      "pos": "n",
-      "level": "adult",
-      "topic": "adult-work"
-    },
-    {
-      "id": "adult-work-profession",
-      "word": "profession",
-      "vi": "nghề nghiệp",
-      "pos": "n",
-      "level": "adult",
-      "topic": "adult-work"
-    },
-    {
-      "id": "adult-work-business",
-      "word": "business",
-      "vi": "kinh doanh",
-      "pos": "n",
-      "level": "adult",
-      "topic": "adult-work"
-    },
-    {
-      "id": "adult-work-industry",
-      "word": "industry",
-      "vi": "ngành công nghiệp",
+      "id": "adult-work-presentation",
+      "word": "presentation",
+      "vi": "bài thuyết trình",
       "pos": "n",
       "level": "adult",
       "topic": "adult-work"
@@ -325,28 +277,1044 @@
       "topic": "adult-work"
     },
     {
-      "id": "adult-work-supervisor",
-      "word": "supervisor",
-      "vi": "người giám sát",
+      "id": "adult-travel-airport",
+      "word": "airport",
+      "vi": "sân bay",
       "pos": "n",
       "level": "adult",
-      "topic": "adult-work"
+      "topic": "adult-travel"
     },
     {
-      "id": "adult-work-commute",
-      "word": "commute",
-      "vi": "đi làm hằng ngày",
+      "id": "adult-travel-passport",
+      "word": "passport",
+      "vi": "hộ chiếu",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-travel"
+    },
+    {
+      "id": "adult-travel-luggage",
+      "word": "luggage",
+      "vi": "hành lý",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-travel"
+    },
+    {
+      "id": "adult-travel-journey",
+      "word": "journey",
+      "vi": "chuyến đi, hành trình",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-travel"
+    },
+    {
+      "id": "adult-travel-flight",
+      "word": "flight",
+      "vi": "chuyến bay",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-travel"
+    },
+    {
+      "id": "adult-travel-ticket",
+      "word": "ticket",
+      "vi": "vé",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-travel"
+    },
+    {
+      "id": "adult-travel-booking",
+      "word": "booking",
+      "vi": "sự đặt chỗ",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-travel"
+    },
+    {
+      "id": "adult-travel-reservation",
+      "word": "reservation",
+      "vi": "sự đặt trước",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-travel"
+    },
+    {
+      "id": "adult-travel-tourist",
+      "word": "tourist",
+      "vi": "khách du lịch",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-travel"
+    },
+    {
+      "id": "adult-travel-destination",
+      "word": "destination",
+      "vi": "điểm đến",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-travel"
+    },
+    {
+      "id": "adult-travel-departure",
+      "word": "departure",
+      "vi": "sự khởi hành",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-travel"
+    },
+    {
+      "id": "adult-travel-arrival",
+      "word": "arrival",
+      "vi": "sự đến nơi",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-travel"
+    },
+    {
+      "id": "adult-travel-abroad",
+      "word": "abroad",
+      "vi": "ở nước ngoài",
+      "pos": "adv",
+      "level": "adult",
+      "topic": "adult-travel"
+    },
+    {
+      "id": "adult-travel-souvenir",
+      "word": "souvenir",
+      "vi": "quà lưu niệm",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-travel"
+    },
+    {
+      "id": "adult-travel-backpack",
+      "word": "backpack",
+      "vi": "ba lô",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-travel"
+    },
+    {
+      "id": "adult-travel-suitcase",
+      "word": "suitcase",
+      "vi": "va li",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-travel"
+    },
+    {
+      "id": "adult-travel-passenger",
+      "word": "passenger",
+      "vi": "hành khách",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-travel"
+    },
+    {
+      "id": "adult-travel-sightseeing",
+      "word": "sightseeing",
+      "vi": "việc tham quan",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-travel"
+    },
+    {
+      "id": "adult-travel-accommodation",
+      "word": "accommodation",
+      "vi": "chỗ ở",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-travel"
+    },
+    {
+      "id": "adult-travel-delayed",
+      "word": "delayed",
+      "vi": "bị trì hoãn",
+      "pos": "adj",
+      "level": "adult",
+      "topic": "adult-travel"
+    },
+    {
+      "id": "adult-travel-cancel",
+      "word": "cancel",
+      "vi": "hủy bỏ",
       "pos": "v",
       "level": "adult",
-      "topic": "adult-work"
+      "topic": "adult-travel"
     },
     {
-      "id": "adult-work-agenda",
-      "word": "agenda",
-      "vi": "chương trình họp",
+      "id": "adult-travel-explore",
+      "word": "explore",
+      "vi": "khám phá",
+      "pos": "v",
+      "level": "adult",
+      "topic": "adult-travel"
+    },
+    {
+      "id": "adult-travel-customs",
+      "word": "customs",
+      "vi": "hải quan",
       "pos": "n",
       "level": "adult",
-      "topic": "adult-work"
+      "topic": "adult-travel"
+    },
+    {
+      "id": "adult-travel-boarding",
+      "word": "boarding",
+      "vi": "việc lên máy bay",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-travel"
+    },
+    {
+      "id": "adult-travel-visitor",
+      "word": "visitor",
+      "vi": "du khách",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-travel"
+    },
+    {
+      "id": "adult-travel-foreign",
+      "word": "foreign",
+      "vi": "nước ngoài",
+      "pos": "adj",
+      "level": "adult",
+      "topic": "adult-travel"
+    },
+    {
+      "id": "adult-health-exercise",
+      "word": "exercise",
+      "vi": "bài tập thể dục",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-health"
+    },
+    {
+      "id": "adult-health-healthy",
+      "word": "healthy",
+      "vi": "khỏe mạnh",
+      "pos": "adj",
+      "level": "adult",
+      "topic": "adult-health"
+    },
+    {
+      "id": "adult-health-fitness",
+      "word": "fitness",
+      "vi": "thể lực",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-health"
+    },
+    {
+      "id": "adult-health-muscle",
+      "word": "muscle",
+      "vi": "cơ bắp",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-health"
+    },
+    {
+      "id": "adult-health-injury",
+      "word": "injury",
+      "vi": "chấn thương",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-health"
+    },
+    {
+      "id": "adult-health-medicine",
+      "word": "medicine",
+      "vi": "thuốc",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-health"
+    },
+    {
+      "id": "adult-health-symptom",
+      "word": "symptom",
+      "vi": "triệu chứng",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-health"
+    },
+    {
+      "id": "adult-health-patient",
+      "word": "patient",
+      "vi": "bệnh nhân",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-health"
+    },
+    {
+      "id": "adult-health-hospital",
+      "word": "hospital",
+      "vi": "bệnh viện",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-health"
+    },
+    {
+      "id": "adult-health-appointment",
+      "word": "appointment",
+      "vi": "cuộc hẹn",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-health"
+    },
+    {
+      "id": "adult-health-headache",
+      "word": "headache",
+      "vi": "chứng đau đầu",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-health"
+    },
+    {
+      "id": "adult-health-illness",
+      "word": "illness",
+      "vi": "sự ốm đau",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-health"
+    },
+    {
+      "id": "adult-health-disease",
+      "word": "disease",
+      "vi": "bệnh tật",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-health"
+    },
+    {
+      "id": "adult-health-recover",
+      "word": "recover",
+      "vi": "hồi phục",
+      "pos": "v",
+      "level": "adult",
+      "topic": "adult-health"
+    },
+    {
+      "id": "adult-health-stress",
+      "word": "stress",
+      "vi": "căng thẳng",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-health"
+    },
+    {
+      "id": "adult-health-nutrition",
+      "word": "nutrition",
+      "vi": "dinh dưỡng",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-health"
+    },
+    {
+      "id": "adult-health-workout",
+      "word": "workout",
+      "vi": "buổi tập luyện",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-health"
+    },
+    {
+      "id": "adult-health-stretch",
+      "word": "stretch",
+      "vi": "giãn cơ",
+      "pos": "v",
+      "level": "adult",
+      "topic": "adult-health"
+    },
+    {
+      "id": "adult-health-breathe",
+      "word": "breathe",
+      "vi": "thở",
+      "pos": "v",
+      "level": "adult",
+      "topic": "adult-health"
+    },
+    {
+      "id": "adult-health-weight",
+      "word": "weight",
+      "vi": "cân nặng",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-health"
+    },
+    {
+      "id": "adult-health-treatment",
+      "word": "treatment",
+      "vi": "sự điều trị",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-health"
+    },
+    {
+      "id": "adult-health-pharmacy",
+      "word": "pharmacy",
+      "vi": "hiệu thuốc",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-health"
+    },
+    {
+      "id": "adult-health-allergy",
+      "word": "allergy",
+      "vi": "dị ứng",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-health"
+    },
+    {
+      "id": "adult-health-prescription",
+      "word": "prescription",
+      "vi": "đơn thuốc",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-health"
+    },
+    {
+      "id": "adult-health-physical",
+      "word": "physical",
+      "vi": "thuộc về thể chất",
+      "pos": "adj",
+      "level": "adult",
+      "topic": "adult-health"
+    },
+    {
+      "id": "adult-health-mental",
+      "word": "mental",
+      "vi": "thuộc về tinh thần",
+      "pos": "adj",
+      "level": "adult",
+      "topic": "adult-health"
+    },
+    {
+      "id": "adult-tech-computer",
+      "word": "computer",
+      "vi": "máy tính",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-tech"
+    },
+    {
+      "id": "adult-tech-laptop",
+      "word": "laptop",
+      "vi": "máy tính xách tay",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-tech"
+    },
+    {
+      "id": "adult-tech-keyboard",
+      "word": "keyboard",
+      "vi": "bàn phím",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-tech"
+    },
+    {
+      "id": "adult-tech-screen",
+      "word": "screen",
+      "vi": "màn hình",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-tech"
+    },
+    {
+      "id": "adult-tech-password",
+      "word": "password",
+      "vi": "mật khẩu",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-tech"
+    },
+    {
+      "id": "adult-tech-internet",
+      "word": "internet",
+      "vi": "mạng internet",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-tech"
+    },
+    {
+      "id": "adult-tech-website",
+      "word": "website",
+      "vi": "trang web",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-tech"
+    },
+    {
+      "id": "adult-tech-software",
+      "word": "software",
+      "vi": "phần mềm",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-tech"
+    },
+    {
+      "id": "adult-tech-download",
+      "word": "download",
+      "vi": "tải xuống",
+      "pos": "v",
+      "level": "adult",
+      "topic": "adult-tech"
+    },
+    {
+      "id": "adult-tech-upload",
+      "word": "upload",
+      "vi": "tải lên",
+      "pos": "v",
+      "level": "adult",
+      "topic": "adult-tech"
+    },
+    {
+      "id": "adult-tech-device",
+      "word": "device",
+      "vi": "thiết bị",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-tech"
+    },
+    {
+      "id": "adult-tech-network",
+      "word": "network",
+      "vi": "mạng lưới",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-tech"
+    },
+    {
+      "id": "adult-tech-online",
+      "word": "online",
+      "vi": "trực tuyến",
+      "pos": "adj",
+      "level": "adult",
+      "topic": "adult-tech"
+    },
+    {
+      "id": "adult-tech-digital",
+      "word": "digital",
+      "vi": "kỹ thuật số",
+      "pos": "adj",
+      "level": "adult",
+      "topic": "adult-tech"
+    },
+    {
+      "id": "adult-tech-battery",
+      "word": "battery",
+      "vi": "pin",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-tech"
+    },
+    {
+      "id": "adult-tech-charger",
+      "word": "charger",
+      "vi": "bộ sạc",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-tech"
+    },
+    {
+      "id": "adult-tech-account",
+      "word": "account",
+      "vi": "tài khoản",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-tech"
+    },
+    {
+      "id": "adult-tech-browser",
+      "word": "browser",
+      "vi": "trình duyệt",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-tech"
+    },
+    {
+      "id": "adult-tech-update",
+      "word": "update",
+      "vi": "cập nhật",
+      "pos": "v",
+      "level": "adult",
+      "topic": "adult-tech"
+    },
+    {
+      "id": "adult-tech-install",
+      "word": "install",
+      "vi": "cài đặt",
+      "pos": "v",
+      "level": "adult",
+      "topic": "adult-tech"
+    },
+    {
+      "id": "adult-tech-delete",
+      "word": "delete",
+      "vi": "xóa",
+      "pos": "v",
+      "level": "adult",
+      "topic": "adult-tech"
+    },
+    {
+      "id": "adult-tech-wireless",
+      "word": "wireless",
+      "vi": "không dây",
+      "pos": "adj",
+      "level": "adult",
+      "topic": "adult-tech"
+    },
+    {
+      "id": "adult-tech-message",
+      "word": "message",
+      "vi": "tin nhắn",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-tech"
+    },
+    {
+      "id": "adult-tech-printer",
+      "word": "printer",
+      "vi": "máy in",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-tech"
+    },
+    {
+      "id": "adult-tech-application",
+      "word": "application",
+      "vi": "ứng dụng",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-tech"
+    },
+    {
+      "id": "adult-tech-security",
+      "word": "security",
+      "vi": "sự bảo mật",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-tech"
+    },
+    {
+      "id": "adult-money-discount",
+      "word": "discount",
+      "vi": "sự giảm giá",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-money"
+    },
+    {
+      "id": "adult-money-receipt",
+      "word": "receipt",
+      "vi": "biên lai",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-money"
+    },
+    {
+      "id": "adult-money-budget",
+      "word": "budget",
+      "vi": "ngân sách",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-money"
+    },
+    {
+      "id": "adult-money-expensive",
+      "word": "expensive",
+      "vi": "đắt",
+      "pos": "adj",
+      "level": "adult",
+      "topic": "adult-money"
+    },
+    {
+      "id": "adult-money-afford",
+      "word": "afford",
+      "vi": "có đủ tiền mua",
+      "pos": "v",
+      "level": "adult",
+      "topic": "adult-money"
+    },
+    {
+      "id": "adult-money-refund",
+      "word": "refund",
+      "vi": "tiền hoàn lại",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-money"
+    },
+    {
+      "id": "adult-money-payment",
+      "word": "payment",
+      "vi": "sự thanh toán",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-money"
+    },
+    {
+      "id": "adult-money-cashier",
+      "word": "cashier",
+      "vi": "thu ngân",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-money"
+    },
+    {
+      "id": "adult-money-purchase",
+      "word": "purchase",
+      "vi": "mua",
+      "pos": "v",
+      "level": "adult",
+      "topic": "adult-money"
+    },
+    {
+      "id": "adult-money-currency",
+      "word": "currency",
+      "vi": "tiền tệ",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-money"
+    },
+    {
+      "id": "adult-money-credit",
+      "word": "credit",
+      "vi": "tín dụng",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-money"
+    },
+    {
+      "id": "adult-money-borrow",
+      "word": "borrow",
+      "vi": "vay, mượn",
+      "pos": "v",
+      "level": "adult",
+      "topic": "adult-money"
+    },
+    {
+      "id": "adult-money-invest",
+      "word": "invest",
+      "vi": "đầu tư",
+      "pos": "v",
+      "level": "adult",
+      "topic": "adult-money"
+    },
+    {
+      "id": "adult-money-savings",
+      "word": "savings",
+      "vi": "tiền tiết kiệm",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-money"
+    },
+    {
+      "id": "adult-money-income",
+      "word": "income",
+      "vi": "thu nhập",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-money"
+    },
+    {
+      "id": "adult-money-wallet",
+      "word": "wallet",
+      "vi": "ví tiền",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-money"
+    },
+    {
+      "id": "adult-money-market",
+      "word": "market",
+      "vi": "chợ, thị trường",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-money"
+    },
+    {
+      "id": "adult-money-bargain",
+      "word": "bargain",
+      "vi": "món hời",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-money"
+    },
+    {
+      "id": "adult-money-product",
+      "word": "product",
+      "vi": "sản phẩm",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-money"
+    },
+    {
+      "id": "adult-money-quality",
+      "word": "quality",
+      "vi": "chất lượng",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-money"
+    },
+    {
+      "id": "adult-money-delivery",
+      "word": "delivery",
+      "vi": "sự giao hàng",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-money"
+    },
+    {
+      "id": "adult-money-checkout",
+      "word": "checkout",
+      "vi": "quầy thanh toán",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-money"
+    },
+    {
+      "id": "adult-money-expense",
+      "word": "expense",
+      "vi": "chi phí",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-money"
+    },
+    {
+      "id": "adult-money-deposit",
+      "word": "deposit",
+      "vi": "tiền đặt cọc",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-money"
+    },
+    {
+      "id": "adult-money-shopping",
+      "word": "shopping",
+      "vi": "việc mua sắm",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-money"
+    },
+    {
+      "id": "adult-money-exchange",
+      "word": "exchange",
+      "vi": "đổi, trao đổi",
+      "pos": "v",
+      "level": "adult",
+      "topic": "adult-money"
+    },
+    {
+      "id": "adult-environment-pollution",
+      "word": "pollution",
+      "vi": "sự ô nhiễm",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-environment"
+    },
+    {
+      "id": "adult-environment-climate",
+      "word": "climate",
+      "vi": "khí hậu",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-environment"
+    },
+    {
+      "id": "adult-environment-recycle",
+      "word": "recycle",
+      "vi": "tái chế",
+      "pos": "v",
+      "level": "adult",
+      "topic": "adult-environment"
+    },
+    {
+      "id": "adult-environment-plastic",
+      "word": "plastic",
+      "vi": "nhựa",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-environment"
+    },
+    {
+      "id": "adult-environment-energy",
+      "word": "energy",
+      "vi": "năng lượng",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-environment"
+    },
+    {
+      "id": "adult-environment-global",
+      "word": "global",
+      "vi": "toàn cầu",
+      "pos": "adj",
+      "level": "adult",
+      "topic": "adult-environment"
+    },
+    {
+      "id": "adult-environment-nature",
+      "word": "nature",
+      "vi": "thiên nhiên",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-environment"
+    },
+    {
+      "id": "adult-environment-forest",
+      "word": "forest",
+      "vi": "rừng",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-environment"
+    },
+    {
+      "id": "adult-environment-wildlife",
+      "word": "wildlife",
+      "vi": "động vật hoang dã",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-environment"
+    },
+    {
+      "id": "adult-environment-species",
+      "word": "species",
+      "vi": "loài",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-environment"
+    },
+    {
+      "id": "adult-environment-protect",
+      "word": "protect",
+      "vi": "bảo vệ",
+      "pos": "v",
+      "level": "adult",
+      "topic": "adult-environment"
+    },
+    {
+      "id": "adult-environment-litter",
+      "word": "litter",
+      "vi": "rác vứt bừa bãi",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-environment"
+    },
+    {
+      "id": "adult-environment-environment",
+      "word": "environment",
+      "vi": "môi trường",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-environment"
+    },
+    {
+      "id": "adult-environment-natural",
+      "word": "natural",
+      "vi": "tự nhiên",
+      "pos": "adj",
+      "level": "adult",
+      "topic": "adult-environment"
+    },
+    {
+      "id": "adult-environment-carbon",
+      "word": "carbon",
+      "vi": "các-bon",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-environment"
+    },
+    {
+      "id": "adult-environment-disaster",
+      "word": "disaster",
+      "vi": "thảm họa",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-environment"
+    },
+    {
+      "id": "adult-environment-drought",
+      "word": "drought",
+      "vi": "hạn hán",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-environment"
+    },
+    {
+      "id": "adult-environment-earthquake",
+      "word": "earthquake",
+      "vi": "động đất",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-environment"
+    },
+    {
+      "id": "adult-environment-temperature",
+      "word": "temperature",
+      "vi": "nhiệt độ",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-environment"
+    },
+    {
+      "id": "adult-environment-renewable",
+      "word": "renewable",
+      "vi": "có thể tái tạo",
+      "pos": "adj",
+      "level": "adult",
+      "topic": "adult-environment"
+    },
+    {
+      "id": "adult-environment-resource",
+      "word": "resource",
+      "vi": "tài nguyên",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-environment"
+    },
+    {
+      "id": "adult-environment-damage",
+      "word": "damage",
+      "vi": "thiệt hại",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-environment"
+    },
+    {
+      "id": "adult-environment-reduce",
+      "word": "reduce",
+      "vi": "giảm bớt",
+      "pos": "v",
+      "level": "adult",
+      "topic": "adult-environment"
+    },
+    {
+      "id": "adult-environment-extinct",
+      "word": "extinct",
+      "vi": "tuyệt chủng",
+      "pos": "adj",
+      "level": "adult",
+      "topic": "adult-environment"
+    },
+    {
+      "id": "adult-environment-planet",
+      "word": "planet",
+      "vi": "hành tinh",
+      "pos": "n",
+      "level": "adult",
+      "topic": "adult-environment"
+    },
+    {
+      "id": "adult-environment-sustainable",
+      "word": "sustainable",
+      "vi": "bền vững",
+      "pos": "adj",
+      "level": "adult",
+      "topic": "adult-environment"
     }
   ]
 }
