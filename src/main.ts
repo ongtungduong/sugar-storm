@@ -3,7 +3,7 @@ import { gameConfig } from './config/gameConfig';
 import { BootScene } from './scenes/BootScene';
 import { GameScene } from './scenes/GameScene';
 
-new Phaser.Game({
+const game = new Phaser.Game({
   type: Phaser.AUTO,
   parent: 'game',
   backgroundColor: '#1b1033',
@@ -15,3 +15,6 @@ new Phaser.Game({
   },
   scene: [BootScene, GameScene],
 });
+
+// Dev-only handle for browser-driven checks; stripped from production builds.
+if (import.meta.env.DEV) (window as unknown as { __game: Phaser.Game }).__game = game;

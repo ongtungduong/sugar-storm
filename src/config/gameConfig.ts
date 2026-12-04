@@ -29,6 +29,11 @@ export const gameConfig = {
   /** Base fall speed in px/s before the difficulty multiplier (my call, tune after playtest). */
   baseFallSpeed: { starters: 40, movers: 50, flyers: 60, adult: 70 } as PerLevel<number>,
 
+  /** How often a formation enemy breaks off and dives, in ms (my call, tune after playtest). */
+  diveIntervalMs: { starters: 2600, movers: 2200, flyers: 1900, adult: 1600 } as PerLevel<number>,
+  waveBreakMs: 1500,
+  formationSwayPx: 30,
+
   difficulty: {
     missesToSlow: 2,
     missWindowMs: 20_000,

@@ -1,41 +1,61 @@
 import Phaser from 'phaser';
 import { gameConfig } from '../config/gameConfig';
+import { DifficultyDirector } from '../core/DifficultyDirector';
+import { Scoring } from '../core/Scoring';
 import { TypingEngine, type TypingEvent } from '../core/TypingEngine';
-import { Enemy } from '../game/Enemy';
-import { Ship } from '../game/Ship';
+import type { Level, Topic, WordEntry } from '../core/types';
+import { WordBank } from '../core/WordBank';
+import wordsJson from '../data/words.json';
+import topicsJson from '../data/topics.json';
 import { fireBullet } from '../game/Bullet';
+import { Enemy } from '../game/Enemy';
+import { Hud } from '../game/Hud';
+import { Ship } from '../game/Ship';
+import { WaveController } from '../game/WaveController';
 
-/** Thin slice (Task 3): hard-coded words; WordBank and waves arrive in Task 8. */
-const SLICE_WORDS = ['cat', 'dog', 'fish', 'bird', 'apple', 'red', 'sun', 'book', 'milk', 'jump'];
-const SPAWN_EVERY_MS = 1500;
-const LEVEL = 'starters' as const;
+const DEFAULT_TOPIC = 'starters-animals';
+const bank = new WordBank(wordsJson as WordEntry[], topicsJson as Topic[]);
+
+export interface GameSceneData {
+  topicId?: string;
+}
 
 export class GameScene extends Phaser.Scene {
+  private topicId = DEFAULT_TOPIC;
+  private level: Level = 'starters';
   private engine!: TypingEngine;
-  private enemies: Enemy[] = [];
+  private scoring!: Scoring;
+  private director!: DifficultyDirector;
+  private waves!: WaveController;
+  private hud!: Hud;
   private ship!: Ship;
   private sparks!: Phaser.GameObjects.Particles.ParticleEmitter;
-  private livesText!: Phaser.GameObjects.Text;
   private overlay?: Phaser.GameObjects.Text;
   private lives = 0;
-  private queue: string[] = [];
-  private nextId = 0;
-  private sinceSpawn = 0;
+  private startedAt = 0;
+  private lastMultiplier = 1;
   private state: 'playing' | 'paused' | 'over' | 'won' = 'playing';
 
   constructor() {
     super('Game');
   }
 
+  init(data: GameSceneData): void {
+    const topic = (topicsJson as Topic[]).find((t) => t.id === data?.topicId) ?? (topicsJson as Topic[]).find((t) => t.id === DEFAULT_TOPIC)!;
+    this.topicId = topic.id;
+    this.level = topic.level;
+  }
+
   create(): void {
     const { width, height } = gameConfig;
     this.engine = new TypingEngine();
-    this.enemies = [];
+    this.scoring = new Scoring();
+    this.director = new DifficultyDirector(this.level);
     this.lives = gameConfig.lives;
-    this.queue = [...SLICE_WORDS];
-    this.sinceSpawn = SPAWN_EVERY_MS;
     this.state = 'playing';
     this.overlay = undefined;
+    this.startedAt = this.time.now;
+    this.lastMultiplier = this.director.speedMultiplier;
 
     if (!this.textures.exists('spark')) {
       const g = this.make.graphics({ x: 0, y: 0 }, false);
@@ -51,8 +71,17 @@ export class GameScene extends Phaser.Scene {
     });
 
     this.ship = new Ship(this, width / 2, height - 40);
-    this.livesText = this.add.text(20, 16, '', { fontFamily: 'sans-serif', fontSize: '28px', color: '#ff8fd8' });
-    this.renderLives();
+    this.hud = new Hud(this);
+    this.refreshHud();
+
+    this.waves = new WaveController(this, this.level, this.topicId, bank, this.director, {
+      onWaveStart: (i, total) => this.hud.banner(`Đợt ${i + 1}/${total}`),
+      onEnemyBottom: (e) => this.enemyReachedBottom(e),
+      onWavesComplete: () => this.events.emit('waves-complete'),
+    });
+    // Until the boss exists (Task 9), clearing the waves wins the level.
+    this.events.once('waves-complete', () => this.finish('won'));
+    this.waves.start();
 
     this.input.keyboard?.on('keydown', this.onKey, this);
     this.game.events.on(Phaser.Core.Events.BLUR, this.onBlur, this);
@@ -66,67 +95,56 @@ export class GameScene extends Phaser.Scene {
 
   update(_time: number, delta: number): void {
     if (this.state !== 'playing') return;
-
-    this.sinceSpawn += delta;
-    if (this.sinceSpawn >= SPAWN_EVERY_MS && this.queue.length > 0 && this.enemies.length < gameConfig.maxOnScreen[LEVEL]) {
-      this.sinceSpawn = 0;
-      this.spawn(this.queue.shift()!);
-    }
-
-    const dy = (gameConfig.baseFallSpeed[LEVEL] * delta) / 1000;
-    for (const e of [...this.enemies]) {
-      e.y += dy;
-      if (e.y >= gameConfig.height - 70) this.enemyReachedBottom(e);
-    }
-
-    if (this.queue.length === 0 && this.enemies.length === 0) this.finish('won');
-  }
-
-  private spawn(word: string): void {
-    const x = Phaser.Math.Between(90, gameConfig.width - 90);
-    this.enemies.push(new Enemy(this, x, -30, `e${this.nextId++}`, word, this.time.now));
+    this.waves.update(delta);
   }
 
   private onKey(e: KeyboardEvent): void {
     if (e.key === ' ') e.preventDefault(); // no page scroll
     if (e.repeat) return;
     if (this.state === 'over' || this.state === 'won') {
-      if (e.key === 'Enter') this.scene.restart();
+      if (e.key === 'Enter') this.scene.restart({ topicId: this.topicId });
       return;
     }
     if (this.state !== 'playing') return;
     if (e.key === 'Escape') {
       this.engine.cancel();
-      this.enemies.forEach((en) => en.setTyped(0));
+      this.waves.enemies.forEach((en) => en.setTyped(0));
       return;
     }
-    this.handle(this.engine.input(e.key, this.enemies.map((en) => en.toTarget())));
+    this.handle(this.engine.input(e.key, this.waves.enemies.map((en) => en.toTarget())));
   }
 
   private handle(ev: TypingEvent): void {
-    const target = this.enemies.find((en) => en.enemyId === ev.targetId);
+    const enemies = this.waves.enemies;
+    const target = enemies.find((en) => en.enemyId === ev.targetId);
     switch (ev.kind) {
       case 'lock':
       case 'hit':
         if (!target) return;
+        this.scoring.onKey(true);
         // A lock may switch away from an enemy that had progress: reset the others.
-        this.enemies.forEach((en) => en !== target && en.setTyped(0));
+        enemies.forEach((en) => en !== target && en.setTyped(0));
         target.setTyped(this.engine.locked?.typed ?? 0);
         this.shoot(target);
-        return;
+        break;
       case 'complete':
         if (!target) return;
+        this.scoring.onKey(true);
+        this.scoring.onWordComplete(target.word.length);
+        this.director.onKill();
         target.setTyped(target.word.length);
-        this.enemies = this.enemies.filter((en) => en !== target);
+        this.waves.remove(target);
         this.shoot(target, () => this.explode(target));
-        return;
+        break;
       case 'miss':
+        this.scoring.onKey(false);
         if (target) this.shake(target);
         else this.cameras.main.shake(80, 0.003);
-        return;
+        break;
       case 'ignored':
         return;
     }
+    this.refreshHud();
   }
 
   private shoot(target: Enemy, onHit?: () => void): void {
@@ -139,35 +157,50 @@ export class GameScene extends Phaser.Scene {
     target.destroy();
   }
 
+  /** Wobble by angle so it also shows on enemies whose x is driven by the formation. */
   private shake(target: Enemy): void {
-    this.tweens.add({ targets: target, x: target.x + 6, duration: 40, yoyo: true, repeat: 2 });
+    this.tweens.add({ targets: target, angle: 8, duration: 40, yoyo: true, repeat: 2, onComplete: () => target.setAngle(0) });
   }
 
   private enemyReachedBottom(e: Enemy): void {
     this.engine.release(e.enemyId);
-    this.enemies = this.enemies.filter((en) => en !== e);
+    this.director.onMiss(this.time.now);
+    this.scoring.onLifeLost();
     this.cameras.main.shake(150, 0.008);
     e.destroy();
     this.lives -= 1;
-    this.renderLives();
+    this.refreshHud();
     if (this.lives <= 0) this.finish('over');
+  }
+
+  private refreshHud(): void {
+    this.hud.update({ lives: this.lives, score: this.scoring.summary(1, true).score, streak: this.scoring.streak, multiplier: this.scoring.multiplier });
+    if (import.meta.env.DEV && this.director.speedMultiplier !== this.lastMultiplier) {
+      this.lastMultiplier = this.director.speedMultiplier;
+      console.debug(`[difficulty] speedMultiplier=${this.lastMultiplier}`);
+    }
   }
 
   private finish(result: 'over' | 'won'): void {
     this.state = result;
-    const msg = result === 'over' ? 'Thua rồi!\nNhấn Enter để chơi lại' : 'Thắng rồi!\nNhấn Enter để chơi lại';
-    this.showOverlay(msg);
+    const s = this.scoring.summary(this.time.now - this.startedAt, result === 'won');
+    const head = result === 'over' ? 'Thua rồi!' : 'Hoàn thành 3 đợt!';
+    this.showOverlay(`${head}\nĐiểm ${s.score} · ${s.wpm} WPM · ${Math.round(s.accuracy * 100)}%\nNhấn Enter để chơi lại`);
   }
 
   private onBlur(): void {
     if (this.state !== 'playing') return;
     this.state = 'paused';
+    this.tweens.pauseAll();
+    this.time.paused = true;
     this.showOverlay('Tạm dừng\nBấm vào game để chơi tiếp');
   }
 
   private onFocus(): void {
     if (this.state !== 'paused') return;
     this.state = 'playing';
+    this.tweens.resumeAll();
+    this.time.paused = false;
     this.overlay?.destroy();
     this.overlay = undefined;
   }
@@ -176,14 +209,10 @@ export class GameScene extends Phaser.Scene {
     this.overlay?.destroy();
     this.overlay = this.add
       .text(gameConfig.width / 2, gameConfig.height / 2, msg, {
-        fontFamily: 'sans-serif', fontSize: '48px', color: '#ffd1f0', align: 'center',
+        fontFamily: 'sans-serif', fontSize: '40px', color: '#ffd1f0', align: 'center',
         backgroundColor: '#000000aa', padding: { x: 32, y: 24 },
       })
       .setOrigin(0.5)
       .setDepth(10);
-  }
-
-  private renderLives(): void {
-    this.livesText.setText('❤ '.repeat(Math.max(0, this.lives)).trim() || '—');
   }
 }
