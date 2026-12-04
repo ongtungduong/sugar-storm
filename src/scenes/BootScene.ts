@@ -1,6 +1,10 @@
 import Phaser from 'phaser';
+import { SCENERY } from '../assets/scenery';
+import { SPRITES } from '../assets/sprites';
 import { gameConfig } from '../config/gameConfig';
 import { isTouchOnly } from '../core/inputGuard';
+import { store } from '../services';
+import { applySettings } from '../settings';
 import { FONT, textButton } from './ui';
 
 export class BootScene extends Phaser.Scene {
@@ -8,7 +12,12 @@ export class BootScene extends Phaser.Scene {
     super('Boot');
   }
 
+  preload(): void {
+    for (const a of [...SPRITES, ...SCENERY]) this.load.svg(a.key, a.url, { width: a.width, height: a.height });
+  }
+
   create(): void {
+    applySettings(store.load().settings);
     if (!isTouchOnly()) {
       this.scene.start('Menu');
       return;

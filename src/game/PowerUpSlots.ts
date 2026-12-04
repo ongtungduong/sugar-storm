@@ -1,4 +1,5 @@
 import Phaser from 'phaser';
+import { FONT } from '../config/style';
 import { gameConfig } from '../config/gameConfig';
 import type { PowerUpInventory } from '../core/PowerUpInventory';
 import type { PowerUp } from '../core/types';
@@ -17,7 +18,7 @@ export class PowerUpSlots {
       const y = gameConfig.height - 50;
       const bg = scene.add.rectangle(x, y, 120, 36, COLORS[type], 0.25).setOrigin(0, 0.5).setStrokeStyle(2, COLORS[type]).setDepth(5);
       const text = scene.add
-        .text(x + 60, y, '', { fontFamily: 'sans-serif', fontSize: '18px', fontStyle: 'bold', color: '#ffffff' })
+        .text(x + 60, y, '', { fontFamily: FONT, fontSize: '18px', fontStyle: 'bold', color: '#ffffff' })
         .setOrigin(0.5)
         .setDepth(5);
       const blink = scene.tweens.add({ targets: bg, alpha: 0.4, duration: 400, yoyo: true, repeat: -1, paused: true });

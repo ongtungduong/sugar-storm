@@ -1,9 +1,11 @@
 import Phaser from 'phaser';
+import { FONT } from '../config/style';
 import { gameConfig } from '../config/gameConfig';
 import type { ScoreSummary } from '../core/Scoring';
 import type { Level } from '../core/types';
 import type { ReviewRow } from '../core/WordReview';
 import { speech, store } from '../services';
+import { addBackdrop } from '../game/Backdrop';
 import { onKeys, textButton } from './ui';
 
 export interface ResultData {
@@ -36,17 +38,18 @@ export class ResultScene extends Phaser.Scene {
 
   create(): void {
     const { won, summary, rows, level, topicId } = this.result;
+    addBackdrop(this, level);
     const cx = gameConfig.width / 2;
 
     store.recordLevel(level, topicId, summary.stars, summary.score);
     rows.forEach((r) => store.recordWord(r.id, !r.struggled));
 
-    this.add.text(cx, 50, won ? 'Thắng rồi!' : 'Thua rồi!', { fontFamily: 'sans-serif', fontSize: '48px', fontStyle: 'bold', color: '#ffd1f0' }).setOrigin(0.5);
+    this.add.text(cx, 50, won ? 'Thắng rồi!' : 'Thua rồi!', { fontFamily: FONT, fontSize: '48px', fontStyle: 'bold', color: '#ffd1f0' }).setOrigin(0.5);
     const stars = '★'.repeat(summary.stars) + '☆'.repeat(3 - summary.stars);
-    this.add.text(cx, 110, stars, { fontFamily: 'sans-serif', fontSize: '52px', color: '#ffe066' }).setOrigin(0.5);
+    this.add.text(cx, 110, stars, { fontFamily: FONT, fontSize: '52px', color: '#ffe066' }).setOrigin(0.5);
     this.add
       .text(cx, 165, `Điểm ${summary.score}   ·   ${summary.wpm} WPM   ·   Chính xác ${Math.round(summary.accuracy * 100)}%   ·   Chuỗi dài nhất ${summary.maxStreak}`, {
-        fontFamily: 'sans-serif', fontSize: '24px', color: '#ffffff',
+        fontFamily: FONT, fontSize: '24px', color: '#ffffff',
       })
       .setOrigin(0.5);
 
@@ -58,7 +61,7 @@ export class ResultScene extends Phaser.Scene {
     const colWidth = (gameConfig.width - 80) / COLS;
     const top = 225;
     const canSpeak = speech.available;
-    this.add.text(40, 200, 'Từ trong màn  ( ! gõ sai   ✗ bị lọt )', { fontFamily: 'sans-serif', fontSize: '18px', color: '#b9a7d9' }).setOrigin(0, 0.5);
+    this.add.text(40, 200, 'Từ trong màn  ( ! gõ sai   ✗ bị lọt )', { fontFamily: FONT, fontSize: '18px', color: '#b9a7d9' }).setOrigin(0, 0.5);
 
     rows.slice(0, COLS * ROWS_PER_COL).forEach((r, i) => {
       const x = 40 + Math.floor(i / ROWS_PER_COL) * colWidth;
@@ -70,11 +73,11 @@ export class ResultScene extends Phaser.Scene {
         left += 30;
       }
       const st = STATUS_STYLE[r.status];
-      const word = this.add.text(left, y, r.word + st.mark, { fontFamily: 'sans-serif', fontSize: '19px', fontStyle: 'bold', color: st.color });
-      this.add.text(left + word.width + 10, y + 1, r.vi, { fontFamily: 'sans-serif', fontSize: '17px', color: '#c9bde6' });
+      const word = this.add.text(left, y, r.word + st.mark, { fontFamily: FONT, fontSize: '19px', fontStyle: 'bold', color: st.color });
+      this.add.text(left + word.width + 10, y + 1, r.vi, { fontFamily: FONT, fontSize: '17px', color: '#c9bde6' });
     });
     const hidden = rows.length - COLS * ROWS_PER_COL;
-    if (hidden > 0) this.add.text(40, top + ROWS_PER_COL * 30, `… và ${hidden} từ khác`, { fontFamily: 'sans-serif', fontSize: '17px', color: '#b9a7d9' });
+    if (hidden > 0) this.add.text(40, top + ROWS_PER_COL * 30, `… và ${hidden} từ khác`, { fontFamily: FONT, fontSize: '17px', color: '#b9a7d9' });
   }
 
   private renderButtons(): void {

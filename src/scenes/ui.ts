@@ -1,6 +1,7 @@
 import Phaser from 'phaser';
 
-export const FONT = 'sans-serif';
+export { FONT } from '../config/style';
+import { FONT } from '../config/style';
 
 /** Listens to window keydown for the life of the scene (Phaser's keyboard plugin is off). */
 export function onKeys(scene: Phaser.Scene, handler: (e: KeyboardEvent) => void): void {

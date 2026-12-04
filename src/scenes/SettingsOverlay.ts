@@ -2,6 +2,7 @@ import Phaser from 'phaser';
 import { gameConfig } from '../config/gameConfig';
 import type { Settings } from '../core/types';
 import { speech, store } from '../services';
+import { applySettings } from '../settings';
 import { FONT, onKeys, textButton } from './ui';
 
 interface Row {
@@ -59,8 +60,7 @@ export class SettingsOverlay extends Phaser.Scene {
 
   private toggle(row: Row): void {
     const s = store.updateSettings(row.toggle(store.load().settings)).settings;
-    speech.setEnabled(s.voice);
-    speech.setAccent(s.accent);
+    applySettings(s);
     this.render();
   }
 

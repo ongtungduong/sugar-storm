@@ -1,4 +1,5 @@
 import Phaser from 'phaser';
+import { FONT } from '../config/style';
 import { gameConfig } from '../config/gameConfig';
 import { bossPhrases, bulletWordPool } from '../core/bossPlan';
 import { DifficultyDirector } from '../core/DifficultyDirector';
@@ -8,7 +9,9 @@ import { Scoring } from '../core/Scoring';
 import { TypingEngine, type TypingEvent } from '../core/TypingEngine';
 import type { Level, PowerUp, WordEntry } from '../core/types';
 import { WordReview } from '../core/WordReview';
-import { bank, speech, store, topics } from '../services';
+import { bank, speech, topics } from '../services';
+import { addBackdrop } from '../game/Backdrop';
+import { sfx } from '../game/Sfx';
 import type { ResultData } from './ResultScene';
 import { Boss } from '../game/Boss';
 import { fireBullet } from '../game/Bullet';
@@ -59,6 +62,7 @@ export class GameScene extends Phaser.Scene {
 
   create(): void {
     const { width, height } = gameConfig;
+    addBackdrop(this, this.level);
     this.engine = new TypingEngine();
     this.scoring = new Scoring();
     this.director = new DifficultyDirector(this.level);
@@ -69,9 +73,6 @@ export class GameScene extends Phaser.Scene {
     this.lastMultiplier = this.director.speedMultiplier;
     this.entryOf = new Map(bank.forTopic(this.topicId).map((w) => [w.word, w]));
     this.review = new WordReview();
-    const { settings } = store.load();
-    speech.setEnabled(settings.voice);
-    speech.setAccent(settings.accent);
 
     if (!this.textures.exists('spark')) {
       const g = this.make.graphics({ x: 0, y: 0 }, false);
@@ -140,7 +141,10 @@ export class GameScene extends Phaser.Scene {
     this.hud.banner('BOSS!');
     this.boss = new Boss(this, this.level, phrases, bulletWordPool(bank.forTopic(this.topicId), gameConfig.boss.bulletWordLength), this.director, {
       onBulletBottom: (b) => this.enemyReachedBottom(b),
-      onTierLost: () => this.cameras.main.shake(200, 0.01),
+      onTierLost: () => {
+        sfx.play('bossHit');
+        this.cameras.main.shake(200, 0.01);
+      },
       onDefeated: (x, y) => {
         this.sparks.explode(120, x, y);
         this.finish('won');
@@ -202,6 +206,7 @@ export class GameScene extends Phaser.Scene {
         break;
       case 'miss':
         this.scoring.onKey(false);
+        sfx.play('miss');
         if (target) this.track(target, 'typo');
         if (target) this.shake(target);
         else this.cameras.main.shake(80, 0.003);
@@ -219,7 +224,7 @@ export class GameScene extends Phaser.Scene {
     if (!vi) return; // boss phrases have no stored meaning
     const t = this.add
       .text(target.x, target.y - 20, vi, {
-        fontFamily: 'sans-serif', fontSize: '24px', fontStyle: 'bold', color: '#b8ff9f',
+        fontFamily: FONT, fontSize: '24px', fontStyle: 'bold', color: '#b8ff9f',
         backgroundColor: '#00000088', padding: { x: 8, y: 4 },
       })
       .setOrigin(0.5)
@@ -229,6 +234,7 @@ export class GameScene extends Phaser.Scene {
 
   private earnPowerUp(): void {
     if (this.inventory.add(randomPowerUp())) {
+      sfx.play('powerUp');
       this.slots.update(this.inventory);
       this.hud.banner('+1 vật phẩm!', 600);
     }
@@ -262,11 +268,13 @@ export class GameScene extends Phaser.Scene {
 
   private shoot(target: Enemy, onHit?: () => void): void {
     this.ship.aimAt(target.x, target.y);
+    sfx.play('shoot');
     fireBullet(this, this.ship, target, onHit);
   }
 
   private explode(target: Enemy): void {
     this.sparks.explode(24, target.x, target.y);
+    sfx.play('explode');
     target.destroy();
   }
 
@@ -288,6 +296,7 @@ export class GameScene extends Phaser.Scene {
     this.director.onMiss(this.time.now);
     this.scoring.onLifeLost();
     this.cameras.main.shake(150, 0.008);
+    sfx.play('lifeLost');
     e.destroy();
     this.lives -= 1;
     this.refreshHud();
@@ -305,6 +314,7 @@ export class GameScene extends Phaser.Scene {
   private finish(result: 'over' | 'won'): void {
     if (this.state === 'over' || this.state === 'won') return;
     this.state = result;
+    sfx.play(result === 'won' ? 'win' : 'lose');
     const s = this.scoring.summary(this.time.now - this.startedAt, result === 'won');
     this.events.emit(result === 'won' ? 'level-complete' : 'level-failed', s);
     this.showOverlay(result === 'over' ? 'Thua rồi!' : 'Thắng rồi! Đã hạ boss!');
@@ -333,7 +343,7 @@ export class GameScene extends Phaser.Scene {
     this.overlay?.destroy();
     this.overlay = this.add
       .text(gameConfig.width / 2, gameConfig.height / 2, msg, {
-        fontFamily: 'sans-serif', fontSize: '40px', color: '#ffd1f0', align: 'center',
+        fontFamily: FONT, fontSize: '40px', color: '#ffd1f0', align: 'center',
         backgroundColor: '#000000aa', padding: { x: 32, y: 24 },
       })
       .setOrigin(0.5)

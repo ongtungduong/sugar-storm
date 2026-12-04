@@ -3,6 +3,7 @@ import { gameConfig } from '../config/gameConfig';
 import { planetOrder } from '../core/planets';
 import { LEVELS, type Level } from '../core/types';
 import { store, topics } from '../services';
+import { addBackdrop } from '../game/Backdrop';
 import { FONT, onKeys } from './ui';
 
 const GALAXY_NAMES: Record<Level, string> = { starters: 'Starters', movers: 'Movers', flyers: 'Flyers', adult: 'Người lớn' };
@@ -24,6 +25,7 @@ export class MapScene extends Phaser.Scene {
 
   create(): void {
     const { width, height } = gameConfig;
+    addBackdrop(this, this.level);
     this.add.text(width / 2, 50, 'Chọn hành tinh', { fontFamily: FONT, fontSize: '40px', fontStyle: 'bold', color: '#ffd1f0' }).setOrigin(0.5);
     this.tabs = LEVELS.map((lv, i) => {
       const t = this.add

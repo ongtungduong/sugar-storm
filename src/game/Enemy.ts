@@ -1,4 +1,5 @@
 import Phaser from 'phaser';
+import { FONT } from '../config/style';
 import type { Target } from '../core/types';
 
 const TYPED_COLOR = '#ffe066';
@@ -8,6 +9,8 @@ export interface EnemyLook {
   radius?: number;
   color?: number;
   fontSize?: number;
+  /** Texture key from the asset manifests; falls back to a coloured circle if missing. */
+  texture?: string;
 }
 
 /** Placeholder enemy: a candy-coloured circle carrying its word (art comes in Task 17). */
@@ -29,8 +32,11 @@ export class Enemy extends Phaser.GameObjects.Container {
     const radius = look.radius ?? 26;
     const fontSize = look.fontSize ?? 26;
     const labelY = radius + 18;
-    const body = scene.add.circle(0, 0, radius, look.color ?? Phaser.Display.Color.RandomRGB(120, 255).color);
-    const style = { fontFamily: 'sans-serif', fontSize: `${fontSize}px`, fontStyle: 'bold' };
+    const body =
+      look.texture && scene.textures.exists(look.texture)
+        ? scene.add.image(0, 0, look.texture).setDisplaySize(radius * 2, radius * 2)
+        : scene.add.circle(0, 0, radius, look.color ?? Phaser.Display.Color.RandomRGB(120, 255).color);
+    const style = { fontFamily: FONT, fontSize: `${fontSize}px`, fontStyle: 'bold' };
     this.labelBg = scene.add.rectangle(0, labelY, 10, fontSize + 8, 0x000000, 0.55).setOrigin(0.5);
     this.typedText = scene.add.text(0, labelY, '', { ...style, color: TYPED_COLOR }).setOrigin(0, 0.5);
     this.restText = scene.add.text(0, labelY, word, { ...style, color: REST_COLOR }).setOrigin(0, 0.5);
