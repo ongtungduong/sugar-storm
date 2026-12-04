@@ -4,6 +4,7 @@ import type { ScoreSummary } from '../core/Scoring';
 import type { Level } from '../core/types';
 import type { ReviewRow } from '../core/WordReview';
 import { speech, store } from '../services';
+import { onKeys, textButton } from './ui';
 
 export interface ResultData {
   topicId: string;
@@ -81,22 +82,12 @@ export class ResultScene extends Phaser.Scene {
     const hasMap = this.scene.manager.keys['Map'] !== undefined;
     const replay = () => this.scene.start('Game', { topicId: this.result.topicId });
     const map = () => this.scene.start('Map', { level: this.result.level });
-    this.button(gameConfig.width / 2 - (hasMap ? 140 : 0), y, 'Chơi lại (Enter)', replay);
-    if (hasMap) this.button(gameConfig.width / 2 + 140, y, 'Bản đồ (M)', map);
+    textButton(this, gameConfig.width / 2 - (hasMap ? 140 : 0), y, 'Chơi lại (Enter)', replay);
+    if (hasMap) textButton(this, gameConfig.width / 2 + 140, y, 'Bản đồ (M)', map);
 
-    const keys = (e: KeyboardEvent) => {
+    onKeys(this, (e) => {
       if (e.key === 'Enter') replay();
       else if (hasMap && (e.key === 'm' || e.key === 'M')) map();
-    };
-    window.addEventListener('keydown', keys);
-    this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => window.removeEventListener('keydown', keys));
-  }
-
-  private button(x: number, y: number, label: string, onClick: () => void): void {
-    const b = this.add
-      .text(x, y, label, { fontFamily: 'sans-serif', fontSize: '26px', fontStyle: 'bold', color: '#1b1033', backgroundColor: '#ff8fd8', padding: { x: 20, y: 10 } })
-      .setOrigin(0.5)
-      .setInteractive({ useHandCursor: true });
-    b.on('pointerdown', onClick);
+    });
   }
 }

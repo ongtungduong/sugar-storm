@@ -2,7 +2,10 @@ import Phaser from 'phaser';
 import { gameConfig } from './config/gameConfig';
 import { BootScene } from './scenes/BootScene';
 import { GameScene } from './scenes/GameScene';
+import { MapScene } from './scenes/MapScene';
+import { MenuScene } from './scenes/MenuScene';
 import { ResultScene } from './scenes/ResultScene';
+import { SettingsOverlay } from './scenes/SettingsOverlay';
 
 const game = new Phaser.Game({
   type: Phaser.AUTO,
@@ -15,7 +18,7 @@ const game = new Phaser.Game({
     width: gameConfig.width,
     height: gameConfig.height,
   },
-  scene: [BootScene, GameScene, ResultScene],
+  scene: [BootScene, MenuScene, MapScene, GameScene, ResultScene, SettingsOverlay],
 });
 
 // Dev-only handle for browser-driven checks; stripped from production builds.
