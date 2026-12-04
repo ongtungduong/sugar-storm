@@ -6,28 +6,68 @@
       "nameVi": "Đồ ăn và thức uống",
       "phrases": [
         "a bowl of soup",
-        "a glass of milk",
-        "chicken and rice"
+        "a cup of tea",
+        "pasta with cheese",
+        "cook some noodles"
+      ]
+    },
+    {
+      "id": "movers-animals",
+      "level": "movers",
+      "nameVi": "Động vật và nông trại",
+      "phrases": [
+        "a little kitten",
+        "feed the rabbit",
+        "the parrot can talk",
+        "a big grey whale"
+      ]
+    },
+    {
+      "id": "movers-weather",
+      "level": "movers",
+      "nameVi": "Thời tiết và thiên nhiên",
+      "phrases": [
+        "it is sunny today",
+        "a big rainbow",
+        "the sky is cloudy",
+        "swim in the lake"
+      ]
+    },
+    {
+      "id": "movers-town",
+      "level": "movers",
+      "nameVi": "Thị trấn và địa điểm",
+      "phrases": [
+        "go to the cinema",
+        "buy a ticket",
+        "the bus station",
+        "a map of the city"
+      ]
+    },
+    {
+      "id": "movers-sports",
+      "level": "movers",
+      "nameVi": "Thể thao và sở thích",
+      "phrases": [
+        "score a goal",
+        "ride a bike",
+        "watch a film",
+        "dance at the party"
+      ]
+    },
+    {
+      "id": "movers-health",
+      "level": "movers",
+      "nameVi": "Sức khỏe và cơ thể",
+      "phrases": [
+        "clean your teeth",
+        "go to the doctor",
+        "she has curly hair",
+        "a big strong man"
       ]
     }
   ],
   "words": [
-    {
-      "id": "movers-food-bottle",
-      "word": "bottle",
-      "vi": "cái chai",
-      "pos": "n",
-      "level": "movers",
-      "topic": "movers-food"
-    },
-    {
-      "id": "movers-food-bowl",
-      "word": "bowl",
-      "vi": "cái bát",
-      "pos": "n",
-      "level": "movers",
-      "topic": "movers-food"
-    },
     {
       "id": "movers-food-cheese",
       "word": "cheese",
@@ -45,17 +85,41 @@
       "topic": "movers-food"
     },
     {
-      "id": "movers-food-cup",
-      "word": "cup",
-      "vi": "cái cốc",
+      "id": "movers-food-tea",
+      "word": "tea",
+      "vi": "trà",
       "pos": "n",
       "level": "movers",
       "topic": "movers-food"
     },
     {
-      "id": "movers-food-glass",
-      "word": "glass",
-      "vi": "cái ly",
+      "id": "movers-food-soup",
+      "word": "soup",
+      "vi": "món súp",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-salad",
+      "word": "salad",
+      "vi": "món sa lát",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-sauce",
+      "word": "sauce",
+      "vi": "nước sốt",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-pasta",
+      "word": "pasta",
+      "vi": "mì Ý",
       "pos": "n",
       "level": "movers",
       "topic": "movers-food"
@@ -77,10 +141,74 @@
       "topic": "movers-food"
     },
     {
-      "id": "movers-food-pasta",
-      "word": "pasta",
-      "vi": "mì Ý",
+      "id": "movers-food-bowl",
+      "word": "bowl",
+      "vi": "cái bát",
       "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-cup",
+      "word": "cup",
+      "vi": "cái cốc",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-glass",
+      "word": "glass",
+      "vi": "cái ly",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-plate",
+      "word": "plate",
+      "vi": "cái đĩa",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-bottle",
+      "word": "bottle",
+      "vi": "cái chai",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-cook",
+      "word": "cook",
+      "vi": "nấu ăn",
+      "pos": "v",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-hungry",
+      "word": "hungry",
+      "vi": "đói bụng",
+      "pos": "adj",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-thirsty",
+      "word": "thirsty",
+      "vi": "khát nước",
+      "pos": "adj",
+      "level": "movers",
+      "topic": "movers-food"
+    },
+    {
+      "id": "movers-food-sweet",
+      "word": "sweet",
+      "vi": "ngọt",
+      "pos": "adj",
       "level": "movers",
       "topic": "movers-food"
     },
@@ -93,164 +221,892 @@
       "topic": "movers-food"
     },
     {
-      "id": "movers-food-salad",
-      "word": "salad",
-      "vi": "món rau trộn",
+      "id": "movers-animals-bat",
+      "word": "bat",
+      "vi": "con dơi",
       "pos": "n",
       "level": "movers",
-      "topic": "movers-food"
+      "topic": "movers-animals"
     },
     {
-      "id": "movers-food-sauce",
-      "word": "sauce",
-      "vi": "nước sốt",
+      "id": "movers-animals-cage",
+      "word": "cage",
+      "vi": "cái lồng",
       "pos": "n",
       "level": "movers",
-      "topic": "movers-food"
+      "topic": "movers-animals"
     },
     {
-      "id": "movers-food-soup",
-      "word": "soup",
-      "vi": "món súp",
+      "id": "movers-animals-dolphin",
+      "word": "dolphin",
+      "vi": "cá heo",
       "pos": "n",
       "level": "movers",
-      "topic": "movers-food"
+      "topic": "movers-animals"
     },
     {
-      "id": "movers-food-tea",
-      "word": "tea",
-      "vi": "trà",
+      "id": "movers-animals-fly",
+      "word": "fly",
+      "vi": "con ruồi",
       "pos": "n",
       "level": "movers",
-      "topic": "movers-food"
+      "topic": "movers-animals"
     },
     {
-      "id": "movers-food-apple",
-      "word": "apple",
-      "vi": "quả táo",
+      "id": "movers-animals-kitten",
+      "word": "kitten",
+      "vi": "mèo con",
       "pos": "n",
       "level": "movers",
-      "topic": "movers-food"
+      "topic": "movers-animals"
     },
     {
-      "id": "movers-food-banana",
-      "word": "banana",
-      "vi": "quả chuối",
+      "id": "movers-animals-lion",
+      "word": "lion",
+      "vi": "sư tử",
       "pos": "n",
       "level": "movers",
-      "topic": "movers-food"
+      "topic": "movers-animals"
     },
     {
-      "id": "movers-food-bread",
-      "word": "bread",
-      "vi": "bánh mì",
+      "id": "movers-animals-panda",
+      "word": "panda",
+      "vi": "gấu trúc",
       "pos": "n",
       "level": "movers",
-      "topic": "movers-food"
+      "topic": "movers-animals"
     },
     {
-      "id": "movers-food-burger",
-      "word": "burger",
-      "vi": "bánh mì kẹp thịt",
+      "id": "movers-animals-parrot",
+      "word": "parrot",
+      "vi": "con vẹt",
       "pos": "n",
       "level": "movers",
-      "topic": "movers-food"
+      "topic": "movers-animals"
     },
     {
-      "id": "movers-food-carrot",
-      "word": "carrot",
-      "vi": "củ cà rốt",
+      "id": "movers-animals-penguin",
+      "word": "penguin",
+      "vi": "chim cánh cụt",
       "pos": "n",
       "level": "movers",
-      "topic": "movers-food"
+      "topic": "movers-animals"
     },
     {
-      "id": "movers-food-chicken",
-      "word": "chicken",
-      "vi": "thịt gà",
+      "id": "movers-animals-puppy",
+      "word": "puppy",
+      "vi": "chó con",
       "pos": "n",
       "level": "movers",
-      "topic": "movers-food"
+      "topic": "movers-animals"
     },
     {
-      "id": "movers-food-juice",
-      "word": "juice",
-      "vi": "nước ép",
+      "id": "movers-animals-rabbit",
+      "word": "rabbit",
+      "vi": "con thỏ",
       "pos": "n",
       "level": "movers",
-      "topic": "movers-food"
+      "topic": "movers-animals"
     },
     {
-      "id": "movers-food-lemon",
-      "word": "lemon",
-      "vi": "quả chanh",
+      "id": "movers-animals-shark",
+      "word": "shark",
+      "vi": "cá mập",
       "pos": "n",
       "level": "movers",
-      "topic": "movers-food"
+      "topic": "movers-animals"
     },
     {
-      "id": "movers-food-mango",
-      "word": "mango",
-      "vi": "quả xoài",
+      "id": "movers-animals-snail",
+      "word": "snail",
+      "vi": "con ốc sên",
       "pos": "n",
       "level": "movers",
-      "topic": "movers-food"
+      "topic": "movers-animals"
     },
     {
-      "id": "movers-food-meat",
-      "word": "meat",
-      "vi": "thịt",
+      "id": "movers-animals-whale",
+      "word": "whale",
+      "vi": "cá voi",
       "pos": "n",
       "level": "movers",
-      "topic": "movers-food"
+      "topic": "movers-animals"
     },
     {
-      "id": "movers-food-milk",
-      "word": "milk",
-      "vi": "sữa",
+      "id": "movers-animals-farm",
+      "word": "farm",
+      "vi": "nông trại",
       "pos": "n",
       "level": "movers",
-      "topic": "movers-food"
+      "topic": "movers-animals"
     },
     {
-      "id": "movers-food-onion",
-      "word": "onion",
-      "vi": "củ hành",
+      "id": "movers-animals-farmer",
+      "word": "farmer",
+      "vi": "nông dân",
       "pos": "n",
       "level": "movers",
-      "topic": "movers-food"
+      "topic": "movers-animals"
     },
     {
-      "id": "movers-food-potato",
-      "word": "potato",
-      "vi": "củ khoai tây",
+      "id": "movers-animals-field",
+      "word": "field",
+      "vi": "cánh đồng",
       "pos": "n",
       "level": "movers",
-      "topic": "movers-food"
+      "topic": "movers-animals"
     },
     {
-      "id": "movers-food-rice",
-      "word": "rice",
-      "vi": "cơm, gạo",
-      "pos": "n",
+      "id": "movers-animals-feed",
+      "word": "feed",
+      "vi": "cho ăn",
+      "pos": "v",
       "level": "movers",
-      "topic": "movers-food"
+      "topic": "movers-animals"
     },
     {
-      "id": "movers-food-tomato",
-      "word": "tomato",
-      "vi": "quả cà chua",
+      "id": "movers-animals-tractor",
+      "word": "tractor",
+      "vi": "máy cày",
       "pos": "n",
       "level": "movers",
-      "topic": "movers-food"
+      "topic": "movers-animals"
     },
     {
-      "id": "movers-food-water",
-      "word": "water",
-      "vi": "nước",
+      "id": "movers-animals-jungle",
+      "word": "jungle",
+      "vi": "rừng rậm",
       "pos": "n",
       "level": "movers",
-      "topic": "movers-food"
+      "topic": "movers-animals"
+    },
+    {
+      "id": "movers-weather-weather",
+      "word": "weather",
+      "vi": "thời tiết",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-weather"
+    },
+    {
+      "id": "movers-weather-rain",
+      "word": "rain",
+      "vi": "mưa",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-weather"
+    },
+    {
+      "id": "movers-weather-rainbow",
+      "word": "rainbow",
+      "vi": "cầu vồng",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-weather"
+    },
+    {
+      "id": "movers-weather-cloud",
+      "word": "cloud",
+      "vi": "đám mây",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-weather"
+    },
+    {
+      "id": "movers-weather-cloudy",
+      "word": "cloudy",
+      "vi": "nhiều mây",
+      "pos": "adj",
+      "level": "movers",
+      "topic": "movers-weather"
+    },
+    {
+      "id": "movers-weather-sunny",
+      "word": "sunny",
+      "vi": "nắng",
+      "pos": "adj",
+      "level": "movers",
+      "topic": "movers-weather"
+    },
+    {
+      "id": "movers-weather-windy",
+      "word": "windy",
+      "vi": "nhiều gió",
+      "pos": "adj",
+      "level": "movers",
+      "topic": "movers-weather"
+    },
+    {
+      "id": "movers-weather-wind",
+      "word": "wind",
+      "vi": "gió",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-weather"
+    },
+    {
+      "id": "movers-weather-snow",
+      "word": "snow",
+      "vi": "tuyết",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-weather"
+    },
+    {
+      "id": "movers-weather-ice",
+      "word": "ice",
+      "vi": "băng đá",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-weather"
+    },
+    {
+      "id": "movers-weather-hot",
+      "word": "hot",
+      "vi": "nóng",
+      "pos": "adj",
+      "level": "movers",
+      "topic": "movers-weather"
+    },
+    {
+      "id": "movers-weather-cold",
+      "word": "cold",
+      "vi": "lạnh",
+      "pos": "adj",
+      "level": "movers",
+      "topic": "movers-weather"
+    },
+    {
+      "id": "movers-weather-wet",
+      "word": "wet",
+      "vi": "ướt",
+      "pos": "adj",
+      "level": "movers",
+      "topic": "movers-weather"
+    },
+    {
+      "id": "movers-weather-dry",
+      "word": "dry",
+      "vi": "khô",
+      "pos": "adj",
+      "level": "movers",
+      "topic": "movers-weather"
+    },
+    {
+      "id": "movers-weather-sky",
+      "word": "sky",
+      "vi": "bầu trời",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-weather"
+    },
+    {
+      "id": "movers-weather-moon",
+      "word": "moon",
+      "vi": "mặt trăng",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-weather"
+    },
+    {
+      "id": "movers-weather-star",
+      "word": "star",
+      "vi": "ngôi sao",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-weather"
+    },
+    {
+      "id": "movers-weather-lake",
+      "word": "lake",
+      "vi": "cái hồ",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-weather"
+    },
+    {
+      "id": "movers-weather-river",
+      "word": "river",
+      "vi": "dòng sông",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-weather"
+    },
+    {
+      "id": "movers-weather-forest",
+      "word": "forest",
+      "vi": "khu rừng",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-weather"
+    },
+    {
+      "id": "movers-weather-island",
+      "word": "island",
+      "vi": "hòn đảo",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-weather"
+    },
+    {
+      "id": "movers-weather-leaf",
+      "word": "leaf",
+      "vi": "chiếc lá",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-weather"
+    },
+    {
+      "id": "movers-weather-grass",
+      "word": "grass",
+      "vi": "cỏ",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-weather"
+    },
+    {
+      "id": "movers-weather-rock",
+      "word": "rock",
+      "vi": "hòn đá",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-weather"
+    },
+    {
+      "id": "movers-town-cinema",
+      "word": "cinema",
+      "vi": "rạp chiếu phim",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-town"
+    },
+    {
+      "id": "movers-town-city",
+      "word": "city",
+      "vi": "thành phố",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-town"
+    },
+    {
+      "id": "movers-town-town",
+      "word": "town",
+      "vi": "thị trấn",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-town"
+    },
+    {
+      "id": "movers-town-village",
+      "word": "village",
+      "vi": "ngôi làng",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-town"
+    },
+    {
+      "id": "movers-town-market",
+      "word": "market",
+      "vi": "chợ",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-town"
+    },
+    {
+      "id": "movers-town-library",
+      "word": "library",
+      "vi": "thư viện",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-town"
+    },
+    {
+      "id": "movers-town-station",
+      "word": "station",
+      "vi": "nhà ga",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-town"
+    },
+    {
+      "id": "movers-town-road",
+      "word": "road",
+      "vi": "con đường",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-town"
+    },
+    {
+      "id": "movers-town-map",
+      "word": "map",
+      "vi": "bản đồ",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-town"
+    },
+    {
+      "id": "movers-town-shop",
+      "word": "shop",
+      "vi": "mua sắm",
+      "pos": "v",
+      "level": "movers",
+      "topic": "movers-town"
+    },
+    {
+      "id": "movers-town-ticket",
+      "word": "ticket",
+      "vi": "vé",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-town"
+    },
+    {
+      "id": "movers-town-circus",
+      "word": "circus",
+      "vi": "rạp xiếc",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-town"
+    },
+    {
+      "id": "movers-town-funfair",
+      "word": "funfair",
+      "vi": "hội chợ vui chơi",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-town"
+    },
+    {
+      "id": "movers-town-pool",
+      "word": "pool",
+      "vi": "bể bơi",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-town"
+    },
+    {
+      "id": "movers-town-square",
+      "word": "square",
+      "vi": "quảng trường",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-town"
+    },
+    {
+      "id": "movers-town-place",
+      "word": "place",
+      "vi": "nơi chốn",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-town"
+    },
+    {
+      "id": "movers-town-driver",
+      "word": "driver",
+      "vi": "tài xế",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-town"
+    },
+    {
+      "id": "movers-town-travel",
+      "word": "travel",
+      "vi": "đi du lịch",
+      "pos": "v",
+      "level": "movers",
+      "topic": "movers-town"
+    },
+    {
+      "id": "movers-town-trip",
+      "word": "trip",
+      "vi": "chuyến đi",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-town"
+    },
+    {
+      "id": "movers-town-buy",
+      "word": "buy",
+      "vi": "mua",
+      "pos": "v",
+      "level": "movers",
+      "topic": "movers-town"
+    },
+    {
+      "id": "movers-town-address",
+      "word": "address",
+      "vi": "địa chỉ",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-town"
+    },
+    {
+      "id": "movers-town-country",
+      "word": "country",
+      "vi": "đất nước",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-town"
+    },
+    {
+      "id": "movers-sports-band",
+      "word": "band",
+      "vi": "ban nhạc",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-sports"
+    },
+    {
+      "id": "movers-sports-comic",
+      "word": "comic",
+      "vi": "truyện tranh",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-sports"
+    },
+    {
+      "id": "movers-sports-dance",
+      "word": "dance",
+      "vi": "nhảy múa",
+      "pos": "v",
+      "level": "movers",
+      "topic": "movers-sports"
+    },
+    {
+      "id": "movers-sports-climb",
+      "word": "climb",
+      "vi": "leo trèo",
+      "pos": "v",
+      "level": "movers",
+      "topic": "movers-sports"
+    },
+    {
+      "id": "movers-sports-skate",
+      "word": "skate",
+      "vi": "trượt patin",
+      "pos": "v",
+      "level": "movers",
+      "topic": "movers-sports"
+    },
+    {
+      "id": "movers-sports-skip",
+      "word": "skip",
+      "vi": "nhảy dây",
+      "pos": "v",
+      "level": "movers",
+      "topic": "movers-sports"
+    },
+    {
+      "id": "movers-sports-sail",
+      "word": "sail",
+      "vi": "đi thuyền buồm",
+      "pos": "v",
+      "level": "movers",
+      "topic": "movers-sports"
+    },
+    {
+      "id": "movers-sports-score",
+      "word": "score",
+      "vi": "ghi bàn",
+      "pos": "v",
+      "level": "movers",
+      "topic": "movers-sports"
+    },
+    {
+      "id": "movers-sports-goal",
+      "word": "goal",
+      "vi": "bàn thắng",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-sports"
+    },
+    {
+      "id": "movers-sports-net",
+      "word": "net",
+      "vi": "cái lưới",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-sports"
+    },
+    {
+      "id": "movers-sports-player",
+      "word": "player",
+      "vi": "cầu thủ",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-sports"
+    },
+    {
+      "id": "movers-sports-helmet",
+      "word": "helmet",
+      "vi": "mũ bảo hiểm",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-sports"
+    },
+    {
+      "id": "movers-sports-ride",
+      "word": "ride",
+      "vi": "chuyến đi chơi",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-sports"
+    },
+    {
+      "id": "movers-sports-hop",
+      "word": "hop",
+      "vi": "nhảy lò cò",
+      "pos": "v",
+      "level": "movers",
+      "topic": "movers-sports"
+    },
+    {
+      "id": "movers-sports-catch",
+      "word": "catch",
+      "vi": "bắt",
+      "pos": "v",
+      "level": "movers",
+      "topic": "movers-sports"
+    },
+    {
+      "id": "movers-sports-film",
+      "word": "film",
+      "vi": "bộ phim",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-sports"
+    },
+    {
+      "id": "movers-sports-video",
+      "word": "video",
+      "vi": "đoạn phim",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-sports"
+    },
+    {
+      "id": "movers-sports-laptop",
+      "word": "laptop",
+      "vi": "máy tính xách tay",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-sports"
+    },
+    {
+      "id": "movers-sports-app",
+      "word": "app",
+      "vi": "ứng dụng",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-sports"
+    },
+    {
+      "id": "movers-sports-model",
+      "word": "model",
+      "vi": "mô hình",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-sports"
+    },
+    {
+      "id": "movers-sports-holiday",
+      "word": "holiday",
+      "vi": "kỳ nghỉ",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-sports"
+    },
+    {
+      "id": "movers-sports-party",
+      "word": "party",
+      "vi": "bữa tiệc",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-sports"
+    },
+    {
+      "id": "movers-health-neck",
+      "word": "neck",
+      "vi": "cái cổ",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-health"
+    },
+    {
+      "id": "movers-health-stomach",
+      "word": "stomach",
+      "vi": "cái bụng",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-health"
+    },
+    {
+      "id": "movers-health-tooth",
+      "word": "tooth",
+      "vi": "cái răng",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-health"
+    },
+    {
+      "id": "movers-health-teeth",
+      "word": "teeth",
+      "vi": "những cái răng",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-health"
+    },
+    {
+      "id": "movers-health-back",
+      "word": "back",
+      "vi": "cái lưng",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-health"
+    },
+    {
+      "id": "movers-health-beard",
+      "word": "beard",
+      "vi": "râu",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-health"
+    },
+    {
+      "id": "movers-health-curly",
+      "word": "curly",
+      "vi": "xoăn",
+      "pos": "adj",
+      "level": "movers",
+      "topic": "movers-health"
+    },
+    {
+      "id": "movers-health-blond",
+      "word": "blond",
+      "vi": "tóc vàng",
+      "pos": "adj",
+      "level": "movers",
+      "topic": "movers-health"
+    },
+    {
+      "id": "movers-health-tall",
+      "word": "tall",
+      "vi": "cao",
+      "pos": "adj",
+      "level": "movers",
+      "topic": "movers-health"
+    },
+    {
+      "id": "movers-health-thin",
+      "word": "thin",
+      "vi": "gầy",
+      "pos": "adj",
+      "level": "movers",
+      "topic": "movers-health"
+    },
+    {
+      "id": "movers-health-strong",
+      "word": "strong",
+      "vi": "khỏe mạnh",
+      "pos": "adj",
+      "level": "movers",
+      "topic": "movers-health"
+    },
+    {
+      "id": "movers-health-weak",
+      "word": "weak",
+      "vi": "yếu",
+      "pos": "adj",
+      "level": "movers",
+      "topic": "movers-health"
+    },
+    {
+      "id": "movers-health-ill",
+      "word": "ill",
+      "vi": "bị ốm",
+      "pos": "adj",
+      "level": "movers",
+      "topic": "movers-health"
+    },
+    {
+      "id": "movers-health-sick",
+      "word": "sick",
+      "vi": "bị bệnh",
+      "pos": "adj",
+      "level": "movers",
+      "topic": "movers-health"
+    },
+    {
+      "id": "movers-health-hurt",
+      "word": "hurt",
+      "vi": "làm đau",
+      "pos": "v",
+      "level": "movers",
+      "topic": "movers-health"
+    },
+    {
+      "id": "movers-health-cough",
+      "word": "cough",
+      "vi": "cơn ho",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-health"
+    },
+    {
+      "id": "movers-health-earache",
+      "word": "earache",
+      "vi": "đau tai",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-health"
+    },
+    {
+      "id": "movers-health-tired",
+      "word": "tired",
+      "vi": "mệt mỏi",
+      "pos": "adj",
+      "level": "movers",
+      "topic": "movers-health"
+    },
+    {
+      "id": "movers-health-cry",
+      "word": "cry",
+      "vi": "khóc",
+      "pos": "v",
+      "level": "movers",
+      "topic": "movers-health"
+    },
+    {
+      "id": "movers-health-doctor",
+      "word": "doctor",
+      "vi": "bác sĩ",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-health"
+    },
+    {
+      "id": "movers-health-nurse",
+      "word": "nurse",
+      "vi": "y tá",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-health"
+    },
+    {
+      "id": "movers-health-dentist",
+      "word": "dentist",
+      "vi": "nha sĩ",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-health"
+    },
+    {
+      "id": "movers-health-shower",
+      "word": "shower",
+      "vi": "vòi hoa sen",
+      "pos": "n",
+      "level": "movers",
+      "topic": "movers-health"
     }
   ]
 }
