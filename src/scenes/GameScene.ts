@@ -2,6 +2,7 @@ import Phaser from 'phaser';
 import { gameConfig } from '../config/gameConfig';
 import { bossPhrases, bulletWordPool } from '../core/bossPlan';
 import { DifficultyDirector } from '../core/DifficultyDirector';
+import { detectImeIssue } from '../core/inputGuard';
 import { POWER_UP_KEYS, PowerUpInventory, randomPowerUp } from '../core/PowerUpInventory';
 import { Scoring } from '../core/Scoring';
 import { TypingEngine, type TypingEvent } from '../core/TypingEngine';
@@ -150,7 +151,13 @@ export class GameScene extends Phaser.Scene {
   private onKey(e: KeyboardEvent): void {
     if (e.key === ' ') e.preventDefault(); // no page scroll
     if (e.repeat) return;
-    if (this.state !== 'playing') return;
+    if (this.state !== 'playing' || !this.scene.isActive()) return;
+    if (detectImeIssue(e)) {
+      // Altered keystrokes would read as typos: stop and explain instead of scoring them.
+      this.scene.pause();
+      this.scene.launch('ImeWarning', { returnTo: this.scene.key });
+      return;
+    }
     const powerUp = POWER_UP_KEYS[e.key];
     if (powerUp) {
       this.usePowerUp(powerUp);
