@@ -1,2 +1,2 @@
-/** Font family for every text object; Task 18 swaps in the OFL web font. */
-export const FONT = 'sans-serif';
+/** Font family for every text object: Nunito (SIL OFL), loaded in index.html and awaited in main.ts. */
+export const FONT = "'Nunito', sans-serif";

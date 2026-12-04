@@ -16,7 +16,7 @@ const BAR_WIDTH = 240;
 const BOTTOM_Y = gameConfig.height - 70;
 
 /**
- * Placeholder giant-cake boss (art comes in Task 18): carries one phrase per health tier
+ * Giant-cake boss (one cake per galaxy, `boss-<level>` texture): carries one phrase per health tier
  * and fires short-word letter bullets that cost a life if they reach the bottom.
  */
 export class Boss {
@@ -154,6 +154,7 @@ export class Boss {
       radius: 64,
       color: 0xff8fd8,
       fontSize: 30,
+      texture: `boss-${this.level}`,
     });
   }
 
