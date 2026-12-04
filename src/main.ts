@@ -2,6 +2,7 @@ import Phaser from 'phaser';
 import { gameConfig } from './config/gameConfig';
 import { BootScene } from './scenes/BootScene';
 import { GameScene } from './scenes/GameScene';
+import { ResultScene } from './scenes/ResultScene';
 
 const game = new Phaser.Game({
   type: Phaser.AUTO,
@@ -14,7 +15,7 @@ const game = new Phaser.Game({
     width: gameConfig.width,
     height: gameConfig.height,
   },
-  scene: [BootScene, GameScene],
+  scene: [BootScene, GameScene, ResultScene],
 });
 
 // Dev-only handle for browser-driven checks; stripped from production builds.

@@ -2,16 +2,13 @@ import Phaser from 'phaser';
 import { gameConfig } from '../config/gameConfig';
 import { bossPhrases, bulletWordPool } from '../core/bossPlan';
 import { DifficultyDirector } from '../core/DifficultyDirector';
-import { planetOrder } from '../core/planets';
-import { ProgressStore } from '../core/ProgressStore';
-import { SpeechService } from '../core/SpeechService';
 import { POWER_UP_KEYS, PowerUpInventory, randomPowerUp } from '../core/PowerUpInventory';
 import { Scoring } from '../core/Scoring';
 import { TypingEngine, type TypingEvent } from '../core/TypingEngine';
-import type { Level, PowerUp, Topic, WordEntry } from '../core/types';
-import { WordBank } from '../core/WordBank';
-import wordsJson from '../data/words.json';
-import topicsJson from '../data/topics.json';
+import type { Level, PowerUp, WordEntry } from '../core/types';
+import { WordReview } from '../core/WordReview';
+import { bank, speech, store, topics } from '../services';
+import type { ResultData } from './ResultScene';
 import { Boss } from '../game/Boss';
 import { fireBullet } from '../game/Bullet';
 import { Enemy } from '../game/Enemy';
@@ -21,9 +18,6 @@ import { Ship } from '../game/Ship';
 import { WaveController } from '../game/WaveController';
 
 const DEFAULT_TOPIC = 'starters-animals';
-const bank = new WordBank(wordsJson as WordEntry[], topicsJson as Topic[]);
-const store = new ProgressStore(planetOrder(topicsJson as Topic[]));
-const speech = new SpeechService();
 
 export interface GameSceneData {
   topicId?: string;
@@ -41,7 +35,8 @@ export class GameScene extends Phaser.Scene {
   private slots!: PowerUpSlots;
   private freezeUntil = 0;
   private freezeTint!: Phaser.GameObjects.Rectangle;
-  private meaningOf = new Map<string, string>();
+  private entryOf = new Map<string, WordEntry>();
+  private review = new WordReview();
   private hud!: Hud;
   private ship!: Ship;
   private sparks!: Phaser.GameObjects.Particles.ParticleEmitter;
@@ -56,7 +51,7 @@ export class GameScene extends Phaser.Scene {
   }
 
   init(data: GameSceneData): void {
-    const topic = (topicsJson as Topic[]).find((t) => t.id === data?.topicId) ?? (topicsJson as Topic[]).find((t) => t.id === DEFAULT_TOPIC)!;
+    const topic = topics.find((t) => t.id === data?.topicId) ?? topics.find((t) => t.id === DEFAULT_TOPIC)!;
     this.topicId = topic.id;
     this.level = topic.level;
   }
@@ -71,7 +66,8 @@ export class GameScene extends Phaser.Scene {
     this.overlay = undefined;
     this.startedAt = this.time.now;
     this.lastMultiplier = this.director.speedMultiplier;
-    this.meaningOf = new Map(bank.forTopic(this.topicId).map((w) => [w.word, w.vi]));
+    this.entryOf = new Map(bank.forTopic(this.topicId).map((w) => [w.word, w]));
+    this.review = new WordReview();
     const { settings } = store.load();
     speech.setEnabled(settings.voice);
     speech.setAccent(settings.accent);
@@ -154,10 +150,6 @@ export class GameScene extends Phaser.Scene {
   private onKey(e: KeyboardEvent): void {
     if (e.key === ' ') e.preventDefault(); // no page scroll
     if (e.repeat) return;
-    if (this.state === 'over' || this.state === 'won') {
-      if (e.key === 'Enter') this.scene.restart({ topicId: this.topicId });
-      return;
-    }
     if (this.state !== 'playing') return;
     const powerUp = POWER_UP_KEYS[e.key];
     if (powerUp) {
@@ -195,6 +187,7 @@ export class GameScene extends Phaser.Scene {
         if (this.boss?.isBody(target)) {
           this.shoot(target, () => this.boss?.phraseCompleted(target));
         } else {
+          this.track(target, 'hit');
           this.waves.remove(target);
           this.boss?.removeBullet(target);
           this.shoot(target, () => this.explode(target));
@@ -202,6 +195,7 @@ export class GameScene extends Phaser.Scene {
         break;
       case 'miss':
         this.scoring.onKey(false);
+        if (target) this.track(target, 'typo');
         if (target) this.shake(target);
         else this.cameras.main.shake(80, 0.003);
         break;
@@ -214,7 +208,7 @@ export class GameScene extends Phaser.Scene {
   /** Learning moment: show the Vietnamese meaning where the word died and say the word. */
   private revealWord(target: Enemy): void {
     speech.speak(target.word);
-    const vi = this.meaningOf.get(target.word);
+    const vi = this.entryOf.get(target.word)?.vi;
     if (!vi) return; // boss phrases have no stored meaning
     const t = this.add
       .text(target.x, target.y - 20, vi, {
@@ -274,7 +268,15 @@ export class GameScene extends Phaser.Scene {
     this.tweens.add({ targets: target, angle: 8, duration: 40, yoyo: true, repeat: 2, onComplete: () => target.setAngle(0) });
   }
 
+  /** Boss phrases are not vocabulary entries, so only topic words are tracked. */
+  private track(target: Enemy, outcome: 'hit' | 'typo' | 'missed'): void {
+    const entry = this.entryOf.get(target.word);
+    if (!entry || this.boss?.isBody(target)) return;
+    this.review[outcome](entry);
+  }
+
   private enemyReachedBottom(e: Enemy): void {
+    this.track(e, 'missed');
     this.engine.release(e.enemyId);
     this.director.onMiss(this.time.now);
     this.scoring.onLifeLost();
@@ -289,10 +291,6 @@ export class GameScene extends Phaser.Scene {
     this.hud.update({ lives: this.lives, score: this.scoring.summary(1, true).score, streak: this.scoring.streak, multiplier: this.scoring.multiplier });
     if (import.meta.env.DEV && this.director.speedMultiplier !== this.lastMultiplier) {
       this.lastMultiplier = this.director.speedMultiplier;
-    this.meaningOf = new Map(bank.forTopic(this.topicId).map((w) => [w.word, w.vi]));
-    const { settings } = store.load();
-    speech.setEnabled(settings.voice);
-    speech.setAccent(settings.accent);
       console.debug(`[difficulty] speedMultiplier=${this.lastMultiplier}`);
     }
   }
@@ -302,8 +300,9 @@ export class GameScene extends Phaser.Scene {
     this.state = result;
     const s = this.scoring.summary(this.time.now - this.startedAt, result === 'won');
     this.events.emit(result === 'won' ? 'level-complete' : 'level-failed', s);
-    const head = result === 'over' ? 'Thua rồi!' : 'Thắng rồi! Đã hạ boss!';
-    this.showOverlay(`${head}\nĐiểm ${s.score} · ${s.wpm} WPM · ${Math.round(s.accuracy * 100)}%\nNhấn Enter để chơi lại`);
+    this.showOverlay(result === 'over' ? 'Thua rồi!' : 'Thắng rồi! Đã hạ boss!');
+    const data: ResultData = { topicId: this.topicId, level: this.level, won: result === 'won', summary: s, rows: this.review.rows() };
+    this.time.delayedCall(1200, () => this.scene.start('Result', data));
   }
 
   private onBlur(): void {
