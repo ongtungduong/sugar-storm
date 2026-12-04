@@ -1,0 +1,42 @@
+[
+  {
+    "id": "starters-animals",
+    "level": "starters",
+    "nameVi": "Động vật",
+    "phrases": [
+      "a big cat",
+      "the dog can swim",
+      "ten little ducks"
+    ]
+  },
+  {
+    "id": "movers-food",
+    "level": "movers",
+    "nameVi": "Đồ ăn và thức uống",
+    "phrases": [
+      "a bowl of soup",
+      "a glass of milk",
+      "chicken and rice"
+    ]
+  },
+  {
+    "id": "flyers-weather",
+    "level": "flyers",
+    "nameVi": "Thời tiết",
+    "phrases": [
+      "a stormy night",
+      "it is very windy",
+      "take your umbrella"
+    ]
+  },
+  {
+    "id": "adult-work",
+    "level": "adult",
+    "nameVi": "Công việc",
+    "phrases": [
+      "meet the deadline",
+      "sign the contract",
+      "a job interview"
+    ]
+  }
+]

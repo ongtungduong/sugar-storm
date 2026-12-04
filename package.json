@@ -8,7 +8,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
-    "validate:words": "node -e \"process.exit(0)\"",
+    "validate:words": "tsx scripts/validate-words.ts",
     "test": "vitest run && npm run validate:words",
     "check": "npm run typecheck && npm test && npm run build"
   },
@@ -16,6 +16,7 @@
     "phaser": "^4.2.1"
   },
   "devDependencies": {
+    "tsx": "^4.23.15",
     "typescript": "^7.0.2",
     "vite": "^8.4.1",
     "vitest": "^5.1.2"
