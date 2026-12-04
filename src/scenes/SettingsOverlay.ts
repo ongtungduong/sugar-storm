@@ -2,6 +2,7 @@ import Phaser from 'phaser';
 import { gameConfig } from '../config/gameConfig';
 import type { Settings } from '../core/types';
 import { speech, store } from '../services';
+import { music } from '../game/Sfx';
 import { applySettings } from '../settings';
 import { FONT, onKeys, textButton } from './ui';
 
@@ -61,6 +62,7 @@ export class SettingsOverlay extends Phaser.Scene {
   private toggle(row: Row): void {
     const s = store.updateSettings(row.toggle(store.load().settings)).settings;
     applySettings(s);
+    if (s.music) music.start(); // a click/key here is a user gesture, so audio may start
     this.render();
   }
 
