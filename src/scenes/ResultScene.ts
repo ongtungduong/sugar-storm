@@ -6,7 +6,7 @@ import type { Level } from '../core/types';
 import type { ReviewRow } from '../core/WordReview';
 import { speech, store } from '../services';
 import { addBackdrop } from '../game/Backdrop';
-import { onKeys, textButton } from './ui';
+import { onKeys, starRow, textButton } from './ui';
 
 export interface ResultData {
   topicId: string;
@@ -45,8 +45,7 @@ export class ResultScene extends Phaser.Scene {
     rows.forEach((r) => store.recordWord(r.id, !r.struggled));
 
     this.add.text(cx, 50, won ? 'Thắng rồi!' : 'Thua rồi!', { fontFamily: FONT, fontSize: '48px', fontStyle: 'bold', color: '#ffd1f0' }).setOrigin(0.5);
-    const stars = '★'.repeat(summary.stars) + '☆'.repeat(3 - summary.stars);
-    this.add.text(cx, 110, stars, { fontFamily: FONT, fontSize: '52px', color: '#ffe066' }).setOrigin(0.5);
+    starRow(this, cx, 110, summary.stars, 48);
     this.add
       .text(cx, 165, `Điểm ${summary.score}   ·   ${summary.wpm} WPM   ·   Chính xác ${Math.round(summary.accuracy * 100)}%   ·   Chuỗi dài nhất ${summary.maxStreak}`, {
         fontFamily: FONT, fontSize: '24px', color: '#ffffff',

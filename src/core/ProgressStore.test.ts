@@ -77,6 +77,11 @@ describe('ProgressStore', () => {
     expect(s.recordLevel('starters', 's1', 0, 10).bestScores.s1).toBe(42);
   });
 
+  it('records no best score for a zero-score run', () => {
+    const s = new ProgressStore(order, fake());
+    expect(s.recordLevel('starters', 's1', 0, 0).bestScores).toEqual({});
+  });
+
   it('does not crash on last planet', () => {
     const s = new ProgressStore(order, fake());
     const d = s.recordLevel('flyers', 'f1', 3, 1);

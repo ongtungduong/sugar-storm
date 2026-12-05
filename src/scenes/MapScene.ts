@@ -4,7 +4,7 @@ import { planetOrder } from '../core/planets';
 import { LEVELS, type Level } from '../core/types';
 import { store, topics } from '../services';
 import { addBackdrop } from '../game/Backdrop';
-import { FONT, onKeys } from './ui';
+import { FONT, onKeys, starRow } from './ui';
 
 const GALAXY_NAMES: Record<Level, string> = { starters: 'Starters', movers: 'Movers', flyers: 'Flyers', adult: 'Người lớn' };
 const order = planetOrder(topics);
@@ -77,7 +77,7 @@ export class MapScene extends Phaser.Scene {
       const planet = this.add.circle(x, y, 52, unlocked ? 0xff8fd8 : 0x4a3a6a).setStrokeStyle(4, unlocked ? 0xffe066 : 0x6b5a8e);
       const num = this.add.text(x, y, unlocked ? String(i + 1) : '🔒', { fontFamily: FONT, fontSize: '36px', fontStyle: 'bold', color: '#1b1033' }).setOrigin(0.5);
       const name = this.add.text(x, y + 76, topic.nameVi, { fontFamily: FONT, fontSize: '22px', color: unlocked ? '#ffffff' : '#8a7aab' }).setOrigin(0.5);
-      const starText = this.add.text(x, y + 106, '★'.repeat(stars) + '☆'.repeat(3 - stars), { fontFamily: FONT, fontSize: '22px', color: '#ffe066' }).setOrigin(0.5);
+      const starText = starRow(this, x, y + 106, stars, 22);
       if (unlocked) planet.setInteractive({ useHandCursor: true }).on('pointerdown', () => this.tryStart(id));
       this.layer!.add([planet, num, name, starText]);
     });

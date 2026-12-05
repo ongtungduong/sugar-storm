@@ -79,7 +79,7 @@ export class ProgressStore {
 
   recordLevel(level: Level, planetId: string, stars: 0 | 1 | 2 | 3, score: number): SaveData {
     const d = this.load();
-    d.bestScores[planetId] = Math.max(d.bestScores[planetId] ?? 0, score);
+    if (score > 0) d.bestScores[planetId] = Math.max(d.bestScores[planetId] ?? 0, score);
     if (stars > 0) {
       const s = Math.max(d.stars[planetId] ?? 0, stars) as 1 | 2 | 3;
       d.stars[planetId] = s;
